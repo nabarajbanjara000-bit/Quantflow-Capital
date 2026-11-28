@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "germany",
- "asof_date": "2026-11-27",
- "asof_label": "Nov 27, 2026",
- "generated_at": "2026-11-28T01:30:56.777Z",
- "data_updated_at": "2026-11-28T01:30:56.777Z",
- "narrative_updated_at": "2026-11-28T01:30:56.777Z",
+ "asof_date": "2026-11-28",
+ "asof_label": "Nov 28, 2026",
+ "generated_at": "2026-11-28T23:44:19.600Z",
+ "data_updated_at": "2026-11-28T23:44:19.600Z",
+ "narrative_updated_at": "2026-11-28T23:44:19.600Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
   "calendar_label": "Official ECB meeting calendar",
   "who": "The European Central Bank (“the ECB”) in Frankfurt, which sets one interest rate for every country that uses the euro, including Germany. Its decision-making group is the Governing Council: the 6 members of the ECB's Executive Board (led by President Christine Lagarde) plus the heads of the 21 national central banks. Germany's voice is Joachim Nagel, President of the Deutsche Bundesbank.",
-  "days_to_decision": 20
+  "days_to_decision": 19
  },
  "kpis": [
   {
@@ -728,7 +728,7 @@
    "url": "https://fred.stlouisfed.org/series/PNGASEUUSDM",
    "value": "$25.49 per million BTU",
    "period": "Sep 2026",
-   "released": "Oct 26, 2026",
+   "released": "Nov 9, 2026",
    "previous": "$20.92 (Aug 2026)",
    "tag": "official",
    "manual": false,
@@ -766,18 +766,6 @@
   }
  },
  "releases": [
-  {
-   "id": "german_labour_market_2",
-   "name": "German labour market, November",
-   "publisher": "Bundesagentur für Arbeit",
-   "date": "2026-11-27",
-   "date_label": "Fri Nov 27",
-   "time": "10:00 a.m. CET",
-   "url": "https://www.arbeitsagentur.de/en/press",
-   "what": "Registered unemployment in Germany.",
-   "weekly": false,
-   "timing": "before"
-  },
   {
    "id": "euro_area_inflation_hicp_nov_flash",
    "name": "Euro-area inflation (HICP), November flash · Eurostat",
@@ -817,10 +805,9 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "German registered unemployment and labour market reports were published for November.",
+   "headline": "New official commentary was published by Boris Vujčić as the ECB approaches its December meeting.",
    "items": [
-    "New official release: <a href=\"https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Decisions taken by the Governing Council of the ECB</a> (2026-11-27).",
-    "New official release: <a href=\"https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">ECB Consumer Expectations Survey results – October 2026</a> (2026-11-27)."
+    "New official release: <a href=\"https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Boris Vujčić: Interview with Kurier</a> (2026-11-28)."
    ]
   },
   "verdict": {
@@ -1462,6 +1449,23 @@
   },
   "said": [
    {
+    "n": "Boris Vujčić: Interview with Kurier",
+    "v": "Interview on monetary policy published",
+    "p": "ECB interview",
+    "r": "2026-11-28",
+    "pv": "November 27 Governing Council decisions",
+    "s": "ECB",
+    "u": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+    "now": [
+     "now-info",
+     "Monetary policy"
+    ],
+    "w": [
+     "What it said: discussed monetary policy and current economic conditions in an interview with Kurier.",
+     "Why it matters: provides perspective from ECB leadership on regional economic dynamics and policy orientation."
+    ]
+   },
+   {
     "n": "Decisions taken by the Governing Council of the ECB",
     "v": "Non-rate decisions published",
     "p": "ECB press release",
@@ -1561,23 +1565,6 @@
     "w": [
      "What it said: discussed resilience in an age of shocks and lessons from central and eastern Europe.",
      "Why it matters: provides perspective on regional economic resilience monitored by ECB leadership."
-    ]
-   },
-   {
-    "n": "Christine Lagarde: Acting in time",
-    "v": "Speech on acting in time published",
-    "p": "ECB speech",
-    "r": "2026-11-20",
-    "pv": "November 18 Vujčić speech",
-    "s": "ECB",
-    "u": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261120~e52bcc4db2.en.html",
-    "now": [
-     "now-info",
-     "Monetary policy"
-    ],
-    "w": [
-     "What it said: discussed acting in time to maintain price stability.",
-     "Why it matters: highlights the ECB President's ongoing focus on timely policy action."
     ]
    }
   ],
@@ -1861,6 +1848,29 @@
   "Euro liquidity lines and the international monetary system"
  ],
  "changelog": [
+  {
+   "date": "2026-11-28",
+   "date_label": "Nov 28, 2026",
+   "since": "2026-11-27",
+   "since_label": "Nov 27, 2026",
+   "summary": {
+    "headline": "New official commentary was published by Boris Vujčić as the ECB approaches its December meeting.",
+    "items": [
+     "New official release: <a href=\"https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Boris Vujčić: Interview with Kurier</a> (2026-11-28)."
+    ]
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "Boris Vujčić: Interview with Kurier",
+     "date": "2026-11-28",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-11-27",
    "date_label": "Nov 27, 2026",
@@ -2818,41 +2828,17 @@
    ],
    "verdict": null,
    "ai_written": true
-  },
-  {
-   "date": "2026-10-16",
-   "date_label": "Oct 16, 2026",
-   "since": "2026-10-16",
-   "since_label": "Oct 16, 2026",
-   "summary": {
-    "headline": "Euro-area inflation was confirmed at 3.8% in September, while U.S. WTI oil prices rose to $101.91 a barrel.",
-    "items": [
-     "<strong>Euro-area inflation (HICP)</strong> for September was confirmed at <strong>3.8%</strong> by Eurostat on October 16, matching the earlier flash estimate and staying well above the ECB's 2% goal.",
-     "<strong>Oil prices</strong> edged higher, with U.S. WTI crude rising to <strong>$101.91 a barrel</strong> (from $96.24 earlier in the month).",
-     "Our verdict and probabilities remain unchanged at <strong>60% Hold</strong> and <strong>37% Raise</strong> as we await the October 29 meeting."
-    ]
-   },
-   "data": [],
-   "market": [
-    {
-     "id": "oil_price_wti_crude_u_s",
-     "name": "Oil price (WTI crude, U.S.)",
-     "from": "$96.24 a barrel",
-     "from_period": "Oct 6, 2026",
-     "to": "$101.91 a barrel",
-     "to_period": "Oct 14, 2026",
-     "move": "5.9%"
-    }
-   ],
-   "fed": [],
-   "verdict": null,
-   "ai_written": true
   }
  ],
  "qa": {
   "data_errors": [],
   "ai_errors": [],
   "sources_read": [
+   {
+    "title": "Boris Vujčić: Interview with Kurier",
+    "date": "2026-11-28",
+    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html"
+   },
    {
     "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
     "date": "2026-11-27",
@@ -2877,11 +2863,6 @@
     "title": "Card payments edge past cash in shops; euro area consumers want both",
     "date": "2026-11-25",
     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html"
-   },
-   {
-    "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
-    "date": "2026-11-24",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html"
    }
   ],
   "coverage": {

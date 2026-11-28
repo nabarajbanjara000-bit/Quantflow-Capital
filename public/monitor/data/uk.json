@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "uk",
- "asof_date": "2026-11-27",
- "asof_label": "Nov 27, 2026",
- "generated_at": "2026-11-28T01:34:25.854Z",
- "data_updated_at": "2026-11-28T01:34:25.854Z",
+ "asof_date": "2026-11-28",
+ "asof_label": "Nov 28, 2026",
+ "generated_at": "2026-11-28T23:46:12.349Z",
+ "data_updated_at": "2026-11-28T23:46:12.349Z",
  "narrative_updated_at": "2026-11-28T01:34:25.854Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
   "calendar_label": "Official BoE announcement dates",
   "who": "The Bank of England (“the BoE”), the UK’s central bank. Its interest rate is set by the <strong>Monetary Policy Committee (MPC)</strong>: nine people, led by Governor Andrew Bailey. Five work at the Bank and four are “external” experts from outside. Each member votes, and the Bank publishes every vote by name, so we can see exactly who wanted what.",
-  "days_to_decision": 20
+  "days_to_decision": 19
  },
  "kpis": [
   {
@@ -812,12 +812,8 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "No major monetary policy announcements since the November rate rise; 10-year gilt yields moved from 5.15% to 5.10% and 5-year yields moved from 4.85% to 4.75%.",
-   "items": [
-    "<strong>10-year gilt yield</strong> moved from 5.15% to 5.10% (period Nov 24 to Nov 25, 2026).",
-    "<strong>5-year gilt yield</strong> moved from 4.85% to 4.75% (period Nov 24 to Nov 25, 2026).",
-    "<strong>Regulators</strong> published staff working research on government bond issuance and term structure (Nov 27, 2026)."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -3228,6 +3224,6 @@
    "automatic": 25,
    "manual": 14
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }

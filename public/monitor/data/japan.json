@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "japan",
- "asof_date": "2026-11-27",
- "asof_label": "Nov 27, 2026",
- "generated_at": "2026-11-28T01:30:03.764Z",
- "data_updated_at": "2026-11-28T01:30:03.764Z",
+ "asof_date": "2026-11-28",
+ "asof_label": "Nov 28, 2026",
+ "generated_at": "2026-11-28T23:43:14.177Z",
+ "data_updated_at": "2026-11-28T23:43:14.177Z",
  "narrative_updated_at": "2026-11-28T01:30:03.764Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
   "calendar_label": "Official BoJ meeting schedule",
   "who": "The Bank of Japan (“the BoJ”), Japan's central bank. Its 9-person voting group is called the Policy Board: Governor Ueda Kazuo, two Deputy Governors (Himino Ryozo and Uchida Shinichi) and six other members.",
-  "days_to_decision": 21
+  "days_to_decision": 20
  },
  "kpis": [
   {
@@ -844,18 +844,6 @@
  },
  "releases": [
   {
-   "id": "tokyo_cpi_2",
-   "name": "Tokyo CPI, November",
-   "publisher": "Statistics Bureau",
-   "date": "2026-11-27",
-   "date_label": "Fri Nov 27",
-   "time": "8:30 a.m. JST",
-   "url": "https://www.stat.go.jp/english/data/cpi/1582.html",
-   "what": "Prices in Tokyo's 23 wards, published early as a preview of the nation.",
-   "weekly": false,
-   "timing": "before"
-  },
-  {
    "id": "labour_force_survey_2",
    "name": "Labour Force Survey, October",
    "publisher": "MHLW",
@@ -942,12 +930,8 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "National consumer price inflation reached 2.3% in October, and the Statistics Bureau released November Tokyo inflation data.",
-   "items": [
-    "<strong>Consumer Price Index (CPI), all items</strong> rose to 2.3% in October (up from 2.1% in September).",
-    "<strong>Core CPI (without fresh food)</strong> rose to 2.2% in October (up from 2.1% in September).",
-    "<strong>Tokyo core CPI (without fresh food)</strong> rose to 2.9% in November (up from 2.6% in October)."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -2957,6 +2941,6 @@
    "automatic": 27,
    "manual": 13
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }
