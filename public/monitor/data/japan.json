@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "japan",
- "asof_date": "2026-11-28",
- "asof_label": "Nov 28, 2026",
- "generated_at": "2026-11-28T23:43:14.177Z",
- "data_updated_at": "2026-11-28T23:43:14.177Z",
+ "asof_date": "2026-11-29",
+ "asof_label": "Nov 29, 2026",
+ "generated_at": "2026-11-30T00:20:55.134Z",
+ "data_updated_at": "2026-11-30T00:20:55.134Z",
  "narrative_updated_at": "2026-11-28T01:30:03.764Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
   "calendar_label": "Official BoJ meeting schedule",
   "who": "The Bank of Japan (“the BoJ”), Japan's central bank. Its 9-person voting group is called the Policy Board: Governor Ueda Kazuo, two Deputy Governors (Himino Ryozo and Uchida Shinichi) and six other members.",
-  "days_to_decision": 20
+  "days_to_decision": 19
  },
  "kpis": [
   {
    "label": "BoJ interest rate",
    "value": "1.25%",
    "note": "",
-   "period": "Nov 25, 2026",
+   "period": "Nov 26, 2026",
    "source": "BoJ",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918b.pdf"
   },
@@ -605,12 +605,12 @@
    "source": "BoJ",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918b.pdf",
    "value": "1.25%",
-   "period": "Nov 25, 2026",
-   "released": "Detected Nov 26, 2026",
-   "previous": "1.25% (Nov 24, 2026)",
+   "period": "Nov 26, 2026",
+   "released": "Detected Nov 29, 2026",
+   "previous": "1.25% (Nov 25, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-25",
+   "latest_date": "2026-11-26",
    "raw": {
     "v": 1.25
    },
@@ -714,15 +714,15 @@
    "name": "Yen per US dollar",
    "source": "BoJ",
    "url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261009.pdf",
-   "value": "¥159.34",
-   "period": "Nov 25, 2026",
-   "released": "Detected Nov 26, 2026",
-   "previous": "¥158.90 (Nov 24, 2026)",
+   "value": "¥159.20",
+   "period": "Nov 26, 2026",
+   "released": "Detected Nov 29, 2026",
+   "previous": "¥159.34 (Nov 25, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-25",
+   "latest_date": "2026-11-26",
    "raw": {
-    "v": 159.34
+    "v": 159.2
    },
    "estimate": false
   },
