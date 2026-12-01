@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "us",
- "asof_date": "2026-11-29",
- "asof_label": "Nov 29, 2026",
- "generated_at": "2026-11-30T00:20:14.271Z",
- "data_updated_at": "2026-11-30T00:20:14.271Z",
- "narrative_updated_at": "2026-11-28T01:29:07.055Z",
+ "asof_date": "2026-12-01",
+ "asof_label": "Dec 1, 2026",
+ "generated_at": "2026-12-01T08:35:25.351Z",
+ "data_updated_at": "2026-12-01T08:35:25.351Z",
+ "narrative_updated_at": "2026-12-01T08:35:25.351Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "calendar_label": "Official Fed meeting calendar",
   "who": "The Federal Reserve (“the Fed”), America's central bank. Its 12-person voting group is called the FOMC (Federal Open Market Committee).",
-  "days_to_decision": 10
+  "days_to_decision": 8
  },
  "kpis": [
   {
    "label": "Fed interest rate",
    "value": "3.75% – 4.00%",
    "note": "",
-   "period": "In effect Nov 29, 2026",
+   "period": "In effect Nov 30, 2026",
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "4.94%",
+   "value": "4.93%",
    "note": "",
-   "period": "Nov 27, 2026",
+   "period": "Nov 30, 2026",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610"
   }
@@ -178,7 +178,7 @@
    "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "value": "n/a",
    "period": "Oct 2026 (+0.4% in the month)",
-   "released": "Nov 12, 2026",
+   "released": "Nov 10, 2026",
    "previous": "+3.7% a year; +0.6% in the month (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -235,7 +235,7 @@
    "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "value": "n/a",
    "period": "Oct 2026 (+0.3% in the month)",
-   "released": "Nov 10, 2026",
+   "released": "Nov 19, 2026",
    "previous": "+3.2% a year; +0.4% in the month (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -292,7 +292,7 @@
    "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
    "value": "+6.5% vs a year ago",
    "period": "Oct 2026 (+0.3% in the month)",
-   "released": "Nov 13, 2026",
+   "released": "Nov 19, 2026",
    "previous": "+6.3% a year; +1.4% in the month (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -310,12 +310,12 @@
    "source": "FRED (St. Louis Fed)",
    "url": "https://fred.stlouisfed.org/series/T10YIE",
    "value": "2.15%",
-   "period": "Nov 27, 2026",
-   "released": "Nov 27, 2026",
-   "previous": "2.12% (Nov 25, 2026)",
+   "period": "Nov 30, 2026",
+   "released": "Nov 30, 2026",
+   "previous": "2.15% (Nov 27, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-27",
+   "latest_date": "2026-11-30",
    "raw": {
     "v": 2.15
    },
@@ -348,7 +348,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "4.1%",
    "period": "Oct 2026",
-   "released": "Nov 6, 2026",
+   "released": "Nov 12, 2026",
    "previous": "4.2% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -385,7 +385,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "61.9%",
    "period": "Oct 2026",
-   "released": "Nov 6, 2026",
+   "released": "Nov 8, 2026",
    "previous": "61.8% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -439,7 +439,7 @@
    "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
    "value": "7.5 million",
    "period": "Sep 2026",
-   "released": "Nov 3, 2026",
+   "released": "Nov 10, 2026",
    "previous": "7.2 million (Aug 2026)",
    "tag": "official",
    "manual": false,
@@ -457,7 +457,7 @@
    "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
    "value": "2.1%",
    "period": "Sep 2026",
-   "released": "Nov 3, 2026",
+   "released": "Nov 10, 2026",
    "previous": "1.9% (Aug 2026)",
    "tag": "official",
    "manual": false,
@@ -530,7 +530,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "−0.0% in the month",
    "period": "Oct 2026",
-   "released": "Nov 25, 2026",
+   "released": "Nov 26, 2026",
    "previous": "+0.1% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -548,7 +548,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "+0.5% in the month",
    "period": "Oct 2026",
-   "released": "Nov 25, 2026",
+   "released": "Nov 26, 2026",
    "previous": "−0.2% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -583,12 +583,12 @@
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
    "value": "3.75% – 4.00%",
-   "period": "In effect Nov 29, 2026",
+   "period": "In effect Nov 30, 2026",
    "released": "Changed Sep 17, 2026",
    "previous": "3.50% – 3.75% (before Sep 17, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-29",
+   "latest_date": "2026-11-30",
    "raw": {
     "lo": 3.75,
     "hi": 4,
@@ -605,12 +605,12 @@
    "source": "Federal Reserve Bank of New York",
    "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "value": "3.88%",
-   "period": "Nov 25, 2026",
-   "released": "Nov 27, 2026",
-   "previous": "3.88% (Nov 24, 2026)",
+   "period": "Nov 27, 2026",
+   "released": "Nov 30, 2026",
+   "previous": "3.88% (Nov 25, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-25",
+   "latest_date": "2026-11-27",
    "raw": {
     "v": 3.88
    },
@@ -622,15 +622,15 @@
    "name": "3-month Treasury bill",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "4.35%",
-   "period": "Nov 27, 2026",
-   "released": "Detected Nov 27, 2026",
-   "previous": "4.34% (Nov 25, 2026)",
+   "value": "4.32%",
+   "period": "Nov 30, 2026",
+   "released": "Detected Dec 1, 2026",
+   "previous": "4.35% (Nov 27, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-27",
+   "latest_date": "2026-11-30",
    "raw": {
-    "v": 4.35
+    "v": 4.32
    },
    "estimate": false
   },
@@ -640,15 +640,15 @@
    "name": "2-year Treasury yield",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "4.69%",
-   "period": "Nov 27, 2026",
-   "released": "Detected Nov 27, 2026",
-   "previous": "4.61% (Nov 25, 2026)",
+   "value": "4.74%",
+   "period": "Nov 30, 2026",
+   "released": "Detected Dec 1, 2026",
+   "previous": "4.69% (Nov 27, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-27",
+   "latest_date": "2026-11-30",
    "raw": {
-    "v": 4.69
+    "v": 4.74
    },
    "estimate": false
   },
@@ -658,15 +658,15 @@
    "name": "10-year Treasury yield",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "4.94%",
-   "period": "Nov 27, 2026",
-   "released": "Detected Nov 27, 2026",
-   "previous": "4.85% (Nov 25, 2026)",
+   "value": "4.93%",
+   "period": "Nov 30, 2026",
+   "released": "Detected Dec 1, 2026",
+   "previous": "4.94% (Nov 27, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-27",
+   "latest_date": "2026-11-30",
    "raw": {
-    "v": 4.94
+    "v": 4.93
    },
    "estimate": false
   },
@@ -676,15 +676,15 @@
    "name": "30-year Treasury yield",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "5.33%",
-   "period": "Nov 27, 2026",
-   "released": "Detected Nov 27, 2026",
-   "previous": "5.24% (Nov 25, 2026)",
+   "value": "5.31%",
+   "period": "Nov 30, 2026",
+   "released": "Detected Dec 1, 2026",
+   "previous": "5.33% (Nov 27, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-27",
+   "latest_date": "2026-11-30",
    "raw": {
-    "v": 5.33
+    "v": 5.31
    },
    "estimate": false
   },
@@ -694,15 +694,15 @@
    "name": "High-yield credit spread",
    "source": "FRED / ICE BofA",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "value": "3.77%",
-   "period": "Nov 26, 2026",
-   "released": "Nov 27, 2026",
-   "previous": "3.77% (Nov 25, 2026)",
+   "value": "3.68%",
+   "period": "Nov 27, 2026",
+   "released": "Nov 30, 2026",
+   "previous": "3.77% (Nov 26, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-26",
+   "latest_date": "2026-11-27",
    "raw": {
-    "v": 3.77
+    "v": 3.68
    },
    "estimate": false
   },
@@ -714,7 +714,7 @@
    "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
    "value": "Median 3.6%",
    "period": "End of 2029",
-   "released": "Nov 6, 2026",
+   "released": "Oct 25, 2026",
    "previous": "—",
    "tag": "official",
    "manual": false,
@@ -763,7 +763,7 @@
    "url": "https://www.eia.gov/petroleum/gasdiesel/",
    "value": "$3.642 a gallon",
    "period": "Week ending Nov 23, 2026",
-   "released": "Nov 24, 2026",
+   "released": "Nov 25, 2026",
    "previous": "$3.805 (Week ending Nov 16, 2026)",
    "tag": "official",
    "manual": false,
@@ -780,12 +780,12 @@
    "source": "ECB via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Nov 27, 2026",
-   "released": "Nov 27, 2026",
-   "previous": "2.50% (Nov 26, 2026)",
+   "period": "Nov 30, 2026",
+   "released": "Dec 1, 2026",
+   "previous": "2.50% (Nov 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-27",
+   "latest_date": "2026-11-30",
    "raw": {
     "v": 2.5
    },
@@ -953,7 +953,7 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
+   "headline": "No important new official data since the last update.",
    "items": []
   },
   "verdict": {
@@ -991,28 +991,28 @@
    },
    {
     "title": "Reasons the Fed chose to wait in October",
-    "html": "<ul><li><strong>Hiring was soft at the time.</strong> Only 29,000 jobs were added in September, raising caution. However, October data showed a rebound to 165,000.</li><li><strong>The market already pressed the brake for them.</strong> The interest rate on 10-year U.S. government bonds rose to 4.94% by November 27. Mortgages and many business loans follow that rate. So borrowing has already become more expensive, which cools the economy without the Fed doing anything.</li><li><strong>Senior officials hinted there is no rush.</strong> Governor Christopher Waller noted that rate rises do not need to come at consecutive meetings. Vice Chair Michelle Bowman noted that incoming data and financial conditions dictate the pace.</li><li><strong>The brake takes time to work.</strong> A rate change takes many months to fully affect the economy. The Fed only raised in September and wanted to see the effect first.</li></ul>"
+    "html": "<ul><li><strong>Hiring was soft at the time.</strong> Only 29,000 jobs were added in September, raising caution. However, October data showed a rebound to 165,000.</li><li><strong>The market already pressed the brake for them.</strong> The interest rate on 10-year U.S. government bonds rose to 4.93% by November 30. Mortgages and many business loans follow that rate. So borrowing has already become more expensive, which cools the economy without the Fed doing anything.</li><li><strong>Senior officials hinted there is no rush.</strong> Governor Christopher Waller noted that rate rises do not need to come at consecutive meetings. Vice Chair Michelle Bowman noted that incoming data and financial conditions dictate the pace.</li><li><strong>The brake takes time to work.</strong> A rate change takes many months to fully affect the economy. The Fed only raised in September and wanted to see the effect first.</li></ul>"
    },
    {
     "title": "Why a December rise remains very possible",
     "html": "<ul><li><strong>Inflation is too high and not improving.</strong> Official statements and recent speeches emphasize that progress on lowering inflation has stalled and that further tightening may be needed sooner rather than later.</li><li><strong>Two officials dissented.</strong> Lisa D. Cook and Beth M. Hammack voted to raise rates in October, showing real appetite inside the Fed to keep tightening.</li><li><strong>The economy is strong enough to handle it.</strong> Q3 real GDP growth came in at 4.3% at an annual pace, and October payrolls rebounded to +165,000. A strong economy can absorb a higher rate.</li><li><strong>Recent leadership commentary.</strong> In November speeches, Governor Waller argued that further tightening is needed to return inflation to 2 percent, while Vice Chair Bowman noted that bringing inflation down remains a priority.</li></ul>"
    },
    {
-    "title": "Weighing both sides",
     "scale": {
-     "left_title": "Pulls toward Raise now",
      "left": [
       "PCE inflation 3.8% vs 2% goal",
       "Strong Q3 growth (4.3%) and solid October jobs (+165,000)",
       "Recent speeches by Waller and Bowman highlighting the need for further tightening"
      ],
-     "right_title": "Pulls toward Hold now",
+     "left_title": "Pulls toward Raise now",
      "right": [
-      "Bond rates already moved to 4.94% for the 10-year yield",
+      "Bond rates already moved to 4.93% for the 10-year yield",
       "“No rush” and flexible timing hints from officials",
       "Desire to assess past policy impact"
-     ]
+     ],
+     "right_title": "Pulls toward Hold now"
     },
+    "title": "Weighing both sides",
     "html": "Both sides are strong. What tipped the scale toward <strong>Hold</strong> in October was that the Fed wanted time to assess its September move and watch incoming data. But with steady job growth, high inflation, and renewed calls from officials for further tightening, December remains wide open."
    },
    {
@@ -1022,11 +1022,9 @@
   ],
   "timeline": [
    {
+    "because": "the Fed decided to pause and watch. Rate cuts take months to work, so it wanted to see their effect before doing more.",
     "date_label": "September – December 2025",
-    "title": "The Fed cut its rate three times",
     "kind": "down",
-    "what": "The Fed lowered its rate by 0.25 points in September, October and December 2025, taking it from 4.25%–4.50% down to <strong>3.50%–3.75%</strong>.",
-    "why": "Hiring had slowed, and the Fed worried that people could start losing jobs. Inflation looked like it was slowly coming under control, so the Fed felt safe pressing the gas a little.",
     "people": "Borrowing got a bit cheaper (for example on credit cards and car loans), and interest earned on savings accounts dipped.",
     "sources": [
      {
@@ -1042,14 +1040,14 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm"
      }
     ],
-    "because": "the Fed decided to pause and watch. Rate cuts take months to work, so it wanted to see their effect before doing more."
+    "title": "The Fed cut its rate three times",
+    "what": "The Fed lowered its rate by 0.25 points in September, October and December 2025, taking it from 4.25%–4.50% down to <strong>3.50%–3.75%</strong>.",
+    "why": "Hiring had slowed, and the Fed worried that people could start losing jobs. Inflation looked like it was slowly coming under control, so the Fed felt safe pressing the gas a little."
    },
    {
+    "because": "the Fed was sitting still when a new problem arrived: trouble in the Middle East started pushing up energy prices.",
     "date_label": "January 28, 2026",
-    "title": "A pause: the rate stayed at 3.50%–3.75%",
     "kind": "neutral",
-    "what": "The Fed held its rate. Its statement described inflation as somewhat elevated and said job gains had remained low. Two voters wanted another cut.",
-    "why": "The Fed was balancing two worries: jobs were soft, but prices were still a little too high. Holding was the middle path.",
     "people": "Not much change. Loan and savings rates stayed about the same. At this point, most debate was about <em>when to cut again</em>, not about raising.",
     "sources": [
      {
@@ -1057,14 +1055,14 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm"
      }
     ],
-    "because": "the Fed was sitting still when a new problem arrived: trouble in the Middle East started pushing up energy prices."
+    "title": "A pause: the rate stayed at 3.50%–3.75%",
+    "what": "The Fed held its rate. Its statement described inflation as somewhat elevated and said job gains had remained low. Two voters wanted another cut.",
+    "why": "The Fed was balancing two worries: jobs were soft, but prices were still a little too high. Holding was the middle path."
    },
    {
+    "because": "the mood inside the Fed shifted. Instead of asking when do we cut?, officials began asking should we stop talking about cuts at all?",
     "date_label": "March – April 2026",
-    "title": "An energy shock: prices start climbing again",
     "kind": "up",
-    "what": "The Fed held in March and April. In April it said inflation was elevated in part reflecting the recent increase in global energy prices. Three voters objected to the statement still hinting at future cuts.",
-    "why": "When oil gets expensive, it does not just raise gasoline prices. It raises the cost of shipping, farming, flying and making things, so prices across the economy creep up.",
     "people": "Filling the car and heating the home got noticeably more expensive. Families with lower incomes and people in rural areas, who drive more, felt it most.",
     "sources": [
      {
@@ -1076,28 +1074,28 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm"
      }
     ],
-    "because": "the mood inside the Fed shifted. Instead of asking when do we cut?, officials began asking should we stop talking about cuts at all?"
+    "title": "An energy shock: prices start climbing again",
+    "what": "The Fed held in March and April. In April it said inflation was elevated in part reflecting the recent increase in global energy prices. Three voters objected to the statement still hinting at future cuts.",
+    "why": "When oil gets expensive, it does not just raise gasoline prices. It raises the cost of shipping, farming, flying and making things, so prices across the economy creep up."
    },
    {
+    "because": "the next meetings were led by a new Chair, facing the same energy-driven price problem.",
     "date_label": "May 22, 2026",
-    "title": "A new leader at the Fed",
     "kind": "neutral",
-    "what": "Kevin Warsh became Chair of the Fed. The previous Chair, Jerome Powell, stayed on the Board as a Governor.",
+    "people": "Nothing changed immediately, but markets paid close attention to how the new leadership would respond to rising prices.",
     "sources": [
      {
       "label": "Fed biography of Chair Warsh",
       "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
      }
     ],
-    "people": "Nothing changed immediately, but markets paid close attention to how the new leadership would respond to rising prices.",
-    "because": "the next meetings were led by a new Chair, facing the same energy-driven price problem."
+    "title": "A new leader at the Fed",
+    "what": "Kevin Warsh became Chair of the Fed. The previous Chair, Jerome Powell, stayed on the Board as a Governor."
    },
    {
+    "because": "everyone watched the August data closely to see whether prices would calm down on their own. They did not.",
     "date_label": "June 17 and July 29, 2026",
-    "title": "Still holding, but pressure to raise grows",
     "kind": "up",
-    "what": "In June all 12 voters agreed to hold, and the statement added a firm line: The Committee will deliver price stability. In July the Fed held again, but this time <strong>three voters wanted to raise</strong> the rate.",
-    "why": "Prices kept running hot. The hint about future cuts was gone, replaced by a promise to bring prices down. Some officials felt that words were not enough and action was needed.",
     "people": "The chance of cheaper loans soon faded. Savers kept earning similar rates. Bond markets started to expect rate rises.",
     "sources": [
      {
@@ -1109,13 +1107,15 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm"
      }
     ],
-    "because": "everyone watched the August data closely to see whether prices would calm down on their own. They did not."
+    "title": "Still holding, but pressure to raise grows",
+    "what": "In June all 12 voters agreed to hold, and the statement added a firm line: The Committee will deliver price stability. In July the Fed held again, but this time <strong>three voters wanted to raise</strong> the rate.",
+    "why": "Prices kept running hot. The hint about future cuts was gone, replaced by a promise to bring prices down. Some officials felt that words were not enough and action was needed."
    },
    {
+    "because": "the Fed concluded that waiting was no longer enough.",
     "date_label": "September 10–30, 2026 (August data)",
-    "title": "Prices hot, spending strong, jobs okay",
     "kind": "up",
-    "what": "Consumer prices (CPI) were up <strong>3.7%</strong> from a year earlier, with energy alone up <strong>20.4%</strong>. The Fed's preferred gauge (PCE) was also up <strong>3.4%</strong>, and 3.0% without food and energy. Shop sales jumped 0.8% in September. The economy grew at a 2.2% yearly pace in spring.",
+    "people": "Paychecks were rising about 3% a year, roughly the same as prices, so many families felt they were running just to stand still.",
     "sources": [
      {
       "label": "CPI (BLS)",
@@ -1134,14 +1134,14 @@
       "url": "https://www.bea.gov/data/gdp/gross-domestic-product"
      }
     ],
-    "people": "Paychecks were rising about 3% a year, roughly the same as prices, so many families felt they were running just to stand still.",
-    "because": "the Fed concluded that waiting was no longer enough."
+    "title": "Prices hot, spending strong, jobs okay",
+    "what": "Consumer prices (CPI) were up <strong>3.7%</strong> from a year earlier, with energy alone up <strong>20.4%</strong>. The Fed's preferred gauge (PCE) was also up <strong>3.4%</strong>, and 3.0% without food and energy. Shop sales jumped 0.8% in September. The economy grew at a 2.2% yearly pace in spring."
    },
    {
+    "because": "investors expected more rises to come, so longer-term borrowing costs in the market rose too.",
     "date_label": "September 16, 2026",
-    "title": "The Fed raised its rate to 3.75%–4.00%",
     "kind": "up",
-    "what": "The first rise in this cycle, by 0.25 points. All 12 voters agreed. The Fed said this will support a timelier return to 2% inflation.",
+    "people": "Rates on credit cards and many variable loans went up a little. Savings accounts and short-term deposits started paying slightly more.",
     "sources": [
      {
       "label": "Statement",
@@ -1152,15 +1152,13 @@
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm"
      }
     ],
-    "people": "Rates on credit cards and many variable loans went up a little. Savings accounts and short-term deposits started paying slightly more.",
-    "because": "investors expected more rises to come, so longer-term borrowing costs in the market rose too."
+    "title": "The Fed raised its rate to 3.75%–4.00%",
+    "what": "The first rise in this cycle, by 0.25 points. All 12 voters agreed. The Fed said this will support a timelier return to 2% inflation."
    },
    {
+    "because": "the economy started to feel tighter even without another Fed move. Some officials began saying they could take their time.",
     "date_label": "September 15 → November 27, 2026",
-    "title": "Market interest rates climbed further",
     "kind": "down",
-    "what": "The interest rate on 10-year U.S. government bonds rose to <strong>4.94%</strong>. The 2-year rate stood at 4.69%.",
-    "why": "When investors expect the Fed to keep rates high and prices to stay high, they demand more interest to lend money for years at a time.",
     "people": "Mortgage rates and many business loan rates follow the 10-year rate, so buying a house or expanding a business got more expensive within weeks.",
     "sources": [
      {
@@ -1172,14 +1170,14 @@
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
      }
     ],
-    "because": "the economy started to feel tighter even without another Fed move. Some officials began saying they could take their time."
+    "title": "Market interest rates climbed further",
+    "what": "The interest rate on 10-year U.S. government bonds rose to <strong>4.93%</strong>. The 2-year rate stood at 4.74%.",
+    "why": "When investors expect the Fed to keep rates high and prices to stay high, they demand more interest to lend money for years at a time."
    },
    {
+    "because": "incoming data continued to be monitored ahead of the December meeting.",
     "date_label": "October 28, 2026",
-    "title": "The Fed held its rate at 3.75%–4.00%",
     "kind": "neutral",
-    "what": "The Fed maintained the target range at 3.75%–4.00% by a 10–2 vote. Lisa D. Cook and Beth M. Hammack dissented, preferring a 0.25 point rise.",
-    "why": "The Fed balanced elevated inflation against recent weak hiring and higher market bond yields, choosing to pause while keeping future rises on the table.",
     "people": "Loan and savings rates remained steady for the moment, while markets turned their attention to December.",
     "sources": [
      {
@@ -1187,14 +1185,14 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
      }
     ],
-    "because": "incoming data continued to be monitored ahead of the December meeting."
+    "title": "The Fed held its rate at 3.75%–4.00%",
+    "what": "The Fed maintained the target range at 3.75%–4.00% by a 10–2 vote. Lisa D. Cook and Beth M. Hammack dissented, preferring a 0.25 point rise.",
+    "why": "The Fed balanced elevated inflation against recent weak hiring and higher market bond yields, choosing to pause while keeping future rises on the table."
    },
    {
+    "because": "our reading is that the Fed will likely hold or consider further hikes in December as incoming data clarifies inflation and labor trends.",
     "date_label": "November 6, 2026",
-    "title": "October jobs report shows solid hiring",
     "kind": "now",
-    "what": "Nonfarm payrolls rose by <strong>165,000</strong> in October, and the unemployment rate ticked down to <strong>4.1%</strong>.",
-    "why": "Employment growth bounced back from September's soft reading, demonstrating ongoing labor market resilience.",
     "people": "Job seekers found more opportunities as hiring picked up pace.",
     "sources": [
      {
@@ -1202,169 +1200,219 @@
       "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
      }
     ],
-    "because": "our reading is that the Fed will likely hold or consider further hikes in December as incoming data clarifies inflation and labor trends."
+    "title": "October jobs report shows solid hiring",
+    "what": "Nonfarm payrolls rose by <strong>165,000</strong> in October, and the unemployment rate ticked down to <strong>4.1%</strong>.",
+    "why": "Employment growth bounced back from September's soft reading, demonstrating ongoing labor market resilience."
    }
   ],
   "choices": [
    {
-    "option": "hold",
-    "rank_label": "Most likely",
-    "title": "Hold: keep the rate at 3.75%–4.00%",
-    "meaning": "the Fed keeps its foot where it is on the brake, choosing to assess incoming economic reports before making its next move.",
-    "for": [
-     "<strong>The market did some of the work.</strong> Higher bond rates already make mortgages and business loans dearer, which cools spending in the same way a Fed rise would.",
-     "<strong>Officials signalled patience.</strong> Waller said rises need not need to come at back-to-back meetings.",
-     "<strong>The September rise needs time to work.</strong> It has only been a couple of months since the hike."
-    ],
     "against": [
      "<strong>Inflation is far from the goal.</strong> At 3.8% vs 2%, and officials note that inflation has proven to be more persistent than anticipated.",
      "<strong>Two officials dissented.</strong> Cook and Hammack voted to raise rates in October, showing strong appetite for tighter policy.",
      "<strong>The economy looks strong.</strong> Q3 growth came in at 4.3% and October jobs added 165,000, meaning the economy can handle a higher rate."
     ],
     "everyday": "loan and savings rates stay roughly where they are for now. Markets now focus on December, where another rise remains a strong possibility.",
-    "prob": 65
+    "for": [
+     "<strong>The market did some of the work.</strong> Higher bond rates already make mortgages and business loans dearer, which cools spending in the same way a Fed rise would.",
+     "<strong>Officials signalled patience.</strong> Waller said rises need not need to come at back-to-back meetings.",
+     "<strong>The September rise needs time to work.</strong> It has only been a couple of months since the hike."
+    ],
+    "meaning": "the Fed keeps its foot where it is on the brake, choosing to assess incoming economic reports before making its next move.",
+    "option": "hold",
+    "prob": 65,
+    "rank_label": "Most likely",
+    "title": "Hold: keep the rate at 3.75%–4.00%"
    },
    {
-    "option": "raise",
-    "rank_label": "Close second",
-    "title": "Raise: up 0.25 points, to 4.00%–4.25%",
-    "meaning": "the Fed presses the brake a little harder to show it is serious about bringing prices down.",
+    "against": [
+     "<strong>Officials said timing is flexible.</strong> They have openly said rises do not need to happen at every meeting."
+    ],
+    "everyday": "credit card and other variable loan rates would rise a little further. Savings accounts would pay a bit more.",
     "for": [
      "<strong>Prices have been too high for over five years.</strong> Officials worry people will start to see high inflation as normal.",
      "<strong>Energy and AI-related pressures.</strong> Upward pressures from energy and AI demand continue to flow through to core goods and services.",
      "<strong>Dissenting votes and speeches.</strong> Two members wanted to raise in October, and recent speeches by Waller point to the need for further tightening sooner rather than later.",
      "<strong>Hiring bounced back.</strong> October added 165,000 jobs, showing the labor market is robust enough to absorb higher rates."
     ],
-    "against": [
-     "<strong>Officials said timing is flexible.</strong> They have openly said rises do not need to happen at every meeting."
-    ],
-    "everyday": "credit card and other variable loan rates would rise a little further. Savings accounts would pay a bit more.",
-    "prob": 33
+    "meaning": "the Fed presses the brake a little harder to show it is serious about bringing prices down.",
+    "option": "raise",
+    "prob": 33,
+    "rank_label": "Close second",
+    "title": "Raise: up 0.25 points, to 4.00%–4.25%"
    },
    {
-    "option": "cut",
-    "rank_label": "Unlikely",
-    "title": "Cut: lower the rate",
-    "meaning": "the Fed would switch from the brake to the gas, reversing its September decision.",
-    "for": [
-     "<strong>Only in an emergency:</strong> for example a sudden market crash, a financial firm getting into serious trouble, or a sharp jump in layoffs."
-    ],
     "against": [
      "<strong>The Fed just raised in September.</strong> Cutting now would confuse people and damage its credibility.",
      "<strong>Inflation is moving the wrong way.</strong> Cutting would add fuel to rising prices."
     ],
     "everyday": "loans would get slightly cheaper, but the surprise itself would likely signal that something had gone badly wrong in the economy.",
-    "prob": 2
+    "for": [
+     "<strong>Only in an emergency:</strong> for example a sudden market crash, a financial firm getting into serious trouble, or a sharp jump in layoffs."
+    ],
+    "meaning": "the Fed would switch from the brake to the gas, reversing its September decision.",
+    "option": "cut",
+    "prob": 2,
+    "rank_label": "Unlikely",
+    "title": "Cut: lower the rate"
    }
   ],
   "change": {
-   "lead": "Our 65% / 33% / 2% guess is based on what we know today. New information arrives almost every day. Some of it can move our view a lot. Here is what we are watching, and why each item matters.",
-   "intro_title": "Why upcoming reports matter for December",
    "intro": "The Fed just held in October. Now, every report released before the December meeting will shape whether the Fed decides to raise rates then. Here is what we are watching.",
-   "reports": {
-    "producer_price_index_ppi": {
-     "why": "Business costs today often become shop prices a few months later. It is an early warning.",
-     "trigger": "A big jump would add to the case for a December rise."
-    },
-    "retail_sales": {
-     "why": "If spending stays strong, the economy can handle a higher rate, and demand keeps pushing prices up.",
-     "trigger": "Another solid gain → leans toward a rise. A drop → leans toward hold."
-    },
-    "weekly_jobless_claims": {
-     "why": "The fastest signal of layoffs. Right now it is very low (about 189,000).",
-     "trigger": "A steady climb toward 250,000 or more → hold firms up."
-    },
-    "housing_starts": {
-     "why": "Housing reacts first to higher mortgage rates. A sharp fall would show the brake is already biting.",
-     "trigger": "A big drop → leans toward hold."
-    },
-    "durable_goods_orders": {
-     "why": "Shows whether businesses are still investing heavily.",
-     "trigger": "Small effect on its own."
-    },
-    "gdp_q3_first_estimate_pce_pric": {
-     "why": "Key inputs for December to gauge summer growth and inflation.",
-     "trigger": "Stronger growth or hot PCE prices → raises chance of a December hike."
-    },
-    "pce_prices_and_spending": {
-     "why": "The Fed's official inflation target is measured here.",
-     "trigger": "Core PCE staying around 3% or higher keeps pressure on the Fed."
-    },
-    "employment_cost_index": {
-     "why": "Fast pay growth can keep service prices high.",
-     "trigger": "Higher wage pressures support rate hikes."
-    },
-    "job_openings_jolts": {
-     "why": "Shows demand for workers.",
-     "trigger": "A sharp drop would signal labor cooling."
-    },
-    "jobs_report": {
-     "why": "Shows whether hiring trends remain robust.",
-     "trigger": "Weak job gains again → hold; strong gains → raise."
-    },
-    "consumer_price_index_cpi": {
-     "why": "Key early indicator of consumer price trends.",
-     "trigger": "Hot CPI readings increase pressure for December."
-    }
-   },
-   "other_title": "Other things that could move our view",
+   "intro_title": "Why upcoming reports matter for December",
+   "lead": "Our 65% / 33% / 2% guess is based on what we know today. New information arrives almost every day. Some of it can move our view a lot. Here is what we are watching, and why each item matters.",
    "other": [
     "<strong>Oil and the Middle East.</strong> Energy is the main driver of today's inflation. A new jump in oil would make a December rise more likely.",
     "<strong>Bond market rates.</strong> If the 10-year yield falls back sharply, borrowing conditions loosen and a December hike becomes more likely.",
     "<strong>Regional Fed bank presidents' speeches.</strong> Their comments will reveal how many officials share the view of the two dissenters and governors Waller and Bowman.",
     "<strong>A financial shock.</strong> A sudden market fall or trouble at a big financial firm would almost certainly push the Fed to hold."
-   ]
+   ],
+   "other_title": "Other things that could move our view",
+   "reports": {
+    "consumer_price_index_cpi": {
+     "trigger": "Hot CPI readings increase pressure for December.",
+     "why": "Key early indicator of consumer price trends."
+    },
+    "durable_goods_orders": {
+     "trigger": "Small effect on its own.",
+     "why": "Shows whether businesses are still investing heavily."
+    },
+    "employment_cost_index": {
+     "trigger": "Higher wage pressures support rate hikes.",
+     "why": "Fast pay growth can keep service prices high."
+    },
+    "gdp_q3_first_estimate_pce_pric": {
+     "trigger": "Stronger growth or hot PCE prices → raises chance of a December hike.",
+     "why": "Key inputs for December to gauge summer growth and inflation."
+    },
+    "job_openings_jolts": {
+     "trigger": "A sharp drop would signal labor cooling.",
+     "why": "Shows demand for workers."
+    },
+    "jobs_report": {
+     "trigger": "Weak job gains again → hold; strong gains → raise.",
+     "why": "Shows whether hiring trends remain robust."
+    },
+    "pce_prices_and_spending": {
+     "trigger": "Core PCE staying around 3% or higher keeps pressure on the Fed.",
+     "why": "The Fed's official inflation target is measured here."
+    },
+    "producer_price_index_ppi": {
+     "trigger": "A big jump would add to the case for a December rise.",
+     "why": "Business costs today often become shop prices a few months later. It is an early warning."
+    },
+    "housing_starts": {
+     "trigger": "A big drop → leans toward hold.",
+     "why": "Housing reacts first to higher mortgage rates. A sharp fall would show the brake is already biting."
+    },
+    "retail_sales": {
+     "trigger": "Another solid gain → leans toward a rise. A drop → leans toward hold.",
+     "why": "If spending stays strong, the economy can handle a higher rate, and demand keeps pushing prices up."
+    },
+    "weekly_jobless_claims": {
+     "trigger": "A steady climb toward 250,000 or more → hold firms up.",
+     "why": "The fastest signal of layoffs. Right now it is very low (about 189,000)."
+    }
+   }
   },
   "report_card": [
    {
     "area": "Prices",
-    "grade": "red",
-    "one": "Things cost 3.8% more than a year ago, far above the 2% goal.",
-    "look": "The Fed's preferred price gauge (PCE, up 3.8%), core PCE (up 3.3%), and consumer prices (CPI).",
-    "why": "The Fed's official measure (PCE) is well above the goal, and prices have been above target for over five years. Energy and AI-related demand continue to keep core pressures elevated. Business costs (PPI) are up 6.5%.",
     "change": "Several months of core prices rising 0.2% a month or less, and energy prices falling back.",
-    "matters": "This is the main reason the Fed raised rates in September and why two members dissented in October."
+    "grade": "red",
+    "look": "The Fed's preferred price gauge (PCE, up 3.8%), core PCE (up 3.3%), and consumer prices (CPI).",
+    "matters": "This is the main reason the Fed raised rates in September and why two members dissented in October.",
+    "one": "Things cost 3.8% more than a year ago, far above the 2% goal.",
+    "why": "The Fed's official measure (PCE) is well above the goal, and prices have been above target for over five years. Energy and AI-related demand continue to keep core pressures elevated. Business costs (PPI) are up 6.5%."
    },
    {
     "area": "Jobs",
-    "grade": "green",
-    "one": "Hiring bounced back with 165,000 new jobs, and unemployment ticked down to 4.1%.",
-    "look": "New jobs each month, the unemployment rate, weekly claims for unemployment benefits, and job openings.",
-    "why": "<em>Good news:</em> unemployment is low at 4.1%, weekly layoff claims are very low (189,000), and October job gains rebounded solidly to 165,000.",
     "change": "Rising layoff claims or a jump in unemployment → red/amber.",
-    "matters": "A robust job market gives the Fed more room to raise rates without harming workers."
+    "grade": "green",
+    "look": "New jobs each month, the unemployment rate, weekly claims for unemployment benefits, and job openings.",
+    "matters": "A robust job market gives the Fed more room to raise rates without harming workers.",
+    "one": "Hiring bounced back with 165,000 new jobs, and unemployment ticked down to 4.1%.",
+    "why": "<em>Good news:</em> unemployment is low at 4.1%, weekly layoff claims are very low (189,000), and October job gains rebounded solidly to 165,000."
    },
    {
     "area": "Growth",
-    "grade": "green",
-    "one": "The economy is growing at a solid pace, and people are still spending.",
-    "look": "GDP (gross domestic product, the total value of everything the country produces), consumer spending and retail sales.",
-    "why": "The economy grew at a 4.3% yearly pace in Q3, and an Atlanta Fed model estimates about 2.9% for the current quarter. Businesses are investing heavily, especially in artificial intelligence.",
     "change": "A sharp drop in spending or a weak official GDP number → yellow.",
-    "matters": "A strong economy can handle higher rates, giving the Fed room to raise without causing a recession."
+    "grade": "green",
+    "look": "GDP (gross domestic product, the total value of everything the country produces), consumer spending and retail sales.",
+    "matters": "A strong economy can handle higher rates, giving the Fed room to raise without causing a recession.",
+    "one": "The economy is growing at a solid pace, and people are still spending.",
+    "why": "The economy grew at a 4.3% yearly pace in Q3, and an Atlanta Fed model estimates about 2.9% for the current quarter. Businesses are investing heavily, especially in artificial intelligence."
    },
    {
     "area": "Money markets",
-    "grade": "amber",
-    "one": "Borrowing costs jumped, but lenders are still lending calmly.",
-    "look": "U.S. government bond rates (Treasury yields), the extra interest risky companies pay to borrow (credit spreads), and market expectations for inflation.",
-    "why": "<em>Worrying:</em> the 10-year bond rate rose to 4.94%, making mortgages and loans more expensive. <em>Reassuring:</em> risky companies still borrow easily (spread of 3.77%), and investors still expect inflation of only about 2.15% a year over the long run.",
     "change": "Credit spreads widening sharply or stock markets falling hard → red. Bond rates settling down → green.",
-    "matters": "Higher market rates are already slowing the economy, which is one reason the Fed paused in October."
+    "grade": "amber",
+    "look": "U.S. government bond rates (Treasury yields), the extra interest risky companies pay to borrow (credit spreads), and market expectations for inflation.",
+    "matters": "Higher market rates are already slowing the economy, which is one reason the Fed paused in October.",
+    "one": "Borrowing costs jumped, but lenders are still lending calmly.",
+    "why": "<em>Worrying:</em> the 10-year bond rate rose to 4.93%, making mortgages and loans more expensive. <em>Reassuring:</em> risky companies still borrow easily (spread of 3.68%), and investors still expect inflation of only about 2.15% a year over the long run."
    }
   ],
   "indicators": {
-   "consumer_price_index_cpi_all_items": {
-    "now_label": "Too high",
+   "10_year_inflation_expectation_from_bon": {
+    "now_label": "Calm",
+    "now_tone": "good",
+    "what": "by comparing two kinds of government bonds (one protected against inflation and one not), we can work out how much inflation investors expect on average over the next 10 years.",
+    "why": "at 2.15%, investors still believe inflation will settle near 2–2.5% in the long run."
+   },
+   "10_year_treasury_yield": {
+    "now_label": "Big jump",
     "now_tone": "bad",
-    "what": "the government checks the prices of thousands of everyday things, like food, rent, gasoline, clothes, and doctor visits, and compares them with a year ago.",
-    "why": "it is the most-watched price report in the country because it comes out first each month, showing a 0.4% monthly rise in October."
+    "what": "the interest the government pays to borrow for ten years.",
+    "why": "at 4.93%, mortgage rates and business loans follow this rate, making borrowing more expensive."
+   },
+   "2_year_treasury_yield": {
+    "now_label": "Rising",
+    "now_tone": "mixed",
+    "what": "the interest the government pays to borrow for two years.",
+    "why": "at 4.74%, this rate is driven by what investors think the Fed will do over the next two years."
+   },
+   "30_year_treasury_yield": {
+    "now_label": "High, steady",
+    "now_tone": "info",
+    "what": "the interest the government pays to borrow for thirty years.",
+    "why": "at 5.31%, it shows the long-term cost of government borrowing."
+   },
+   "3_month_treasury_bill": {
+    "now_label": "Pricing in rises",
+    "now_tone": "mixed",
+    "what": "the interest rate the U.S. government pays to borrow for three months.",
+    "why": "at 4.32%, it remains above the Fed's target rate, reflecting expectations of further rate actions."
+   },
+   "average_hourly_pay": {
+    "now_label": "Not keeping up",
+    "now_tone": "mixed",
+    "what": "the average hourly wage for workers.",
+    "why": "pay is rising about 3.1% while prices are rising faster, so many workers are slowly losing buying power."
+   },
+   "bank_of_england_rate": {
+    "now_label": "For comparison",
+    "now_tone": "info",
+    "what": "the main interest rate in the United Kingdom.",
+    "why": "at 3.75%, the UK is holding steady for now."
+   },
+   "continuing_jobless_claims": {
+    "now_label": "Watch",
+    "now_tone": "info",
+    "what": "the number of people still receiving unemployment benefits.",
+    "why": "at 1,697,000, this is declining, showing people are finding new jobs relatively quickly."
    },
    "core_cpi_without_food_and_energy": {
     "now_label": "Calmer, but watch",
     "now_tone": "mixed",
     "what": "the same price check, but with food and energy removed. Those two jump up and down with weather, wars and harvests, so economists take them out to see the slower, steadier trend underneath.",
     "why": "October core CPI rose 0.3% in the month, showing persistent underlying price pressures."
+   },
+   "core_pce_without_food_and_energy": {
+    "now_label": "A full point above goal",
+    "now_tone": "bad",
+    "what": "the Fed's official price measure, with food and energy removed to show the underlying trend.",
+    "why": "at 3.3%, it is still over a full percentage point above the goal, even after removing energy."
    },
    "cpi_energy": {
     "now_label": "Main cause",
@@ -1378,119 +1426,11 @@
     "what": "the cost of rent, and an estimate of what homeowners would pay to rent their own home.",
     "why": "shelter costs rose 0.3% in October, contributing to ongoing core price pressures."
    },
-   "pce_prices_the_fed_s_official_target": {
+   "consumer_price_index_cpi_all_items": {
     "now_label": "Too high",
     "now_tone": "bad",
-    "what": "the Personal Consumption Expenditures price index, from the Commerce Department. Like CPI, it tracks prices, but it covers a wider range of spending.",
-    "why": "this is the number the Fed's 2% goal is actually based on. At 3.8%, it is 1.8 points above target."
-   },
-   "core_pce_without_food_and_energy": {
-    "now_label": "A full point above goal",
-    "now_tone": "bad",
-    "what": "the Fed's official price measure, with food and energy removed to show the underlying trend.",
-    "why": "at 3.3%, it is still over a full percentage point above the goal, even after removing energy."
-   },
-   "producer_price_index_ppi_final_demand": {
-    "now_label": "Pipeline pressure",
-    "now_tone": "bad",
-    "what": "prices that businesses charge each other, for example what a factory charges a shop.",
-    "why": "at +6.5% vs a year ago (+0.3% in the month for October), business costs provide an early warning of shop price pressures."
-   },
-   "10_year_inflation_expectation_from_bon": {
-    "now_label": "Calm",
-    "now_tone": "good",
-    "what": "by comparing two kinds of government bonds (one protected against inflation and one not), we can work out how much inflation investors expect on average over the next 10 years.",
-    "why": "at 2.15%, investors still believe inflation will settle near 2–2.5% in the long run."
-   },
-   "new_jobs_nonfarm_payrolls": {
-    "now_label": "Solid hiring",
-    "now_tone": "good",
-    "what": "the change in the number of people on company and government payrolls (farm jobs are counted separately).",
-    "why": "165,000 shows a healthy rebound in hiring for October."
-   },
-   "unemployment_rate": {
-    "now_label": "Low",
-    "now_tone": "good",
-    "what": "the share of people who want a job, and are actively looking, but do not have one.",
-    "why": "4.1% is low by historical standards and shows a solid labor market."
-   },
-   "average_hourly_pay": {
-    "now_label": "Not keeping up",
-    "now_tone": "mixed",
-    "what": "the average hourly wage for workers.",
-    "why": "pay is rising about 3.1% while prices are rising faster, so many workers are slowly losing buying power."
-   },
-   "labour_force_participation": {
-    "now_label": "Stable",
-    "now_tone": "info",
-    "what": "the share of all adults who are either working or looking for work.",
-    "why": "at 61.9%, it is steady, suggesting the low unemployment rate is genuine."
-   },
-   "weekly_jobless_claims_new": {
-    "now_label": "Very few layoffs",
-    "now_tone": "good",
-    "what": "how many people applied for unemployment benefits for the first time in a given week.",
-    "why": "at 189,000, this is very low. It shows companies are holding on to workers."
-   },
-   "continuing_jobless_claims": {
-    "now_label": "Watch",
-    "now_tone": "info",
-    "what": "the number of people still receiving unemployment benefits.",
-    "why": "at 1,697,000, this is declining, showing people are finding new jobs relatively quickly."
-   },
-   "job_openings_jolts": {
-    "now_label": "Stabilizing",
-    "now_tone": "mixed",
-    "what": "the number of jobs companies are trying to fill, from the JOLTS report.",
-    "why": "at 7.5 million, open positions show ongoing demand for labor."
-   },
-   "quit_rate": {
-    "now_label": "Stable",
-    "now_tone": "mixed",
-    "what": "the share of workers who quit their job in a month, usually to take a better one.",
-    "why": "at 2.1%, worker confidence ticked up slightly but remains relatively subdued."
-   },
-   "real_gdp_growth_spring": {
-    "now_label": "Solid",
-    "now_tone": "good",
-    "what": "GDP (gross domestic product) is the total value of everything the country produces, adjusted for inflation.",
-    "why": "4.3% yearly pace in Q3 is well above the roughly 2% considered healthy and normal for the U.S."
-   },
-   "gdpnow_model_estimate_summer": {
-    "now_label": "Strong (estimate)",
-    "now_tone": "good",
-    "what": "a computer model run by the Atlanta Fed that estimates GDP before the official number is released.",
-    "why": "2.9% indicates strong current-quarter growth, supporting the view that the economy can handle higher rates."
-   },
-   "retail_sales": {
-    "now_label": "Strong spending",
-    "now_tone": "good",
-    "what": "total sales at shops, restaurants, petrol stations and online stores.",
-    "why": "consumer spending is about two-thirds of the U.S. economy. A 0.2% monthly rise means demand is still robust."
-   },
-   "real_consumer_spending": {
-    "now_label": "Flat",
-    "now_tone": "mixed",
-    "what": "how much more people actually bought, after taking out the effect of higher prices.",
-    "why": "at −0.0% in the month, spending flattened out."
-   },
-   "real_after_tax_income": {
-    "now_label": "Declining",
-    "now_tone": "bad",
-    "what": "the money people have left after taxes, adjusted for price rises.",
-    "why": "at +0.5% in the month, incomes rose after adjusting for inflation."
-   },
-   "personal_saving_rate": {
-    "now_label": "Low",
-    "now_tone": "mixed",
-    "what": "the share of after-tax income that people save instead of spend.",
-    "why": "4.1% indicates families are maintaining reasonable savings buffers."
-   },
-   "fed_s_target_range_federal_funds_rate": {
-    "now_label": "Held steady",
-    "now_tone": "info",
-    "what": "the interest rate banks charge each other for overnight loans. The Fed sets a range and keeps the actual rate inside it.",
-    "why": "at 3.75%–4.00%, this is the main pedal the Fed controls."
+    "what": "the government checks the prices of thousands of everyday things, like food, rent, gasoline, clothes, and doctor visits, and compares them with a year ago.",
+    "why": "it is the most-watched price report in the country because it comes out first each month, showing a 0.4% monthly rise in October."
    },
    "effective_federal_funds_rate": {
     "now_label": "Mid-range",
@@ -1498,35 +1438,11 @@
     "what": "the actual average rate banks paid each other for overnight loans, published by the New York Fed.",
     "why": "at 3.88%, it confirms the Fed's target range is working as intended."
    },
-   "3_month_treasury_bill": {
-    "now_label": "Pricing in rises",
-    "now_tone": "mixed",
-    "what": "the interest rate the U.S. government pays to borrow for three months.",
-    "why": "at 4.35%, it remains above the Fed's target rate, reflecting expectations of further rate actions."
-   },
-   "2_year_treasury_yield": {
-    "now_label": "Rising",
-    "now_tone": "mixed",
-    "what": "the interest the government pays to borrow for two years.",
-    "why": "at 4.69%, this rate is driven by what investors think the Fed will do over the next two years."
-   },
-   "10_year_treasury_yield": {
-    "now_label": "Big jump",
-    "now_tone": "bad",
-    "what": "the interest the government pays to borrow for ten years.",
-    "why": "at 4.94%, mortgage rates and business loans follow this rate, making borrowing more expensive."
-   },
-   "30_year_treasury_yield": {
-    "now_label": "High, steady",
+   "european_central_bank_deposit_rate": {
+    "now_label": "For comparison",
     "now_tone": "info",
-    "what": "the interest the government pays to borrow for thirty years.",
-    "why": "at 5.33%, it shows the long-term cost of government borrowing."
-   },
-   "high_yield_credit_spread": {
-    "now_label": "Lenders calm",
-    "now_tone": "good",
-    "what": "the extra interest that riskier companies pay to borrow, on top of what the government pays.",
-    "why": "at 3.77%, it is low, meaning lenders are calm and businesses can still access credit."
+    "what": "the main interest rate for the euro area.",
+    "why": "at 2.50%, it is much lower than the U.S. rate."
    },
    "fed_officials_end_2026_rate_forecast_d": {
     "now_label": "One more rise expected",
@@ -1534,11 +1450,47 @@
     "what": "four times a year, each of the 18 Fed officials writes down where they think the rate should be at the end of the year.",
     "why": "at median 3.6%, it shows that officials expect further adjustments over time."
    },
+   "fed_s_target_range_federal_funds_rate": {
+    "now_label": "Held steady",
+    "now_tone": "info",
+    "what": "the interest rate banks charge each other for overnight loans. The Fed sets a range and keeps the actual rate inside it.",
+    "why": "at 3.75%–4.00%, this is the main pedal the Fed controls."
+   },
    "futures_market_odds_of_a_rise_by_decem": {
     "now_label": "Second-hand",
     "now_tone": "info",
     "what": "investors trade contracts that pay out based on future Fed rates. Governor Waller quoted futures traders seeing about an 85% chance of at least one rise by December.",
     "why": "markets strongly expect a rise by December."
+   },
+   "gdpnow_model_estimate_summer": {
+    "now_label": "Strong (estimate)",
+    "now_tone": "good",
+    "what": "a computer model run by the Atlanta Fed that estimates GDP before the official number is released.",
+    "why": "2.9% indicates strong current-quarter growth, supporting the view that the economy can handle higher rates."
+   },
+   "high_yield_credit_spread": {
+    "now_label": "Lenders calm",
+    "now_tone": "good",
+    "what": "the extra interest that riskier companies pay to borrow, on top of what the government pays.",
+    "why": "at 3.68%, it is low, meaning lenders are calm and businesses can still access credit."
+   },
+   "job_openings_jolts": {
+    "now_label": "Stabilizing",
+    "now_tone": "mixed",
+    "what": "the number of jobs companies are trying to fill, from the JOLTS report.",
+    "why": "at 7.5 million, open positions show ongoing demand for labor."
+   },
+   "labour_force_participation": {
+    "now_label": "Stable",
+    "now_tone": "info",
+    "what": "the share of all adults who are either working or looking for work.",
+    "why": "at 61.9%, it is steady, suggesting the low unemployment rate is genuine."
+   },
+   "new_jobs_nonfarm_payrolls": {
+    "now_label": "Solid hiring",
+    "now_tone": "good",
+    "what": "the change in the number of people on company and government payrolls (farm jobs are counted separately).",
+    "why": "165,000 shows a healthy rebound in hiring for October."
    },
    "oil_price_wti_crude": {
     "now_label": "High",
@@ -1546,38 +1498,86 @@
     "what": "the price of a barrel of U.S. crude oil.",
     "why": "at $82.24, oil remains elevated, keeping energy prices and overall inflation high."
    },
+   "pce_prices_the_fed_s_official_target": {
+    "now_label": "Too high",
+    "now_tone": "bad",
+    "what": "the Personal Consumption Expenditures price index, from the Commerce Department. Like CPI, it tracks prices, but it covers a wider range of spending.",
+    "why": "this is the number the Fed's 2% goal is actually based on. At 3.8%, it is 1.8 points above target."
+   },
+   "personal_saving_rate": {
+    "now_label": "Low",
+    "now_tone": "mixed",
+    "what": "the share of after-tax income that people save instead of spend.",
+    "why": "4.1% indicates families are maintaining reasonable savings buffers."
+   },
+   "producer_price_index_ppi_final_demand": {
+    "now_label": "Pipeline pressure",
+    "now_tone": "bad",
+    "what": "prices that businesses charge each other, for example what a factory charges a shop.",
+    "why": "at +6.5% vs a year ago (+0.3% in the month for October), business costs provide an early warning of shop price pressures."
+   },
+   "quit_rate": {
+    "now_label": "Stable",
+    "now_tone": "mixed",
+    "what": "the share of workers who quit their job in a month, usually to take a better one.",
+    "why": "at 2.1%, worker confidence ticked up slightly but remains relatively subdued."
+   },
+   "real_after_tax_income": {
+    "now_label": "Declining",
+    "now_tone": "bad",
+    "what": "the money people have left after taxes, adjusted for price rises.",
+    "why": "at +0.5% in the month, incomes rose after adjusting for inflation."
+   },
+   "real_consumer_spending": {
+    "now_label": "Flat",
+    "now_tone": "mixed",
+    "what": "how much more people actually bought, after taking out the effect of higher prices.",
+    "why": "at −0.0% in the month, spending flattened out."
+   },
+   "real_gdp_growth_spring": {
+    "now_label": "Solid",
+    "now_tone": "good",
+    "what": "GDP (gross domestic product) is the total value of everything the country produces, adjusted for inflation.",
+    "why": "4.3% yearly pace in Q3 is well above the roughly 2% considered healthy and normal for the U.S."
+   },
+   "retail_sales": {
+    "now_label": "Strong spending",
+    "now_tone": "good",
+    "what": "total sales at shops, restaurants, petrol stations and online stores.",
+    "why": "consumer spending is about two-thirds of the U.S. economy. A 0.2% monthly rise means demand is still robust."
+   },
    "u_s_gasoline_regular": {
     "now_label": "Elevated",
     "now_tone": "bad",
     "what": "the average price at the pump across the country.",
     "why": "at $3.642 a gallon, it hurts family budgets and shapes how people feel about inflation."
    },
-   "european_central_bank_deposit_rate": {
-    "now_label": "For comparison",
-    "now_tone": "info",
-    "what": "the main interest rate for the euro area.",
-    "why": "at 2.50%, it is much lower than the U.S. rate."
+   "unemployment_rate": {
+    "now_label": "Low",
+    "now_tone": "good",
+    "what": "the share of people who want a job, and are actively looking, but do not have one.",
+    "why": "4.1% is low by historical standards and shows a solid labor market."
    },
-   "bank_of_england_rate": {
-    "now_label": "For comparison",
-    "now_tone": "info",
-    "what": "the main interest rate in the United Kingdom.",
-    "why": "at 3.75%, the UK is holding steady for now."
+   "weekly_jobless_claims_new": {
+    "now_label": "Very few layoffs",
+    "now_tone": "good",
+    "what": "how many people applied for unemployment benefits for the first time in a given week.",
+    "why": "at 189,000, this is very low. It shows companies are holding on to workers."
    }
   },
   "said": [
    {
     "n": "Vice Chair Michelle Bowman",
-    "v": "Modernizing Banking Supervision: A Shared Agenda for the Americas",
-    "p": "Speech in Brasília, Brazil",
-    "r": "2026-11-25",
-    "pv": "Discount Rate Minutes",
-    "s": "Federal Reserve",
-    "u": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
     "now": [
      "now-info",
      "Banking supervision and supervisory effectiveness"
     ],
+    "p": "Speech in Brasília, Brazil",
+    "pv": "Discount Rate Minutes",
+    "r": "2026-11-25",
+    "s": "Federal Reserve",
+    "u": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
+    "v": "Modernizing Banking Supervision: A Shared Agenda for the Americas",
     "w": [
      "What it said: discussed modernizing bank supervision and regulatory frameworks, emphasizing that supervisors must translate information into timely, decisive action.",
      "Why it matters: highlights leadership focus on supervisory effectiveness and risk mitigation across the financial system."
@@ -1585,16 +1585,16 @@
    },
    {
     "n": "Discount Rate Minutes",
-    "v": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-    "p": "Board meetings",
-    "r": "2026-11-24",
-    "pv": "October 27–28 FOMC minutes",
-    "s": "Federal Reserve",
-    "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
     "now": [
      "now-info",
      "Discount rate meetings minutes released"
     ],
+    "p": "Board meetings",
+    "pv": "October 27–28 FOMC minutes",
+    "r": "2026-11-24",
+    "s": "Federal Reserve",
+    "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+    "v": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
     "w": [
      "What it said: released the minutes from the Board meetings on October 19 and October 28, 2026, reviewing and determining the discount rates provided to depository institutions through the discount window.",
      "Why it matters: provides official transparency on the Board's administrative discount rate discussions distinct from FOMC rate decisions."
@@ -1602,16 +1602,16 @@
    },
    {
     "n": "Governor Lisa Cook",
-    "v": "The U.S. Economy in Global Context",
-    "p": "Speech in Santiago, Chile",
-    "r": "2026-11-20",
-    "pv": "—",
-    "s": "Federal Reserve",
-    "u": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
     "now": [
      "now-info",
      "Global economy and artificial intelligence"
     ],
+    "p": "Speech in Santiago, Chile",
+    "pv": "—",
+    "r": "2026-11-20",
+    "s": "Federal Reserve",
+    "u": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+    "v": "The U.S. Economy in Global Context",
     "w": [
      "What it said: discussed global economic connections, geopolitical shocks, energy price transmission, trade shifts, and the extraordinary buildout of artificial intelligence infrastructure.",
      "Why it matters: highlights how global supply shocks and technological buildouts influence domestic economic conditions and potential output."
@@ -1619,16 +1619,16 @@
    },
    {
     "n": "Governor Christopher Waller",
-    "v": "Opening Remarks at College Fed Challenge Finals",
-    "p": "Speech in Washington, D.C.",
-    "r": "2026-11-20",
-    "pv": "—",
-    "s": "Federal Reserve",
-    "u": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
     "now": [
      "now-info",
      "College Fed Challenge and monetary policy framing"
     ],
+    "p": "Speech in Washington, D.C.",
+    "pv": "—",
+    "r": "2026-11-20",
+    "s": "Federal Reserve",
+    "u": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
+    "v": "Opening Remarks at College Fed Challenge Finals",
     "w": [
      "What it said: welcomed student finalists and compared the student policy presentations to the actual deliberations of the FOMC.",
      "Why it matters: reinforces the Fed's commitment to clear public communication and the rigorous analytical process behind rate decisions."
@@ -1636,16 +1636,16 @@
    },
    {
     "n": "Vice Chair Philip Jefferson",
-    "v": "Monetary Policy amid Frequent and Complex Shocks",
-    "p": "Speech in Brasília, Brazil",
-    "r": "2026-11-19",
-    "pv": "—",
-    "s": "Federal Reserve",
-    "u": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
     "now": [
      "now-info",
      "Economic shocks and monetary policy"
     ],
+    "p": "Speech in Brasília, Brazil",
+    "pv": "—",
+    "r": "2026-11-19",
+    "s": "Federal Reserve",
+    "u": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+    "v": "Monetary Policy amid Frequent and Complex Shocks",
     "w": [
      "What it said: discussed how central bankers assess and confront economic shocks, noting that energy price shocks push up inflation while weighing on real incomes, and highlighting the complex supply and demand effects of artificial intelligence.",
      "Why it matters: provides insight into how Fed leadership weighs opposing economic forces when deciding interest rate policy."
@@ -1653,16 +1653,16 @@
    },
    {
     "n": "October 27–28 FOMC Minutes",
-    "v": "Minutes of the Federal Open Market Committee, October 27–28, 2026",
-    "p": "Oct 2026 meeting",
-    "r": "2026-11-18",
-    "pv": "October 28 statement",
-    "s": "Federal Reserve",
-    "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
     "now": [
      "now-info",
      "FOMC meeting minutes released"
     ],
+    "p": "Oct 2026 meeting",
+    "pv": "October 28 statement",
+    "r": "2026-11-18",
+    "s": "Federal Reserve",
+    "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+    "v": "Minutes of the Federal Open Market Committee, October 27–28, 2026",
     "w": [
      "What it said: detailed the economic and financial conditions considered by the Committee during its October 27–28 meeting where it voted 10–2 to hold rates.",
      "Why it matters: provides deeper insight into the debate among officials regarding persistent inflation and the decision to pause."
@@ -1670,16 +1670,16 @@
    },
    {
     "n": "Governor Michael Barr",
-    "v": "Investing in America’s Underserved Communities",
-    "p": "Speech in New York",
-    "r": "2026-11-18",
-    "pv": "—",
-    "s": "Federal Reserve",
-    "u": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
     "now": [
      "now-info",
      "Community investment and economic outlook"
     ],
+    "p": "Speech in New York",
+    "pv": "—",
+    "r": "2026-11-18",
+    "s": "Federal Reserve",
+    "u": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
+    "v": "Investing in America’s Underserved Communities",
     "w": [
      "What it said: noted overall economic strength with low unemployment, solid consumer spending, and robust business investment, but emphasized that inflation is too high and that further rate rises may be appropriate to return inflation to 2 percent.",
      "Why it matters: reaffirms that senior officials remain focused on bringing down persistent inflation through potential further tightening."
@@ -1687,16 +1687,16 @@
    },
    {
     "n": "Governor Michelle Bowman",
-    "v": "Bringing inflation down remains a priority",
-    "p": "Speech at Council on Foreign Relations",
-    "r": "2026-11-10",
-    "pv": "—",
-    "s": "Federal Reserve",
-    "u": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm",
     "now": [
      "now-info",
      "Persistent inflation"
     ],
+    "p": "Speech at Council on Foreign Relations",
+    "pv": "—",
+    "r": "2026-11-10",
+    "s": "Federal Reserve",
+    "u": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm",
+    "v": "Bringing inflation down remains a priority",
     "w": [
      "What it said: economic growth has gained momentum, but progress on lowering inflation has disappointed, and bringing inflation down remains a priority.",
      "Why it matters: highlights that despite strong growth and stable labor markets, stubborn inflation keeps policy tightening on the agenda."
@@ -1704,16 +1704,16 @@
    },
    {
     "n": "Governor Christopher Waller",
-    "v": "Further tightening needed sooner rather than later",
-    "p": "Speech at Bank of England Watchers Conference",
-    "r": "2026-11-10",
-    "pv": "—",
-    "s": "Federal Reserve",
-    "u": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
     "now": [
      "now-info",
      "More rises needed"
     ],
+    "p": "Speech at Bank of England Watchers Conference",
+    "pv": "—",
+    "r": "2026-11-10",
+    "s": "Federal Reserve",
+    "u": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
+    "v": "Further tightening needed sooner rather than later",
     "w": [
      "What it said: inflation remains too high, so further tightening of monetary policy will be needed, sooner rather than later, to return inflation to a path that will reach 2 percent.",
      "Why it matters: signals strong support among key governors for additional rate rises to combat stubborn inflation."
@@ -1857,8 +1857,8 @@
     "Oct"
    ],
    "10-yr": [
-    "4.94%",
-    "Nov 27"
+    "4.93%",
+    "Nov 30"
    ]
   },
   "rate_label": "Current Fed rate",
@@ -1987,6 +1987,31 @@
   "some flexibility about when those hikes will occur."
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "date_label": "Dec 1, 2026",
+   "since": "2026-11-29",
+   "since_label": "Nov 29, 2026",
+   "summary": {
+    "headline": "No important new official data since the last update.",
+    "items": []
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "high_yield_credit_spread",
+     "name": "High-yield credit spread",
+     "from": "3.77%",
+     "from_period": "Nov 26, 2026",
+     "to": "3.68%",
+     "to_period": "Nov 27, 2026",
+     "move": "−0.09 pts"
+    }
+   ],
+   "fed": [],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-11-27",
    "date_label": "Nov 27, 2026",
@@ -3641,6 +3666,6 @@
    "automatic": 33,
    "manual": 2
   },
-  "ai_ran": false
+  "ai_ran": true
  }
 }

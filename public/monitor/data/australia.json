@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "australia",
- "asof_date": "2026-11-29",
- "asof_label": "Nov 29, 2026",
- "generated_at": "2026-11-30T00:22:49.008Z",
- "data_updated_at": "2026-11-30T00:22:49.008Z",
- "narrative_updated_at": "2026-11-28T01:33:27.406Z",
+ "asof_date": "2026-12-01",
+ "asof_label": "Dec 1, 2026",
+ "generated_at": "2026-12-01T08:43:26.967Z",
+ "data_updated_at": "2026-12-01T08:43:26.967Z",
+ "narrative_updated_at": "2026-12-01T08:43:26.967Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html",
   "calendar_label": "Official RBA meeting schedule",
   "who": "The Reserve Bank of Australia (“the RBA”), Australia’s central bank. Since 2025 its rate decisions are made by a nine-member Monetary Policy Board, chaired by Governor Michele Bullock. Members vote. The RBA publishes how many voted each way, but not who voted which way (an “unattributed” vote).",
-  "days_to_decision": 9
+  "days_to_decision": 7
  },
  "kpis": [
   {
    "label": "RBA cash rate",
    "value": "4.85%",
    "note": "",
-   "period": "Nov 27, 2026",
+   "period": "Nov 30, 2026",
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html"
   },
@@ -498,15 +498,15 @@
    "name": "Household Spending Indicator",
    "source": "Australian Bureau of Statistics",
    "url": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/latest-release",
-   "value": "6.8%",
-   "period": "Sep 2026",
-   "released": "Detected Nov 4, 2026",
-   "previous": "6.5% (Aug 2026)",
+   "value": "5.4%",
+   "period": "Oct 2026",
+   "released": "Detected Dec 1, 2026",
+   "previous": "6.8% (Sep 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-09-01",
+   "latest_date": "2026-10-01",
    "raw": {
-    "v": 6.8
+    "v": 5.4
    },
    "estimate": false,
    "note": "year-ended, current prices"
@@ -593,12 +593,12 @@
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html",
    "value": "4.85%",
-   "period": "Nov 27, 2026",
-   "released": "Detected Nov 29, 2026",
+   "period": "Nov 30, 2026",
+   "released": "Detected Dec 1, 2026",
    "previous": "4.60% (Nov 3, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-27",
+   "latest_date": "2026-11-30",
    "raw": {
     "v": 4.85
    },
@@ -659,15 +659,15 @@
    "name": "10-year bond rate, monthly average",
    "source": "OECD via FRED",
    "url": "https://fred.stlouisfed.org/series/IRLTLT01AUM156N",
-   "value": "5.27%",
-   "period": "Oct 2026",
-   "released": "Detected Nov 1, 2026",
-   "previous": "5.28% (Sep 2026)",
+   "value": "5.02%",
+   "period": "Nov 2026",
+   "released": "Detected Dec 1, 2026",
+   "previous": "5.27% (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "v": 5.265380952380953
+    "v": 5.0186666666666655
    },
    "estimate": false
   },
@@ -677,15 +677,15 @@
    "name": "3-month bank bill rate",
    "source": "OECD via FRED",
    "url": "https://fred.stlouisfed.org/series/IR3TIB01AUM156N",
-   "value": "4.80%",
-   "period": "Oct 2026",
-   "released": "Detected Nov 1, 2026",
-   "previous": "4.67% (Sep 2026)",
+   "value": "4.93%",
+   "period": "Nov 2026",
+   "released": "Detected Dec 1, 2026",
+   "previous": "4.80% (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "v": 4.804285714285714
+    "v": 4.927619047619048
    },
    "estimate": false
   },
@@ -695,15 +695,15 @@
    "name": "Australian dollar",
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
-   "value": "US$0.6661",
-   "period": "Nov 27, 2026",
-   "released": "Detected Nov 27, 2026",
-   "previous": "US$0.6644 (Nov 26, 2026)",
+   "value": "US$0.6640",
+   "period": "Dec 1, 2026",
+   "released": "Detected Dec 1, 2026",
+   "previous": "US$0.6643 (Nov 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-27",
+   "latest_date": "2026-12-01",
    "raw": {
-    "v": 0.6661
+    "v": 0.664
    },
    "estimate": false,
    "note": "AUD/USD only (the snapshot also quotes the trade-weighted index)"
@@ -759,12 +759,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.00%",
-   "period": "Nov 29, 2026",
-   "released": "Nov 29, 2026",
-   "previous": "4.00% (Nov 28, 2026)",
+   "period": "Nov 30, 2026",
+   "released": "Nov 30, 2026",
+   "previous": "4.00% (Nov 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-29",
+   "latest_date": "2026-11-30",
    "raw": {
     "v": 4
    },
@@ -798,18 +798,6 @@
   }
  },
  "releases": [
-  {
-   "id": "household_spending_indicator_2",
-   "name": "Household Spending Indicator, October",
-   "publisher": "ABS",
-   "date": "2026-11-30",
-   "date_label": "Mon Nov 30",
-   "what": "How much households spent in October.",
-   "weekly": false,
-   "time": "11:30 a.m.",
-   "url": "https://www.abs.gov.au/release-calendar/future-releases/202611",
-   "timing": "before"
-  },
   {
    "id": "national_accounts_gdp",
    "name": "National Accounts (GDP), Sep quarter",
@@ -861,8 +849,12 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
-   "items": []
+   "headline": "Bond and bank bill rates edged up in November, and the RBA published its late-November operational resilience speech.",
+   "items": [
+    "<strong>3-month bank bill rate</strong> rose from 4.80% in October to 4.93% in November.",
+    "<strong>10-year bond rate monthly average</strong> moved from 5.27% in October to 5.02% in November.",
+    "<strong>Household spending indicator</strong> cooled to 5.4% in October from 6.8% in September."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
@@ -1134,10 +1126,6 @@
    "intro_title": "Why upcoming reports matter",
    "intro": "The RBA reviews all available data before each decision. Reports released in November and December directly shape the upcoming verdict for the December meeting.",
    "reports": {
-    "household_spending_indicator_2": {
-     "why": "Provides monthly insight into consumer demand following the November rate rise.",
-     "trigger": "A sharp drop in spending confirms monetary policy is cooling demand."
-    },
     "national_accounts_gdp": {
      "why": "Measures real economic growth for the September quarter.",
      "trigger": "Weaker GDP growth confirms economic deceleration."
@@ -1170,8 +1158,7 @@
     "look": "Monthly consumer prices (CPI at 4.9%), trimmed mean inflation (3.8%), and automotive fuel prices (32.5%).",
     "why": "Inflation remains well above target, driven by automotive fuel, electricity, and persistent services inflation.",
     "change": "Trimmed mean inflation falling sustainably back toward the 2–3% band and oil prices dropping significantly.",
-    "matters": "This is why the RBA raised rates to 4.85% in November and faces continued pressure to act.",
-    "change_label": "What would improve it"
+    "matters": "This is why the RBA raised rates to 4.85% in November and faces continued pressure to act."
    },
    {
     "area": "Jobs",
@@ -1180,8 +1167,7 @@
     "look": "Unemployment rate (4.9%), employment change (−43,531), and participation rate (66.6%).",
     "why": "While employment dropped in October, the RBA notes that capacity pressures and underlying labour market tightness persist.",
     "change": "Unemployment rising toward 5% (red) or falling back solidly with strong job creation (green).",
-    "matters": "The softening job market provides the main reason for the RBA to consider pausing after November.",
-    "change_label": "What would change it"
+    "matters": "The softening job market provides the main reason for the RBA to consider pausing after November."
    },
    {
     "area": "Growth",
@@ -1190,18 +1176,16 @@
     "look": "Real GDP growth (0.4% in Q2), household consumption, and retail spending indicators.",
     "why": "Growth is slowing as intended by higher interest rates, though business investment remains relatively resilient.",
     "change": "A sharp deterioration in spending or weak GDP data moving growth to red.",
-    "matters": "The RBA wants demand to moderate without causing a severe economic downturn.",
-    "change_label": "What would change it"
+    "matters": "The RBA wants demand to moderate without causing a severe economic downturn."
    },
    {
     "area": "Money markets",
     "grade": "amber",
     "one": "Borrowing costs remain elevated following the November rate hike and firm bond yields.",
-    "look": "10-year government bond rate (4.82%), 2-year government bond rate (4.59%), and the Australian dollar (US$0.6661).",
+    "look": "10-year government bond rate (4.82%), 2-year government bond rate (4.59%), and the Australian dollar (US$0.6640).",
     "why": "Financial conditions are restrictive, helping to cool demand even without immediate additional central bank action.",
     "change": "A disorderly surge in yields or sharp currency depreciation moving conditions to red.",
-    "matters": "Higher market rates reinforce monetary policy tightening.",
-    "change_label": "What would change it"
+    "matters": "Higher market rates reinforce monetary policy tightening."
    }
   ],
   "indicators": {
@@ -1323,7 +1307,7 @@
     "now_label": "Annual rise",
     "now_tone": "mixed",
     "what": "monthly measure of household spending from bank-card data.",
-    "why": "stood at 6.8% in September, showing ongoing spending activity."
+    "why": "stood at 5.4% in October, showing ongoing spending activity."
    },
    "household_saving_ratio": {
     "now_label": "Edging up",
@@ -1383,19 +1367,19 @@
     "now_label": "High",
     "now_tone": "bad",
     "what": "official monthly average of the 10-year bond yield.",
-    "why": "averaged 5.27% in October, confirming elevated long-term yields."
+    "why": "averaged 5.02% in November, confirming elevated long-term yields."
    },
    "3_month_bank_bill_rate": {
     "now_label": "Tracks RBA",
     "now_tone": "info",
     "what": "rate banks pay to borrow from each other for three months.",
-    "why": "stands at 4.80% in October, closely tracking the cash rate."
+    "why": "stands at 4.93% in November, closely tracking the cash rate."
    },
    "australian_dollar": {
     "now_label": "Steady",
     "now_tone": "mixed",
     "what": "exchange rate of the Australian dollar against the U.S. dollar.",
-    "why": "stands at US$0.6661 on November 27, helping moderate import price pressures."
+    "why": "stands at US$0.6640 on December 1, helping moderate import price pressures."
    },
    "mortgage_payments_vs_income": {
     "now_label": "Squeezing",
@@ -1787,6 +1771,48 @@
   "At its meeting today, the Board decided to increase the cash rate target by 25 basis points to 4.85 per cent. Inflation remains elevated and recent data indicate that it is broadly based."
  ],
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "date_label": "Dec 1, 2026",
+   "since": "2026-11-29",
+   "since_label": "Nov 29, 2026",
+   "summary": {
+    "headline": "Bond and bank bill rates edged up in November, and the RBA published its late-November operational resilience speech.",
+    "items": [
+     "<strong>3-month bank bill rate</strong> rose from 4.80% in October to 4.93% in November.",
+     "<strong>10-year bond rate monthly average</strong> moved from 5.27% in October to 5.02% in November.",
+     "<strong>Household spending indicator</strong> cooled to 5.4% in October from 6.8% in September."
+    ]
+   },
+   "data": [
+    {
+     "id": "10_year_bond_rate_monthly_average",
+     "name": "10-year bond rate, monthly average",
+     "from": "5.27%",
+     "from_period": "Oct 2026",
+     "to": "5.02%",
+     "to_period": "Nov 2026"
+    },
+    {
+     "id": "3_month_bank_bill_rate",
+     "name": "3-month bank bill rate",
+     "from": "4.80%",
+     "from_period": "Oct 2026",
+     "to": "4.93%",
+     "to_period": "Nov 2026"
+    }
+   ],
+   "market": [],
+   "fed": [
+    {
+     "title": "Speech: Operational Risk and Financial Stability",
+     "date": "2026-11-30",
+     "url": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-11-27",
    "date_label": "Nov 27, 2026",
@@ -2406,9 +2432,7 @@
   }
  ],
  "qa": {
-  "data_errors": [
-   "page https://www.rba.gov.au/speeches/2026/sp-sp-ag-2026-11-09.html: HTTP 404 for https://www.rba.gov.au/speeches/2026/sp-sp-ag-2026-11-09.html"
-  ],
+  "data_errors": [],
   "ai_errors": [],
   "sources_read": [
    {
@@ -2417,9 +2441,9 @@
     "url": "https://www.rba.gov.au/media-releases/2026/mr-26-31.html"
    },
    {
-    "title": "What Happens to the Economy as ‘Intelligence’ Gets Cheaper?",
-    "date": "2026-11-08",
-    "url": "https://www.rba.gov.au/speeches/2026/sp-sp-ag-2026-11-09.html"
+    "title": "Speech: Operational Risk and Financial Stability",
+    "date": "2026-11-30",
+    "url": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html"
    },
    {
     "title": "Recent Developments in Small Business Economic and Financial Conditions",
@@ -2436,6 +2460,6 @@
    "automatic": 25,
    "manual": 13
   },
-  "ai_ran": false
+  "ai_ran": true
  }
 }
