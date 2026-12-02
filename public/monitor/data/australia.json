@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "australia",
- "asof_date": "2026-12-01",
- "asof_label": "Dec 1, 2026",
- "generated_at": "2026-12-01T08:43:26.967Z",
- "data_updated_at": "2026-12-01T08:43:26.967Z",
- "narrative_updated_at": "2026-12-01T08:43:26.967Z",
+ "asof_date": "2026-12-02",
+ "asof_label": "Dec 2, 2026",
+ "generated_at": "2026-12-02T15:16:44.731Z",
+ "data_updated_at": "2026-12-02T15:16:44.731Z",
+ "narrative_updated_at": "2026-12-02T15:16:44.731Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html",
   "calendar_label": "Official RBA meeting schedule",
   "who": "The Reserve Bank of Australia (“the RBA”), Australia’s central bank. Since 2025 its rate decisions are made by a nine-member Monetary Policy Board, chaired by Governor Michele Bullock. Members vote. The RBA publishes how many voted each way, but not who voted which way (an “unattributed” vote).",
-  "days_to_decision": 7
+  "days_to_decision": 6
  },
  "kpis": [
   {
    "label": "RBA cash rate",
    "value": "4.85%",
    "note": "",
-   "period": "Nov 30, 2026",
+   "period": "Dec 1, 2026",
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html"
   },
@@ -461,15 +461,15 @@
    "name": "Real GDP growth",
    "source": "Australian Bureau of Statistics",
    "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release",
-   "value": "0.4%",
-   "period": "Q2 2026",
-   "released": "Detected Oct 15, 2026",
-   "previous": "0.3% (Q1 2026)",
-   "tag": "old",
+   "value": "0.3%",
+   "period": "Q3 2026",
+   "released": "Detected Dec 2, 2026",
+   "previous": "0.5% (Q2 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-04-01",
+   "latest_date": "2026-07-01",
    "raw": {
-    "v": 0.4
+    "v": 0.3
    },
    "estimate": false,
    "note": "quarterly growth shown; year-ended is 4 quarters back"
@@ -480,15 +480,15 @@
    "name": "Household consumption",
    "source": "Australian Bureau of Statistics",
    "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release",
-   "value": "0.4%",
-   "period": "Q2 2026",
-   "released": "Detected Oct 15, 2026",
-   "previous": "0.4% (Q1 2026)",
-   "tag": "old",
+   "value": "0.5%",
+   "period": "Q3 2026",
+   "released": "Detected Dec 2, 2026",
+   "previous": "0.6% (Q2 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-04-01",
+   "latest_date": "2026-07-01",
    "raw": {
-    "v": 0.4
+    "v": 0.5
    },
    "estimate": false
   },
@@ -517,15 +517,15 @@
    "name": "Household saving ratio",
    "source": "Australian Bureau of Statistics",
    "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release",
-   "value": "6.5%",
-   "period": "Q2 2026",
-   "released": "Detected Oct 15, 2026",
-   "previous": "6.4% (Q1 2026)",
-   "tag": "old",
+   "value": "5.1%",
+   "period": "Q3 2026",
+   "released": "Detected Dec 2, 2026",
+   "previous": "5.3% (Q2 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-04-01",
+   "latest_date": "2026-07-01",
    "raw": {
-    "v": 6.5
+    "v": 5.1
    },
    "estimate": false
   },
@@ -535,15 +535,15 @@
    "name": "Terms of trade",
    "source": "Australian Bureau of Statistics",
    "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release",
-   "value": "-1.6%",
-   "period": "Q2 2026",
-   "released": "Detected Oct 15, 2026",
-   "previous": "1.0% (Q1 2026)",
-   "tag": "old",
+   "value": "2.3%",
+   "period": "Q3 2026",
+   "released": "Detected Dec 2, 2026",
+   "previous": "-1.6% (Q2 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-04-01",
+   "latest_date": "2026-07-01",
    "raw": {
-    "v": -1.6
+    "v": 2.3
    },
    "estimate": false
   },
@@ -593,12 +593,12 @@
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html",
    "value": "4.85%",
-   "period": "Nov 30, 2026",
-   "released": "Detected Dec 1, 2026",
+   "period": "Dec 1, 2026",
+   "released": "Detected Dec 2, 2026",
    "previous": "4.60% (Nov 3, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-30",
+   "latest_date": "2026-12-01",
    "raw": {
     "v": 4.85
    },
@@ -695,15 +695,15 @@
    "name": "Australian dollar",
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
-   "value": "US$0.6640",
-   "period": "Dec 1, 2026",
-   "released": "Detected Dec 1, 2026",
-   "previous": "US$0.6643 (Nov 30, 2026)",
+   "value": "US$0.6633",
+   "period": "Dec 2, 2026",
+   "released": "Detected Dec 2, 2026",
+   "previous": "US$0.6640 (Dec 1, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-01",
+   "latest_date": "2026-12-02",
    "raw": {
-    "v": 0.664
+    "v": 0.6633
    },
    "estimate": false,
    "note": "AUD/USD only (the snapshot also quotes the trade-weighted index)"
@@ -759,12 +759,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.00%",
-   "period": "Nov 30, 2026",
-   "released": "Nov 30, 2026",
-   "previous": "4.00% (Nov 29, 2026)",
+   "period": "Dec 2, 2026",
+   "released": "Dec 2, 2026",
+   "previous": "4.00% (Dec 1, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-30",
+   "latest_date": "2026-12-02",
    "raw": {
     "v": 4
    },
@@ -849,11 +849,12 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "Bond and bank bill rates edged up in November, and the RBA published its late-November operational resilience speech.",
+   "headline": "Real GDP grew 0.3% in the third quarter, household consumption rose 0.5%, and the cash rate target stands at 4.85% heading into the December 7–8 meeting.",
    "items": [
-    "<strong>3-month bank bill rate</strong> rose from 4.80% in October to 4.93% in November.",
-    "<strong>10-year bond rate monthly average</strong> moved from 5.27% in October to 5.02% in November.",
-    "<strong>Household spending indicator</strong> cooled to 5.4% in October from 6.8% in September."
+    "<strong>Real GDP growth</strong> came in at 0.3% in Q3 2026, slightly slowing from 0.5% in Q2.",
+    "<strong>Household consumption</strong> reached 0.5% in Q3 2026, compared with 0.6% in the previous quarter.",
+    "<strong>Household saving ratio</strong> eased from 5.3% in Q2 2026 to 5.1% in Q3.",
+    "<strong>Terms of trade</strong> rebounded to 2.3% in Q3 2026 from -1.6% in Q2."
    ]
   },
   "verdict": {
@@ -1173,7 +1174,7 @@
     "area": "Growth",
     "grade": "amber",
     "one": "The economy is growing at a modest pace as households tighten spending.",
-    "look": "Real GDP growth (0.4% in Q2), household consumption, and retail spending indicators.",
+    "look": "Real GDP growth (0.3% in Q3), household consumption (0.5%), and household spending indicator (5.4%).",
     "why": "Growth is slowing as intended by higher interest rates, though business investment remains relatively resilient.",
     "change": "A sharp deterioration in spending or weak GDP data moving growth to red.",
     "matters": "The RBA wants demand to moderate without causing a severe economic downturn."
@@ -1182,7 +1183,7 @@
     "area": "Money markets",
     "grade": "amber",
     "one": "Borrowing costs remain elevated following the November rate hike and firm bond yields.",
-    "look": "10-year government bond rate (4.82%), 2-year government bond rate (4.59%), and the Australian dollar (US$0.6640).",
+    "look": "10-year government bond rate (4.82%), 2-year government bond rate (4.59%), and the Australian dollar (US$0.6633).",
     "why": "Financial conditions are restrictive, helping to cool demand even without immediate additional central bank action.",
     "change": "A disorderly surge in yields or sharp currency depreciation moving conditions to red.",
     "matters": "Higher market rates reinforce monetary policy tightening."
@@ -1295,13 +1296,13 @@
     "now_label": "Modest",
     "now_tone": "mixed",
     "what": "total economic output adjusted for inflation.",
-    "why": "grew 0.4% in Q2 2026, indicating slow but positive economic growth."
+    "why": "grew 0.3% in Q3 2026, indicating slow but positive economic growth."
    },
    "household_consumption": {
     "now_label": "Modest",
     "now_tone": "mixed",
     "what": "spending by households on goods and services.",
-    "why": "grew 0.4% in Q2 2026, reflecting cautious consumer behavior."
+    "why": "grew 0.5% in Q3 2026, reflecting cautious consumer behavior."
    },
    "household_spending_indicator": {
     "now_label": "Annual rise",
@@ -1313,13 +1314,13 @@
     "now_label": "Edging up",
     "now_tone": "info",
     "what": "share of after-tax income that households save.",
-    "why": "stood at 6.5% in Q2 2026, showing households are setting aside more cash."
+    "why": "stood at 5.1% in Q3 2026, showing households are setting aside cash."
    },
    "terms_of_trade": {
-    "now_label": "Falling",
+    "now_label": "Rebounding",
     "now_tone": "mixed",
     "what": "export prices versus import prices.",
-    "why": "stood at -1.6% in Q2 2026 as dearer imported energy weighs on trade returns."
+    "why": "stood at 2.3% in Q3 2026 as terms of trade improved."
    },
    "new_housing_loan_commitments_owner_occ": {
     "now_label": "Cooling",
@@ -1379,7 +1380,7 @@
     "now_label": "Steady",
     "now_tone": "mixed",
     "what": "exchange rate of the Australian dollar against the U.S. dollar.",
-    "why": "stands at US$0.6640 on December 1, helping moderate import price pressures."
+    "why": "stands at US$0.6633 on December 2, helping moderate import price pressures."
    },
    "mortgage_payments_vs_income": {
     "now_label": "Squeezing",
@@ -1771,6 +1772,51 @@
   "At its meeting today, the Board decided to increase the cash rate target by 25 basis points to 4.85 per cent. Inflation remains elevated and recent data indicate that it is broadly based."
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "date_label": "Dec 2, 2026",
+   "since": "2026-12-01",
+   "since_label": "Dec 1, 2026",
+   "summary": {
+    "headline": "Real GDP grew 0.3% in the third quarter, household consumption rose 0.5%, and the cash rate target stands at 4.85% heading into the December 7–8 meeting.",
+    "items": [
+     "<strong>Real GDP growth</strong> came in at 0.3% in Q3 2026, slightly slowing from 0.5% in Q2.",
+     "<strong>Household consumption</strong> reached 0.5% in Q3 2026, compared with 0.6% in the previous quarter.",
+     "<strong>Household saving ratio</strong> eased from 5.3% in Q2 2026 to 5.1% in Q3.",
+     "<strong>Terms of trade</strong> rebounded to 2.3% in Q3 2026 from -1.6% in Q2."
+    ]
+   },
+   "data": [
+    {
+     "id": "household_consumption",
+     "name": "Household consumption",
+     "from": "0.4%",
+     "from_period": "Q2 2026",
+     "to": "0.5%",
+     "to_period": "Q3 2026"
+    },
+    {
+     "id": "household_saving_ratio",
+     "name": "Household saving ratio",
+     "from": "6.5%",
+     "from_period": "Q2 2026",
+     "to": "5.1%",
+     "to_period": "Q3 2026"
+    },
+    {
+     "id": "terms_of_trade",
+     "name": "Terms of trade",
+     "from": "-1.6%",
+     "from_period": "Q2 2026",
+     "to": "2.3%",
+     "to_period": "Q3 2026"
+    }
+   ],
+   "market": [],
+   "fed": [],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-01",
    "date_label": "Dec 1, 2026",
