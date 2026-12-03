@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "australia",
- "asof_date": "2026-12-02",
- "asof_label": "Dec 2, 2026",
- "generated_at": "2026-12-02T15:16:44.731Z",
- "data_updated_at": "2026-12-02T15:16:44.731Z",
- "narrative_updated_at": "2026-12-02T15:16:44.731Z",
+ "asof_date": "2026-12-03",
+ "asof_label": "Dec 3, 2026",
+ "generated_at": "2026-12-03T19:42:42.852Z",
+ "data_updated_at": "2026-12-03T19:42:42.852Z",
+ "narrative_updated_at": "2026-12-03T19:42:42.852Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html",
   "calendar_label": "Official RBA meeting schedule",
   "who": "The Reserve Bank of Australia (“the RBA”), Australia’s central bank. Since 2025 its rate decisions are made by a nine-member Monetary Policy Board, chaired by Governor Michele Bullock. Members vote. The RBA publishes how many voted each way, but not who voted which way (an “unattributed” vote).",
-  "days_to_decision": 6
+  "days_to_decision": 5
  },
  "kpis": [
   {
    "label": "RBA cash rate",
    "value": "4.85%",
    "note": "",
-   "period": "Dec 1, 2026",
+   "period": "Dec 2, 2026",
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html"
   },
@@ -593,12 +593,12 @@
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html",
    "value": "4.85%",
-   "period": "Dec 1, 2026",
-   "released": "Detected Dec 2, 2026",
+   "period": "Dec 2, 2026",
+   "released": "Detected Dec 3, 2026",
    "previous": "4.60% (Nov 3, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-01",
+   "latest_date": "2026-12-02",
    "raw": {
     "v": 4.85
    },
@@ -695,15 +695,15 @@
    "name": "Australian dollar",
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
-   "value": "US$0.6633",
-   "period": "Dec 2, 2026",
-   "released": "Detected Dec 2, 2026",
-   "previous": "US$0.6640 (Dec 1, 2026)",
+   "value": "US$0.6620",
+   "period": "Dec 3, 2026",
+   "released": "Detected Dec 3, 2026",
+   "previous": "US$0.6633 (Dec 2, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-03",
    "raw": {
-    "v": 0.6633
+    "v": 0.662
    },
    "estimate": false,
    "note": "AUD/USD only (the snapshot also quotes the trade-weighted index)"
@@ -727,15 +727,15 @@
    "name": "Oil price (Brent)",
    "source": "U.S. EIA via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "value": "$91.80 a barrel",
-   "period": "Nov 24, 2026",
-   "released": "Nov 25, 2026",
-   "previous": "$91.20 (Nov 23, 2026)",
+   "value": "$98.28 a barrel",
+   "period": "Dec 1, 2026",
+   "released": "Dec 2, 2026",
+   "previous": "$99.13 (Nov 30, 2026)",
    "tag": "secondary",
    "manual": false,
-   "latest_date": "2026-11-24",
+   "latest_date": "2026-12-01",
    "raw": {
-    "v": 91.8
+    "v": 98.28
    },
    "estimate": false
   },
@@ -759,12 +759,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.00%",
-   "period": "Dec 2, 2026",
-   "released": "Dec 2, 2026",
-   "previous": "4.00% (Dec 1, 2026)",
+   "period": "Dec 3, 2026",
+   "released": "Dec 3, 2026",
+   "previous": "4.00% (Dec 2, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-03",
    "raw": {
     "v": 4
    },
@@ -798,18 +798,6 @@
   }
  },
  "releases": [
-  {
-   "id": "national_accounts_gdp",
-   "name": "National Accounts (GDP), Sep quarter",
-   "publisher": "ABS",
-   "date": "2026-12-02",
-   "date_label": "Wed Dec 2",
-   "what": "How fast the whole economy grew over winter.",
-   "weekly": false,
-   "time": "11:30 a.m.",
-   "url": "https://www.abs.gov.au/release-calendar/future-releases/202612",
-   "timing": "before"
-  },
   {
    "id": "labour_force_3",
    "name": "Labour Force, November",
@@ -849,12 +837,11 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "Real GDP grew 0.3% in the third quarter, household consumption rose 0.5%, and the cash rate target stands at 4.85% heading into the December 7–8 meeting.",
+   "headline": "Brent oil prices rose to $98.28 a barrel, while the cash rate target remains at 4.85% heading into the December 7–8 meeting.",
    "items": [
-    "<strong>Real GDP growth</strong> came in at 0.3% in Q3 2026, slightly slowing from 0.5% in Q2.",
-    "<strong>Household consumption</strong> reached 0.5% in Q3 2026, compared with 0.6% in the previous quarter.",
-    "<strong>Household saving ratio</strong> eased from 5.3% in Q2 2026 to 5.1% in Q3.",
-    "<strong>Terms of trade</strong> rebounded to 2.3% in Q3 2026 from -1.6% in Q2."
+    "<strong>Oil price (Brent)</strong> increased from $91.80 a barrel to $98.28 a barrel in early December, maintaining cost pressures on energy and transport.",
+    "<strong>Australian dollar</strong> moved slightly to US$0.6620 on December 3 from US$0.6633 previously.",
+    "No other significant macroeconomic data releases occurred since the previous update."
    ]
   },
   "verdict": {
@@ -1127,10 +1114,6 @@
    "intro_title": "Why upcoming reports matter",
    "intro": "The RBA reviews all available data before each decision. Reports released in November and December directly shape the upcoming verdict for the December meeting.",
    "reports": {
-    "national_accounts_gdp": {
-     "why": "Measures real economic growth for the September quarter.",
-     "trigger": "Weaker GDP growth confirms economic deceleration."
-    },
     "labour_force_3": {
      "why": "Tracks the latest unemployment rate and job creation.",
      "trigger": "A rising unemployment rate supports holding rates steady."
@@ -1146,7 +1129,7 @@
    },
    "other_title": "Other factors influencing our view",
    "other": [
-    "<strong>Oil and energy markets.</strong> Brent oil at $91.80 a barrel keeps pressure on transport and production costs.",
+    "<strong>Oil and energy markets.</strong> Brent oil at $98.28 a barrel keeps pressure on transport and production costs.",
     "<strong>Global central banks.</strong> The U.S. Federal Reserve rate at 4.00% and ECB deposit rate at 2.50% show global monetary policy remains restrictive.",
     "<strong>RBA board split.</strong> The 6–3 vote on November 3 shows differing views on how much further tightening may be needed."
    ]
@@ -1183,7 +1166,7 @@
     "area": "Money markets",
     "grade": "amber",
     "one": "Borrowing costs remain elevated following the November rate hike and firm bond yields.",
-    "look": "10-year government bond rate (4.82%), 2-year government bond rate (4.59%), and the Australian dollar (US$0.6633).",
+    "look": "10-year government bond rate (4.82%), 2-year government bond rate (4.59%), and the Australian dollar (US$0.6620).",
     "why": "Financial conditions are restrictive, helping to cool demand even without immediate additional central bank action.",
     "change": "A disorderly surge in yields or sharp currency depreciation moving conditions to red.",
     "matters": "Higher market rates reinforce monetary policy tightening."
@@ -1380,7 +1363,7 @@
     "now_label": "Steady",
     "now_tone": "mixed",
     "what": "exchange rate of the Australian dollar against the U.S. dollar.",
-    "why": "stands at US$0.6633 on December 2, helping moderate import price pressures."
+    "why": "stands at US$0.6620 on December 3, helping moderate import price pressures."
    },
    "mortgage_payments_vs_income": {
     "now_label": "Squeezing",
@@ -1392,7 +1375,7 @@
     "now_label": "Very high",
     "now_tone": "bad",
     "what": "world benchmark price of crude oil.",
-    "why": "stands at $91.80 a barrel on November 24, significantly above RBA forecast assumptions."
+    "why": "stands at $98.28 a barrel on December 1, significantly above RBA forecast assumptions."
    },
    "rba_oil_assumption_august": {
     "now_label": "Far too low",
@@ -1772,6 +1755,35 @@
   "At its meeting today, the Board decided to increase the cash rate target by 25 basis points to 4.85 per cent. Inflation remains elevated and recent data indicate that it is broadly based."
  ],
  "changelog": [
+  {
+   "date": "2026-12-03",
+   "date_label": "Dec 3, 2026",
+   "since": "2026-12-02",
+   "since_label": "Dec 2, 2026",
+   "summary": {
+    "headline": "Brent oil prices rose to $98.28 a barrel, while the cash rate target remains at 4.85% heading into the December 7–8 meeting.",
+    "items": [
+     "<strong>Oil price (Brent)</strong> increased from $91.80 a barrel to $98.28 a barrel in early December, maintaining cost pressures on energy and transport.",
+     "<strong>Australian dollar</strong> moved slightly to US$0.6620 on December 3 from US$0.6633 previously.",
+     "No other significant macroeconomic data releases occurred since the previous update."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "oil_price_brent",
+     "name": "Oil price (Brent)",
+     "from": "$91.80 a barrel",
+     "from_period": "Nov 24, 2026",
+     "to": "$98.28 a barrel",
+     "to_period": "Dec 1, 2026",
+     "move": "7.1%"
+    }
+   ],
+   "fed": [],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-02",
    "date_label": "Dec 2, 2026",

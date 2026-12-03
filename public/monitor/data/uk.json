@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "uk",
- "asof_date": "2026-12-02",
- "asof_label": "Dec 2, 2026",
- "generated_at": "2026-12-02T15:19:02.232Z",
- "data_updated_at": "2026-12-02T15:19:02.232Z",
- "narrative_updated_at": "2026-12-02T15:19:02.232Z",
+ "asof_date": "2026-12-03",
+ "asof_label": "Dec 3, 2026",
+ "generated_at": "2026-12-03T19:43:51.083Z",
+ "data_updated_at": "2026-12-03T19:43:51.083Z",
+ "narrative_updated_at": "2026-12-03T19:43:51.083Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
   "calendar_label": "Official BoE announcement dates",
   "who": "The Bank of England (“the BoE”), the UK’s central bank. Its interest rate is set by the <strong>Monetary Policy Committee (MPC)</strong>: nine people, led by Governor Andrew Bailey. Five work at the Bank and four are “external” experts from outside. Each member votes, and the Bank publishes every vote by name, so we can see exactly who wanted what.",
-  "days_to_decision": 15
+  "days_to_decision": 14
  },
  "kpis": [
   {
    "label": "Bank of England rate",
    "value": "4.00%",
    "note": "",
-   "period": "Dec 1, 2026",
+   "period": "Dec 2, 2026",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year gilt rate",
-   "value": "5.15%",
+   "value": "5.23%",
    "note": "",
-   "period": "Nov 30, 2026",
+   "period": "Dec 1, 2026",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y"
   }
@@ -601,12 +601,12 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
    "value": "4.00%",
-   "period": "Dec 1, 2026",
-   "released": "Detected Dec 2, 2026",
-   "previous": "4.00% (Nov 30, 2026)",
+   "period": "Dec 2, 2026",
+   "released": "Detected Dec 3, 2026",
+   "previous": "4.00% (Dec 1, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-01",
+   "latest_date": "2026-12-02",
    "raw": {
     "v": 4
    },
@@ -618,15 +618,15 @@
    "name": "SONIA (overnight rate between banks)",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "3.986%",
-   "period": "Nov 30, 2026",
-   "released": "Detected Dec 2, 2026",
-   "previous": "3.986% (Nov 27, 2026)",
+   "value": "3.985%",
+   "period": "Dec 1, 2026",
+   "released": "Detected Dec 3, 2026",
+   "previous": "3.986% (Nov 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-30",
+   "latest_date": "2026-12-01",
    "raw": {
-    "v": 3.9855
+    "v": 3.9854
    },
    "estimate": false
   },
@@ -636,15 +636,15 @@
    "name": "10-year gilt yield",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "5.15%",
-   "period": "Nov 30, 2026",
-   "released": "Detected Dec 2, 2026",
-   "previous": "5.16% (Nov 27, 2026)",
+   "value": "5.23%",
+   "period": "Dec 1, 2026",
+   "released": "Detected Dec 3, 2026",
+   "previous": "5.15% (Nov 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-30",
+   "latest_date": "2026-12-01",
    "raw": {
-    "v": 5.1491
+    "v": 5.2348
    },
    "estimate": false
   },
@@ -654,15 +654,15 @@
    "name": "5-year gilt yield",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "4.85%",
-   "period": "Nov 30, 2026",
-   "released": "Detected Dec 2, 2026",
-   "previous": "4.85% (Nov 27, 2026)",
+   "value": "4.91%",
+   "period": "Dec 1, 2026",
+   "released": "Detected Dec 3, 2026",
+   "previous": "4.85% (Nov 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-30",
+   "latest_date": "2026-12-01",
    "raw": {
-    "v": 4.8535
+    "v": 4.9129
    },
    "estimate": false
   },
@@ -685,15 +685,15 @@
    "name": "Pound vs U.S. dollar",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "US$1.3028",
-   "period": "Dec 1, 2026",
-   "released": "Detected Dec 2, 2026",
-   "previous": "US$1.3032 (Nov 30, 2026)",
+   "value": "US$1.3026",
+   "period": "Dec 2, 2026",
+   "released": "Detected Dec 3, 2026",
+   "previous": "US$1.3028 (Dec 1, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-01",
+   "latest_date": "2026-12-02",
    "raw": {
-    "v": 1.3028
+    "v": 1.3026
    },
    "estimate": false
   },
@@ -703,15 +703,15 @@
    "name": "Pound vs euro / trade-weighted index",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "€1.1982",
-   "period": "Dec 1, 2026",
-   "released": "Detected Dec 2, 2026",
-   "previous": "€1.1978 (Nov 30, 2026)",
+   "value": "€1.1999",
+   "period": "Dec 2, 2026",
+   "released": "Detected Dec 3, 2026",
+   "previous": "€1.1982 (Dec 1, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-01",
+   "latest_date": "2026-12-02",
    "raw": {
-    "v": 1.1982
+    "v": 1.1999
    },
    "estimate": false
   },
@@ -734,15 +734,15 @@
    "name": "Brent crude oil",
    "source": "U.S. Energy Information Administration via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "value": "$91.80 a barrel",
-   "period": "Nov 24, 2026",
-   "released": "Nov 25, 2026",
-   "previous": "$91.20 (Nov 23, 2026)",
+   "value": "$98.28 a barrel",
+   "period": "Dec 1, 2026",
+   "released": "Dec 2, 2026",
+   "previous": "$99.13 (Nov 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-24",
+   "latest_date": "2026-12-01",
    "raw": {
-    "v": 91.8
+    "v": 98.28
    },
    "estimate": false
   },
@@ -752,15 +752,15 @@
    "name": "WTI crude oil",
    "source": "U.S. Energy Information Administration via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-   "value": "$82.24 a barrel",
-   "period": "Nov 24, 2026",
-   "released": "Nov 25, 2026",
-   "previous": "$81.42 (Nov 23, 2026)",
+   "value": "$86.72 a barrel",
+   "period": "Dec 1, 2026",
+   "released": "Dec 3, 2026",
+   "previous": "$82.77 (Nov 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-24",
+   "latest_date": "2026-12-01",
    "raw": {
-    "v": 82.24
+    "v": 86.72
    },
    "estimate": false
   },
@@ -797,12 +797,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 2, 2026",
-   "released": "Detected Dec 2, 2026",
-   "previous": "2.50% (Dec 1, 2026)",
+   "period": "Dec 3, 2026",
+   "released": "Detected Dec 3, 2026",
+   "previous": "2.50% (Dec 2, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-03",
    "raw": {
     "v": 2.5
    },
@@ -812,11 +812,10 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
+   "headline": "New official releases highlight financial resilience and AI consortium insights.",
    "items": [
-    "New official item: <a href=\"https://www.bankofengland.co.uk/speech/2026/december/sarah-breeden-speech-at-the-society-of-professional-economists-annual-conference\" target=\"_blank\" rel=\"noopener noreferrer\">Sparks catching and damp squibs: where could we be really wrong? – speech by Sarah Breeden</a> (2026-12-01).",
-    "New official item: <a href=\"https://www.bankofengland.co.uk/report/2026/annual-update-2026\" target=\"_blank\" rel=\"noopener noreferrer\">RTGS and CHAPS annual update 2026</a> (2026-12-01).",
-    "New official item: <a href=\"https://www.bankofengland.co.uk/paper/2026/boe-submission-to-the-treasury-committee-inquiry\" target=\"_blank\" rel=\"noopener noreferrer\">Bank of England submission to the Treasury Committee Inquiry</a> (2026-12-02)."
+    "New official item: <a href=\"https://www.bankofengland.co.uk/weekly-report/2026/2-december-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Bank of England Weekly Report 2 December 2026</a> (2026-12-03).",
+    "New official item: <a href=\"https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Artificial Intelligence Consortium Report 2026</a> (2026-12-03)."
    ]
   },
   "verdict": {
@@ -854,7 +853,7 @@
    },
    {
     "title": "Reasons the BoE might hold in December",
-    "html": "<ul><li><strong>Rates just went up.</strong> The MPC increased Bank Rate to 4.00% in November, providing a tighter policy stance to bear down on inflation.</li><li><strong>Pay growth remains moderate overall.</strong> Regular pay growth stands at 3.5% with forward-looking expectations contained at 3.4%.</li><li><strong>Job vacancies are cooling.</strong> Vacancies fell to 690,000 in October, showing some softening in employer demand (<a href=\"https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/november2026\" target=\"_blank\" rel=\"noopener noreferrer\">ONS</a>).</li><li><strong>Markets already pressed the brake.</strong> The 10-year gilt yield is <strong>5.15%</strong>, keeping borrowing conditions restrictive.</li><li><strong>The committee signaled a data-dependent pause.</strong> Policy is not on a pre-set path, and members will assess incoming evidence meeting by meeting.</li></ul>"
+    "html": "<ul><li><strong>Rates just went up.</strong> The MPC increased Bank Rate to 4.00% in November, providing a tighter policy stance to bear down on inflation.</li><li><strong>Pay growth remains moderate overall.</strong> Regular pay growth stands at 3.5% with forward-looking expectations contained at 3.4%.</li><li><strong>Job vacancies are cooling.</strong> Vacancies fell to 690,000 in October, showing some softening in employer demand (<a href=\"https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/november2026\" target=\"_blank\" rel=\"noopener noreferrer\">ONS</a>).</li><li><strong>Markets already pressed the brake.</strong> The 10-year gilt yield is <strong>5.23%</strong>, keeping borrowing conditions restrictive.</li><li><strong>The committee signaled a data-dependent pause.</strong> Policy is not on a pre-set path, and members will assess incoming evidence meeting by meeting.</li></ul>"
    },
    {
     "title": "Reasons the BoE might raise again",
@@ -1033,12 +1032,12 @@
     "for": [
      "<strong>Rates just went up.</strong> Bank Rate was increased to 4.00% in November.",
      "<strong>Pay and jobs remain mixed.</strong> Regular pay growth is 3.5% with cooling vacancies and unemployment at 4.6%.",
-     "<strong>Markets already tightened.</strong> The 10-year gilt rate is 5.15%, keeping borrowing conditions restrictive.",
+     "<strong>Markets already tightened.</strong> The 10-year gilt rate is 5.23%, keeping borrowing conditions restrictive.",
      "<strong>Data-dependent pause.</strong> The MPC indicated it will assess evidence meeting by meeting."
     ],
     "against": [
      "<strong>Inflation projected to reach 5%</strong> by mid-2027.",
-     "<strong>Oil prices remain very high</strong> ($91.80 a barrel for Brent).",
+     "<strong>Oil prices remain very high</strong> ($98.28 a barrel for Brent).",
      "Pipeline pressures could require further tightening if second-round effects spread."
     ],
     "everyday": "tracker mortgages and savings rates would stay at their current levels as the BoE pauses.",
@@ -1091,8 +1090,8 @@
    },
    "other_title": "Other things that could move our view",
    "other": [
-    "<strong>Oil, gas and the Middle East.</strong> Brent crude at $91.80 a barrel continues to drive inflation pressures.",
-    "<strong>Gilt rates and the pound.</strong> 10-year gilt yields at 5.15% reflect tight financial conditions.",
+    "<strong>Oil, gas and the Middle East.</strong> Brent crude at $98.28 a barrel continues to drive inflation pressures.",
+    "<strong>Gilt rates and the pound.</strong> 10-year gilt yields at 5.23% reflect tight financial conditions.",
     "<strong>Final words from MPC members.</strong> Speeches before December 17 provide policy hints."
    ]
   },
@@ -1130,9 +1129,9 @@
    {
     "area": "Money markets",
     "grade": "red",
-    "one": "Government borrowing costs remain elevated with 10-year gilt yields at 5.15%.",
+    "one": "Government borrowing costs remain elevated with 10-year gilt yields at 5.23%.",
     "look": "Gilt yields, SONIA, sterling exchange rates, and lending conditions.",
-    "why": "10-year gilt yields at 5.15% and 5-year yields at 4.85% keep borrowing conditions tight.",
+    "why": "10-year gilt yields at 5.23% and 5-year yields at 4.91% keep borrowing conditions tight.",
     "change": "Gilt yields settling back toward 5% → yellow.",
     "matters": "Higher market rates slow the economy, doing some of the BoE's tightening work.",
     "change_label": "What would change it"
@@ -1305,19 +1304,19 @@
     "now_label": "On target",
     "now_tone": "good",
     "what": "Sterling Overnight Index Average.",
-    "why": "at 3.986%, reflecting post-hike conditions."
+    "why": "at 3.985%, reflecting post-hike conditions."
    },
    "10_year_gilt_yield": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "yield on 10-year UK government bonds.",
-    "why": "at 5.15%, influencing long-term borrowing costs."
+    "why": "at 5.23%, influencing long-term borrowing costs."
    },
    "5_year_gilt_yield": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "yield on 5-year UK government bonds.",
-    "why": "at 4.85%, keeping medium-term fixes elevated."
+    "why": "at 4.91%, keeping medium-term fixes elevated."
    },
    "market_path_for_bank_rate": {
     "now_label": "Rises priced in",
@@ -1329,13 +1328,13 @@
     "now_label": "Stable",
     "now_tone": "mixed",
     "what": "exchange rate between sterling and the U.S. dollar.",
-    "why": "stands at US$1.3028."
+    "why": "stands at US$1.3026."
    },
    "pound_vs_euro_trade_weighted_index": {
     "now_label": "Stable",
     "now_tone": "mixed",
     "what": "exchange rate between sterling and the euro.",
-    "why": "stands at €1.1982."
+    "why": "stands at €1.1999."
    },
    "boe_government_bond_holdings_qt": {
     "now_label": "Ongoing",
@@ -1347,13 +1346,13 @@
     "now_label": "Very high",
     "now_tone": "bad",
     "what": "global crude oil benchmark.",
-    "why": "at $91.80 a barrel, maintaining energy price pressures."
+    "why": "at $98.28 a barrel, maintaining energy price pressures."
    },
    "wti_crude_oil": {
     "now_label": "High",
     "now_tone": "mixed",
     "what": "U.S. benchmark crude oil price.",
-    "why": "at $82.24 a barrel."
+    "why": "at $86.72 a barrel."
    },
    "uk_wholesale_gas": {
     "now_label": "Up sharply",
@@ -1515,7 +1514,7 @@
   "gaps": [
    "<strong>Market odds for December.</strong> Official live figures for market-implied rate chances from overnight index swaps were not collected.",
    "<strong>The 2-year gilt rate.</strong> We used the BoE’s 5-year and 10-year yields; a 2-year figure was not collected.",
-   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 2, 2026, fetching official pages directly from the BoE and ONS."
+   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 3, 2026, fetching official pages directly from the BoE and ONS."
   ],
   "group_intros": {
    "prices": "These numbers show how fast prices are rising. The BoE’s target is 2% a year for CPI. With October CPI at 3.6% and the BoE projecting inflation around 5% next year, the BoE watches closely for second-round effects.",
@@ -1645,8 +1644,8 @@
     "Sep"
    ],
    "10-yr": [
-    "5.15%",
-    "Nov 30"
+    "5.23%",
+    "Dec 1"
    ]
   },
   "rate_label": "Current Bank Rate",
@@ -1760,6 +1759,72 @@
   "the case for further rate increases is not compelling to me unless energy prices remain high for an extended period"
  ],
  "changelog": [
+  {
+   "date": "2026-12-03",
+   "date_label": "Dec 3, 2026",
+   "since": "2026-12-02",
+   "since_label": "Dec 2, 2026",
+   "summary": {
+    "headline": "New official releases highlight financial resilience and AI consortium insights.",
+    "items": [
+     "New official item: <a href=\"https://www.bankofengland.co.uk/weekly-report/2026/2-december-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Bank of England Weekly Report 2 December 2026</a> (2026-12-03).",
+     "New official item: <a href=\"https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Artificial Intelligence Consortium Report 2026</a> (2026-12-03)."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "10_year_gilt_yield",
+     "name": "10-year gilt yield",
+     "from": "5.15%",
+     "from_period": "Nov 30, 2026",
+     "to": "5.23%",
+     "to_period": "Dec 1, 2026",
+     "move": "+0.08 pts"
+    },
+    {
+     "id": "5_year_gilt_yield",
+     "name": "5-year gilt yield",
+     "from": "4.85%",
+     "from_period": "Nov 30, 2026",
+     "to": "4.91%",
+     "to_period": "Dec 1, 2026",
+     "move": "+0.06 pts"
+    },
+    {
+     "id": "brent_crude_oil",
+     "name": "Brent crude oil",
+     "from": "$91.80 a barrel",
+     "from_period": "Nov 24, 2026",
+     "to": "$98.28 a barrel",
+     "to_period": "Dec 1, 2026",
+     "move": "7.1%"
+    },
+    {
+     "id": "wti_crude_oil",
+     "name": "WTI crude oil",
+     "from": "$82.24 a barrel",
+     "from_period": "Nov 24, 2026",
+     "to": "$86.72 a barrel",
+     "to_period": "Dec 1, 2026",
+     "move": "5.4%"
+    }
+   ],
+   "fed": [
+    {
+     "title": "Bank of England Weekly Report 2 December 2026",
+     "date": "2026-12-03",
+     "url": "https://www.bankofengland.co.uk/weekly-report/2026/2-december-2026"
+    },
+    {
+     "title": "Artificial Intelligence Consortium Report 2026",
+     "date": "2026-12-03",
+     "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-02",
    "date_label": "Dec 2, 2026",
@@ -3117,34 +3182,6 @@
    ],
    "verdict": null,
    "ai_written": true
-  },
-  {
-   "date": "2026-10-19",
-   "date_label": "Oct 19, 2026",
-   "since": "2026-10-18",
-   "since_label": "Oct 18, 2026",
-   "summary": {
-    "headline": "No major new economic data released since the last update; 10-year gilt yield edged down slightly from 5.38% to 5.31% (October 15).",
-    "items": [
-     "<strong>10-year gilt yield</strong> fell from 5.38% to 5.31% (October 15), reflecting slight movements in government borrowing costs.",
-     "No official statements or central bank policy decisions occurred; the next major decision remains November 5."
-    ]
-   },
-   "data": [],
-   "market": [
-    {
-     "id": "10_year_gilt_yield",
-     "name": "10-year gilt yield",
-     "from": "5.38%",
-     "from_period": "Oct 14, 2026",
-     "to": "5.31%",
-     "to_period": "Oct 15, 2026",
-     "move": "−0.07 pts"
-    }
-   ],
-   "fed": [],
-   "verdict": null,
-   "ai_written": true
   }
  ],
  "qa": {
@@ -3212,6 +3249,16 @@
     "url": "https://www.bankofengland.co.uk/speech/2026/november/victoria-cleland-panel-at-the-ftt-fintech-festival-2026-london"
    },
    {
+    "title": "Bank of England Weekly Report 2 December 2026",
+    "date": "2026-12-03",
+    "url": "https://www.bankofengland.co.uk/weekly-report/2026/2-december-2026"
+   },
+   {
+    "title": "Artificial Intelligence Consortium Report 2026",
+    "date": "2026-12-03",
+    "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026"
+   },
+   {
     "title": "Bank of England submission to the Treasury Committee Inquiry:",
     "date": "2026-12-02",
     "url": "https://www.bankofengland.co.uk/paper/2026/boe-submission-to-the-treasury-committee-inquiry"
@@ -3230,16 +3277,6 @@
     "title": "Bank of England Weekly Report 25 November 2026",
     "date": "2026-11-26",
     "url": "https://www.bankofengland.co.uk/weekly-report/2026/25-november-2026"
-   },
-   {
-    "title": "Financial Stability in Focus: Outcomes of the FPC’s review of the bank capital framework",
-    "date": "2026-11-26",
-    "url": "https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework"
-   },
-   {
-    "title": "Financial Stability Report - November 2026",
-    "date": "2026-11-26",
-    "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
    }
   ],
   "coverage": {
