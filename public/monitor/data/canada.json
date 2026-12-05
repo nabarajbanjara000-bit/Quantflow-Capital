@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "canada",
- "asof_date": "2026-12-03",
- "asof_label": "Dec 3, 2026",
- "generated_at": "2026-12-03T19:37:58.334Z",
- "data_updated_at": "2026-12-03T19:37:58.334Z",
- "narrative_updated_at": "2026-12-03T19:37:58.334Z",
+ "asof_date": "2026-12-04",
+ "asof_label": "Dec 4, 2026",
+ "generated_at": "2026-12-05T01:09:52.613Z",
+ "data_updated_at": "2026-12-05T01:09:52.613Z",
+ "narrative_updated_at": "2026-12-05T01:09:52.613Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
   "calendar_label": "Official BoC announcement schedule",
   "who": "The Bank of Canada (“the BoC”), Canada’s central bank. Its decisions are made by a small group of senior officials called the Governing Council, led by Governor Tiff Macklem. It aims to agree as a group, so there is no published vote count like in the U.S.",
-  "days_to_decision": 6
+  "days_to_decision": 5
  },
  "kpis": [
   {
    "label": "Bank of Canada rate",
    "value": "2.50%",
    "note": "",
-   "period": "Dec 2, 2026",
+   "period": "Dec 3, 2026",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
   },
@@ -60,9 +60,9 @@
   },
   {
    "label": "Unemployment",
-   "value": "6.7%",
+   "value": "6.4%",
    "note": "",
-   "period": "Oct 2026",
+   "period": "Nov 2026",
    "source": "Statistics Canada",
    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261009/dq261009a-eng.htm"
   },
@@ -70,7 +70,7 @@
    "label": "10-year bond rate",
    "value": "3.84%",
    "note": "",
-   "period": "Dec 2, 2026",
+   "period": "Dec 3, 2026",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28"
   }
@@ -340,16 +340,16 @@
    "name": "Employment change",
    "source": "Statistics Canada (Labour Force Survey)",
    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261009/dq261009a-eng.htm",
-   "value": "−4,700",
-   "period": "Oct 2026",
-   "released": "Nov 6, 2026",
-   "previous": "−68,300 (Sep 2026)",
+   "value": "+23,900",
+   "period": "Nov 2026",
+   "released": "Dec 4, 2026",
+   "previous": "−4,700 (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "chg": -4700.000000000728,
-    "avg3": -38233.333333333576
+    "chg": 23900.000000001455,
+    "avg3": -16366.666666666182
    },
    "estimate": false
   },
@@ -359,15 +359,15 @@
    "name": "Unemployment rate",
    "source": "Statistics Canada",
    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261009/dq261009a-eng.htm",
-   "value": "6.7%",
-   "period": "Oct 2026",
-   "released": "Nov 6, 2026",
-   "previous": "6.5% (Sep 2026)",
+   "value": "6.4%",
+   "period": "Nov 2026",
+   "released": "Dec 4, 2026",
+   "previous": "6.7% (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "v": 6.7
+    "v": 6.4
    },
    "estimate": false
   },
@@ -377,15 +377,15 @@
    "name": "Average hourly wages",
    "source": "Statistics Canada",
    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261009/dq261009a-eng.htm",
-   "value": "2.2%",
-   "period": "Oct 2026",
-   "released": "Nov 6, 2026",
-   "previous": "2.3% (Sep 2026)",
+   "value": "2.4%",
+   "period": "Nov 2026",
+   "released": "Dec 4, 2026",
+   "previous": "2.2% (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "v": 2.2
+    "v": 2.4
    },
    "estimate": false
   },
@@ -395,15 +395,15 @@
    "name": "Participation rate",
    "source": "Statistics Canada",
    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261009/dq261009a-eng.htm",
-   "value": "64.8%",
-   "period": "Oct 2026",
-   "released": "Nov 6, 2026",
-   "previous": "64.8% (Sep 2026)",
+   "value": "64.7%",
+   "period": "Nov 2026",
+   "released": "Dec 4, 2026",
+   "previous": "64.8% (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "v": 64.8
+    "v": 64.7
    },
    "estimate": false
   },
@@ -414,12 +414,12 @@
    "source": "Statistics Canada",
    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261009/dq261009a-eng.htm",
    "value": "60.5%",
-   "period": "Oct 2026",
-   "released": "Nov 6, 2026",
-   "previous": "60.6% (Sep 2026)",
+   "period": "Nov 2026",
+   "released": "Dec 4, 2026",
+   "previous": "60.5% (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
     "v": 60.5
    },
@@ -431,16 +431,16 @@
    "name": "Public sector jobs",
    "source": "Statistics Canada",
    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261009/dq261009a-eng.htm",
-   "value": "+49,600",
-   "period": "Oct 2026",
-   "released": "Nov 6, 2026",
-   "previous": "−70,000 (Sep 2026)",
+   "value": "−26,600",
+   "period": "Nov 2026",
+   "released": "Dec 4, 2026",
+   "previous": "+49,600 (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "chg": 49600.000000000364,
-    "avg3": -13466.666666666546
+    "chg": -26600.000000000364,
+    "avg3": -15666.666666666666
    },
    "estimate": false
   },
@@ -450,15 +450,15 @@
    "name": "Youth unemployment (15–24)",
    "source": "Statistics Canada",
    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261009/dq261009a-eng.htm",
-   "value": "13.7%",
-   "period": "Oct 2026",
-   "released": "Nov 6, 2026",
-   "previous": "13.0% (Sep 2026)",
+   "value": "13.4%",
+   "period": "Nov 2026",
+   "released": "Dec 4, 2026",
+   "previous": "13.7% (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "v": 13.7
+    "v": 13.4
    },
    "estimate": false
   },
@@ -603,12 +603,12 @@
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
    "value": "2.50%",
-   "period": "Dec 2, 2026",
-   "released": "Detected Dec 3, 2026",
-   "previous": "2.50% (Dec 1, 2026)",
+   "period": "Dec 3, 2026",
+   "released": "Detected Dec 4, 2026",
+   "previous": "2.50% (Dec 2, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-03",
    "raw": {
     "v": 2.5
    },
@@ -620,15 +620,15 @@
    "name": "CORRA (overnight lending rate)",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/AVG.INTWO/json?recent=6",
-   "value": "2.55%",
-   "period": "Dec 2, 2026",
-   "released": "Detected Dec 3, 2026",
-   "previous": "2.55% (Dec 1, 2026)",
+   "value": "2.54%",
+   "period": "Dec 3, 2026",
+   "released": "Detected Dec 4, 2026",
+   "previous": "2.55% (Dec 2, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-03",
    "raw": {
-    "v": 2.55
+    "v": 2.54
    },
    "estimate": false
   },
@@ -638,15 +638,15 @@
    "name": "2-year Government of Canada bond",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
-   "value": "3.44%",
-   "period": "Dec 2, 2026",
-   "released": "Detected Dec 3, 2026",
-   "previous": "3.39% (Dec 1, 2026)",
+   "value": "3.45%",
+   "period": "Dec 3, 2026",
+   "released": "Detected Dec 4, 2026",
+   "previous": "3.44% (Dec 2, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-03",
    "raw": {
-    "v": 3.44
+    "v": 3.45
    },
    "estimate": false
   },
@@ -657,12 +657,12 @@
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
    "value": "3.61%",
-   "period": "Dec 2, 2026",
-   "released": "Detected Dec 3, 2026",
-   "previous": "3.56% (Dec 1, 2026)",
+   "period": "Dec 3, 2026",
+   "released": "Detected Dec 4, 2026",
+   "previous": "3.61% (Dec 2, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-03",
    "raw": {
     "v": 3.61
    },
@@ -675,12 +675,12 @@
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
    "value": "3.84%",
-   "period": "Dec 2, 2026",
-   "released": "Detected Dec 3, 2026",
-   "previous": "3.79% (Dec 1, 2026)",
+   "period": "Dec 3, 2026",
+   "released": "Detected Dec 4, 2026",
+   "previous": "3.84% (Dec 2, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-03",
    "raw": {
     "v": 3.84
    },
@@ -692,15 +692,15 @@
    "name": "Canadian dollar (US$1 in C$)",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-08-25",
-   "value": "C$1.4235",
-   "period": "Dec 2, 2026",
-   "released": "Detected Dec 3, 2026",
-   "previous": "C$1.4265 (Dec 1, 2026)",
+   "value": "C$1.4213",
+   "period": "Dec 4, 2026",
+   "released": "Detected Dec 4, 2026",
+   "previous": "C$1.4266 (Dec 3, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-04",
    "raw": {
-    "v": 1.4235
+    "v": 1.4213
    },
    "estimate": false
   },
@@ -850,13 +850,15 @@
   "what_changed": {
    "headline": "Here is what is new since the last update.",
    "items": [
-    "<strong>10-year Government of Canada bond</strong>: now 3.84% (Dec 2, 2026). Before: 3.70% (Nov 30, 2026)."
+    "<strong>Employment change</strong>: rose from −4,700 (Oct 2026) to +23,900 (Nov 2026).",
+    "<strong>Unemployment rate</strong>: fell from 6.7% (Oct 2026) to 6.4% (Nov 2026).",
+    "<strong>Average hourly wages</strong>: rose from 2.2% (Oct 2026) to 2.4% (Nov 2026)."
    ]
   },
   "verdict": {
    "most_likely": "hold",
    "headline": "HOLD",
-   "sub": "<strong>Keep the interest rate where it is, at 2.50%.</strong> After raising rates in October, the BoC is expected to pause and assess how higher borrowing costs and energy prices are working through the economy.",
+   "sub": "<strong>Keep the interest rate where it is, at 2.50%.</strong> Even though employment bounced back in November, the BoC is expected to maintain its pause at the December 9 meeting while assessing inflation persistence and growth risks.",
    "probabilities": {
     "hold": 75,
     "raise": 20,
@@ -868,9 +870,9 @@
     "cut": "Cut (down)"
    },
    "confidence": "Medium",
-   "confidence_note": "“Medium” means the BoC just acted to address persistent inflation risks, but incoming data on jobs and growth will dictate whether further tightening is needed.",
-   "short_version": "Following its October 28 rate increase to 2.50%, the Bank of Canada is likely to pause at its December 9 meeting. Inflation remains near 3% and is expected to stay elevated through much of 2027, but weakening employment and new U.S. tariffs mean officials will want to evaluate incoming data before taking any further steps.",
-   "card_why": "After raising the rate to 2.50% in October, the BoC is expected to hold steady while monitoring inflation persistence and job market softness.",
+   "confidence_note": "“Medium” reflects a balanced outlook where a rebound in November employment is weighed against persistent inflation around 3% and lingering growth uncertainties.",
+   "short_version": "With the policy rate at 2.50% following the October increase, the Bank of Canada is widely expected to hold steady at its December 9 meeting. Although November job growth rebounded and unemployment ticked down to 6.4%, inflation remains near 3% and officials continue to evaluate incoming data before taking further steps.",
+   "card_why": "The BoC is expected to hold the rate at 2.50% at the December 9 meeting while monitoring inflation persistence and labor market trends.",
    "last_move": "Raised 0.25 points to 2.50% on Oct 28, 2026"
   },
   "why_steps": [
@@ -884,11 +886,11 @@
    },
    {
     "title": "Expensive oil cuts both ways for Canada",
-    "html": "This is where Canada is different from the U.S. or Europe. Canada is a big <strong>oil producer and exporter</strong>. When oil is expensive, two things happen at once:\n\n<ul><li><strong>It hurts as a shopper.</strong> Families pay more at the pump and for heating, and trucking and flying cost more. That pushes the CPI up and leaves less money for other things.</li><li><strong>It helps as a seller.</strong> Oil companies, workers and governments in producing provinces earn more.</li><li><strong>An unusual twist: the loonie.</strong> Normally expensive oil lifts the Canadian dollar. This time one U.S. dollar went to about C$1.4235 (<a href=\"https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-11-01\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>), partly due to interest rate differences with the U.S. A weaker loonie makes imported goods dearer, adding to inflation risk.</li></ul>"
+    "html": "This is where Canada is different from the U.S. or Europe. Canada is a big <strong>oil producer and exporter</strong>. When oil is expensive, two things happen at once:\n\n<ul><li><strong>It hurts as a shopper.</strong> Families pay more at the pump and for heating, and trucking and flying cost more. That pushes the CPI up and leaves less money for other things.</li><li><strong>It helps as a seller.</strong> Oil companies, workers and governments in producing provinces earn more.</li><li><strong>An unusual twist: the loonie.</strong> Normally expensive oil lifts the Canadian dollar. This time one U.S. dollar went to about C$1.4213 (<a href=\"https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-11-01\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>), partly due to interest rate differences with the U.S. A weaker loonie makes imported goods dearer, adding to inflation risk.</li></ul>"
    },
    {
-    "title": "Jobs are weakening, and new U.S. tariffs add a worry",
-    "html": "Canada lost <strong>4,700 jobs in October</strong> following a sharp contraction in September, and unemployment edged up to <strong>6.7%</strong>. The share of adults working or looking for work held at 64.8%, while the overall employment rate ticked down to 60.5% (<a href=\"https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm\" target=\"_blank\" rel=\"noopener noreferrer\">StatCan</a>). Pay is rising only <strong>2.2%</strong> a year, slower than prices, so many workers are losing buying power.\n\nOn top of that, new U.S. tariffs covering about 5% of Canada’s goods exports to the U.S. have created uncertainty. Governor Macklem noted that if they stay, growth could face headwinds. A weaker economy makes it harder for shops and firms to raise prices, which works against inflation."
+    "title": "Jobs bounce back in November, while tariffs remain a factor",
+    "html": "Canada added <strong>23,900 jobs in November</strong>, helping push the unemployment rate down to <strong>6.4%</strong>. Average hourly wages rose <strong>2.4%</strong> from a year earlier, while the participation rate stood at 64.7% and the employment rate held at 60.5% (<a href=\"https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm\" target=\"_blank\" rel=\"noopener noreferrer\">StatCan</a>).\n\nEven with the November labor market bounce, new U.S. tariffs covering about 5% of Canada’s goods exports to the U.S. continue to create uncertainty. Officials want to ensure that growth remains resilient against external headwinds without letting inflation expectations drift."
    },
    {
     "title": "Weighing both sides",
@@ -903,13 +905,12 @@
      "right_title": "Pulls toward Hold now",
      "right": [
       "Core inflation near 2%, on target",
-      "Employment contracted further in October (-4,700)",
+      "November employment rebounded (+23,900) but uncertainty remains",
       "New U.S. tariffs and growth uncertainty",
-      "Pay rising only 2.2% a year",
       "BoC expects to pause and assess impact"
      ]
     },
-    "html": "Having delivered a 25 basis point hike in October to 2.50%, the BoC has pressed the brake to ensure energy-driven price pressures do not become permanent. However, with employment continuing to contract in October and new U.S. tariffs weighing on growth, further immediate hikes are unlikely unless incoming inflation data proves stubborn. That is why we estimate a <strong>75% Hold</strong>, <strong>20% Raise</strong>, and <strong>5% Cut</strong> for the December meeting."
+    "html": "Having delivered a 25 basis point hike in October to 2.50%, the BoC has pressed the brake to ensure energy-driven price pressures do not become permanent. Although November employment bounced back with 23,900 new jobs and an unemployment rate of 6.4%, incoming inflation projections and tariff uncertainties mean further immediate hikes are unlikely ahead of the December 9 decision. That is why we estimate a <strong>75% Hold</strong>, <strong>20% Raise</strong>, and <strong>5% Cut</strong> for the December meeting."
    },
    {
     "title": "What the BoC has been saying",
@@ -1098,13 +1099,13 @@
     "meaning": "the BoC pauses after its October hike to assess economic conditions and the impact of higher borrowing costs.",
     "for": [
      "<strong>Recent rate hike:</strong> The BoC already raised rates to 2.50% in October to address persistent inflation risks.",
-     "<strong>Weakening jobs:</strong> Employment fell further in October (-4,700) and unemployment sits at 6.7%.",
      "<strong>Core inflation on target:</strong> Core measures (CPI-trim 1.8%, CPI-median 2.0%) remain near the 2% goal.",
-     "<strong>New U.S. tariffs:</strong> Trade pressures create growth uncertainty that counsels caution."
+     "<strong>New U.S. tariffs:</strong> Trade pressures create growth uncertainty that counsels caution.",
+     "<strong>Steady policy approach:</strong> The central bank prefers to evaluate the full impact of its October adjustment."
     ],
     "against": [
      "Headline inflation is projected to stay around 3% through much of 2027 according to the new MPR.",
-     "Energy price volatility could continue to push up everyday costs."
+     "November employment rebounded (+23,900) and unemployment fell to 6.4%."
     ],
     "everyday": "variable-rate mortgages, lines of credit, and savings rates would stay at their current levels following the October adjustment.",
     "prob": 75
@@ -1116,12 +1117,13 @@
     "meaning": "the BoC tightens further if inflation proves stickier than expected through late 2026.",
     "for": [
      "Headline inflation remains elevated and is projected to linger near 3% through much of 2027.",
+     "November employment rebounded strongly with 23,900 new jobs.",
      "Global energy prices remain high and volatile.",
      "A weaker loonie continues to add imported price pressures."
     ],
     "against": [
-     "Recent job losses and rising unemployment argue against aggressive tightening.",
-     "The BoC typically prefers to pause and evaluate the impact after a rate increase."
+     "The BoC typically prefers to pause and evaluate the impact after a rate increase.",
+     "New U.S. tariffs and ongoing trade uncertainties argue against aggressive tightening."
     ],
     "everyday": "variable-rate mortgage payments and borrowing costs would rise further, while savers would earn higher returns.",
     "prob": 20
@@ -1132,12 +1134,12 @@
     "title": "Cut: lower the rate",
     "meaning": "the BoC reverses course to support growth if the economy experiences a severe downturn.",
     "for": [
-     "Continued job losses point to underlying economic fragility.",
-     "Tariff escalation could severely impact Canadian exports."
+     "Tariff escalation could severely impact Canadian exports.",
+     "Growth momentum remains subdued heading into late 2026."
     ],
     "against": [
      "Inflation is projected to remain around 3% through much of 2027, making rate cuts inappropriate.",
-     "The central bank just raised rates in October to combat inflation risks."
+     "Employment bounced back in November with 23,900 jobs added and unemployment falling to 6.4%."
     ],
     "everyday": "borrowing costs would drop, but it would signal that economic conditions had deteriorated significantly.",
     "prob": 5
@@ -1146,7 +1148,7 @@
   "change": {
    "lead": "Our 75% / 20% / 5% forecast for December is based on today's data. Incoming economic reports will determine whether the BoC maintains its pause or considers further adjustments.",
    "intro_title": "Why upcoming data matters for December",
-   "intro": "Now that the October CPI and employment figures are complete, all eyes turn to incoming reports on trade, retail sales, and GDP to see how the economy is responding to the 2.50% rate.",
+   "intro": "Now that the November employment figures are complete, all eyes turn to incoming reports on trade, retail sales, and CPI to see how the economy is responding to the 2.50% rate.",
    "reports": {
     "building_permits": {
      "why": "Provides a forward-looking gauge of construction intentions and housing sector health.",
@@ -1180,18 +1182,18 @@
    },
    {
     "area": "Jobs",
-    "grade": "red",
-    "one": "Employment contracted further in October, and unemployment rose to 6.7%.",
-    "look": "Monthly employment change (-4,700), unemployment rate (6.7%), wage growth (2.2%), and participation rate (64.8%).",
-    "why": "Employment fell again in October following sharp losses in August and September. Consecutive monthly weakness signals a cooling labor market.",
-    "change": "Consistent job growth over multiple months → amber/green.",
-    "matters": "Labor market weakness tempers the need for aggressive further rate hikes."
+    "grade": "green",
+    "one": "Employment rebounded with 23,900 jobs added in November, and unemployment fell to 6.4%.",
+    "look": "Monthly employment change (+23,900), unemployment rate (6.4%), wage growth (2.4%), and participation rate (64.7%).",
+    "why": "Employment bounced back strongly in November after earlier weakness, while wage growth remains moderate at 2.4%.",
+    "change": "Renewed consecutive monthly job losses → amber/red.",
+    "matters": "A resilient labor market supports economic activity but keeps attention on potential wage pressures."
    },
    {
     "area": "Growth",
     "grade": "amber",
     "one": "A strong spring rebound was followed by summer stagnation and tariff uncertainty.",
-    "look": "Real GDP growth (0.8% in Q2), monthly GDP (0.0% in August), retail sales, and trade balance.",
+    "look": "Real GDP growth (0.5% in Q3), monthly GDP (-0.3% in September), retail sales, and trade balance.",
     "why": "Economic momentum paused over the summer, and new U.S. tariffs pose ongoing risks to growth heading into late 2026.",
     "change": "Clear economic reacceleration → green; tariff-driven contraction → red.",
     "matters": "Growth uncertainty makes the BoC cautious about raising rates too aggressively."
@@ -1199,8 +1201,8 @@
    {
     "area": "Money markets",
     "grade": "amber",
-    "one": "Market borrowing costs have adjusted to the October rate hike, and the loonie trades near C$1.4235.",
-    "look": "Government of Canada bond yields, CORRA overnight lending rate (2.55%), and the exchange rate.",
+    "one": "Market borrowing costs have adjusted to the October rate hike, and the loonie trades near C$1.4213.",
+    "look": "Government of Canada bond yields, CORRA overnight lending rate (2.54%), and the exchange rate.",
     "why": "Financial markets have absorbed the BoC's move to 2.50%, and CORRA operates effectively near the target rate while the loonie remains soft.",
     "change": "Significant shifts in bond yields or exchange rates.",
     "matters": "Market rates reflect ongoing expectations for the path of monetary policy."
@@ -1262,46 +1264,46 @@
     "why": "at 3% to 3.5%, expectations remain above target and are watched for persistence (manual snapshot)."
    },
    "employment_change": {
-    "now_label": "Falling",
-    "now_tone": "bad",
+    "now_label": "Rebounding",
+    "now_tone": "good",
     "what": "the monthly change in total employment from Statistics Canada.",
-    "why": "a drop of 4,700 in October highlights continued labor market softness."
+    "why": "an increase of 23,900 in November shows a positive bounce in hiring."
    },
    "unemployment_rate": {
-    "now_label": "Edging up",
-    "now_tone": "bad",
+    "now_label": "Ticking down",
+    "now_tone": "good",
     "what": "the share of the labor force actively looking for work without a job.",
-    "why": "at 6.7%, unemployment has drifted higher over recent months."
+    "why": "at 6.4%, unemployment moved lower in November following recent increases."
    },
    "average_hourly_wages": {
     "now_label": "Moderate",
     "now_tone": "mixed",
     "what": "average hourly earnings growth for employees.",
-    "why": "at 2.2%, wage growth remains moderate and is not currently driving excessive inflation."
+    "why": "at 2.4%, wage growth remains moderate and manageable."
    },
    "participation_rate": {
-    "now_label": "Low",
+    "now_label": "Steady",
     "now_tone": "mixed",
     "what": "the share of the working-age population participating in the labor market.",
-    "why": "at 64.8%, it reflects ongoing demographic shifts and an ageing population."
+    "why": "at 64.7%, it reflects stable labor force participation."
    },
    "employment_rate": {
-    "now_label": "Down",
-    "now_tone": "bad",
+    "now_label": "Steady",
+    "now_tone": "mixed",
     "what": "the share of the total adult population with a job.",
-    "why": "at 60.5%, it confirms recent softness in labor market conditions."
+    "why": "at 60.5%, it confirms stable overall employment conditions."
    },
    "public_sector_jobs": {
-    "now_label": "Government hiring",
+    "now_label": "Government hiring dip",
     "now_tone": "info",
     "what": "employment changes in public administration and government-funded services.",
-    "why": "up 49,600 in October, offsetting some private sector declines."
+    "why": "down 26,600 in November, offsetting some private sector gains."
    },
    "youth_unemployment_15_24": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "the unemployment rate for young workers aged 15 to 24.",
-    "why": "at 13.7%, young job seekers face continued hiring challenges."
+    "why": "at 13.4%, young job seekers face continued hiring challenges."
    },
    "job_vacancies": {
     "now_label": "Steady",
@@ -1361,13 +1363,13 @@
     "now_label": "On target",
     "now_tone": "info",
     "what": "the Canadian Overnight Repo Rate Average, representing actual overnight bank lending costs.",
-    "why": "at 2.55%, it operates effectively near the policy target."
+    "why": "at 2.54%, it operates effectively near the policy target."
    },
    "2_year_government_of_canada_bond": {
     "now_label": "Pricing in rates",
     "now_tone": "mixed",
     "what": "government borrowing costs for a two-year term.",
-    "why": "at 3.44%, it reflects investor expectations for monetary policy."
+    "why": "at 3.45%, it reflects investor expectations for monetary policy."
    },
    "5_year_government_of_canada_bond": {
     "now_label": "Higher",
@@ -1385,7 +1387,7 @@
     "now_label": "Weaker loonie",
     "now_tone": "bad",
     "what": "the exchange rate between the Canadian dollar and the U.S. dollar.",
-    "why": "at C$1.4235, a softer loonie makes imported goods dearer, adding slight price pressure."
+    "why": "at C$1.4213, a softer loonie makes imported goods dearer, adding slight price pressure."
    },
    "market_forecasters_expected_boc_rate_p": {
     "now_label": "Stable path",
@@ -1693,19 +1695,19 @@
   "abbrev": "BoC",
   "rate": "2.50%",
   "last_move": "Raised 0.25 points to 2.50% on Oct 28, 2026",
-  "card_why": "After raising the rate to 2.50% in October, the BoC is expected to hold steady while monitoring inflation persistence and job market softness.",
+  "card_why": "The BoC is expected to hold the rate at 2.50% at the December 9 meeting while monitoring inflation persistence and labor market trends.",
   "mini": {
    "prices": [
     "3.1%",
     "CPI, Oct"
    ],
    "jobless": [
-    "6.7%",
-    "Oct"
+    "6.4%",
+    "Nov"
    ],
    "10-yr": [
     "3.84%",
-    "Dec 2"
+    "Dec 3"
    ]
   },
   "rate_label": "Current BoC rate",
@@ -1810,6 +1812,88 @@
   "Inflation in Canada has been higher than anticipated and is projected to remain around 3% through much of 2027. It then returns close to 2% by the middle of 2028."
  ],
  "changelog": [
+  {
+   "date": "2026-12-04",
+   "date_label": "Dec 4, 2026",
+   "since": "2026-12-03",
+   "since_label": "Dec 3, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "<strong>Employment change</strong>: rose from −4,700 (Oct 2026) to +23,900 (Nov 2026).",
+     "<strong>Unemployment rate</strong>: fell from 6.7% (Oct 2026) to 6.4% (Nov 2026).",
+     "<strong>Average hourly wages</strong>: rose from 2.2% (Oct 2026) to 2.4% (Nov 2026)."
+    ]
+   },
+   "data": [
+    {
+     "id": "employment_change",
+     "name": "Employment change",
+     "from": "−4,700",
+     "from_period": "Oct 2026",
+     "to": "+23,900",
+     "to_period": "Nov 2026"
+    },
+    {
+     "id": "unemployment_rate",
+     "name": "Unemployment rate",
+     "from": "6.7%",
+     "from_period": "Oct 2026",
+     "to": "6.4%",
+     "to_period": "Nov 2026"
+    },
+    {
+     "id": "average_hourly_wages",
+     "name": "Average hourly wages",
+     "from": "2.2%",
+     "from_period": "Oct 2026",
+     "to": "2.4%",
+     "to_period": "Nov 2026"
+    },
+    {
+     "id": "participation_rate",
+     "name": "Participation rate",
+     "from": "64.8%",
+     "from_period": "Oct 2026",
+     "to": "64.7%",
+     "to_period": "Nov 2026"
+    },
+    {
+     "id": "employment_rate",
+     "name": "Employment rate",
+     "from": "60.5%",
+     "from_period": "Oct 2026",
+     "to": "60.5%",
+     "to_period": "Nov 2026"
+    },
+    {
+     "id": "public_sector_jobs",
+     "name": "Public sector jobs",
+     "from": "+49,600",
+     "from_period": "Oct 2026",
+     "to": "−26,600",
+     "to_period": "Nov 2026"
+    },
+    {
+     "id": "youth_unemployment_15_24",
+     "name": "Youth unemployment (15–24)",
+     "from": "13.7%",
+     "from_period": "Oct 2026",
+     "to": "13.4%",
+     "to_period": "Nov 2026"
+    }
+   ],
+   "market": [],
+   "fed": [
+    {
+     "title": "Press Conference: Policy Rate Announcement — December 2026",
+     "date": "2026-12-09",
+     "url": "https://www.bankofcanada.ca/multimedia/press-conference-policy-rate-announcement-december-2026/"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-03",
    "date_label": "Dec 3, 2026",
@@ -3001,6 +3085,11 @@
     "url": "https://www.bankofcanada.ca/2026/11/summary-of-governing-council-deliberations-fixed-announcement-date-of-october-28-2026/"
    },
    {
+    "title": "Press Conference: Policy Rate Announcement — December 2026",
+    "date": "2026-12-09",
+    "url": "https://www.bankofcanada.ca/multimedia/press-conference-policy-rate-announcement-december-2026/"
+   },
+   {
     "title": "Media Availability: Economic Club of Canada",
     "date": "2026-11-24",
     "url": "https://www.bankofcanada.ca/multimedia/media-availability-economic-club-of-canada/"
@@ -3024,11 +3113,6 @@
     "title": "Speech: Edmonton Chamber of Commerce",
     "date": "2026-11-18",
     "url": "https://www.bankofcanada.ca/multimedia/speech-edmonton-chamber-of-commerce-2026-11-18/"
-   },
-   {
-    "title": "Setting the scenario: Monetary policy communications in uncertain times",
-    "date": "2026-11-18",
-    "url": "https://www.bankofcanada.ca/2026/11/setting-the-scenario-monetary-policy-communications-in-uncertain-times/"
    }
   ],
   "coverage": {
