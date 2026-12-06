@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "canada",
- "asof_date": "2026-12-04",
- "asof_label": "Dec 4, 2026",
- "generated_at": "2026-12-05T01:09:52.613Z",
- "data_updated_at": "2026-12-05T01:09:52.613Z",
+ "asof_date": "2026-12-05",
+ "asof_label": "Dec 5, 2026",
+ "generated_at": "2026-12-06T00:11:01.118Z",
+ "data_updated_at": "2026-12-06T00:11:01.118Z",
  "narrative_updated_at": "2026-12-05T01:09:52.613Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
   "calendar_label": "Official BoC announcement schedule",
   "who": "The Bank of Canada (“the BoC”), Canada’s central bank. Its decisions are made by a small group of senior officials called the Governing Council, led by Governor Tiff Macklem. It aims to agree as a group, so there is no published vote count like in the U.S.",
-  "days_to_decision": 5
+  "days_to_decision": 4
  },
  "kpis": [
   {
@@ -798,18 +798,6 @@
  },
  "releases": [
   {
-   "id": "labour_force_survey_dec",
-   "name": "Labour Force Survey, November",
-   "publisher": "StatCan",
-   "date": "2026-12-04",
-   "date_label": "Fri Dec 4",
-   "time": "8:30 a.m. ET",
-   "url": "https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm",
-   "what": "Jobs and the unemployment rate.",
-   "weekly": false,
-   "timing": "after"
-  },
-  {
    "id": "consumer_price_index_cpi_dec",
    "name": "Consumer Price Index (CPI), November",
    "publisher": "StatCan",
@@ -848,12 +836,8 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
-   "items": [
-    "<strong>Employment change</strong>: rose from −4,700 (Oct 2026) to +23,900 (Nov 2026).",
-    "<strong>Unemployment rate</strong>: fell from 6.7% (Oct 2026) to 6.4% (Nov 2026).",
-    "<strong>Average hourly wages</strong>: rose from 2.2% (Oct 2026) to 2.4% (Nov 2026)."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -3119,6 +3103,6 @@
    "automatic": 27,
    "manual": 10
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }

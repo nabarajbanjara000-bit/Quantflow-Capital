@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "germany",
- "asof_date": "2026-12-04",
- "asof_label": "Dec 4, 2026",
- "generated_at": "2026-12-05T01:08:02.841Z",
- "data_updated_at": "2026-12-05T01:08:02.841Z",
+ "asof_date": "2026-12-05",
+ "asof_label": "Dec 5, 2026",
+ "generated_at": "2026-12-06T00:10:48.786Z",
+ "data_updated_at": "2026-12-06T00:10:48.786Z",
  "narrative_updated_at": "2026-12-05T01:08:02.841Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
   "calendar_label": "Official ECB meeting calendar",
   "who": "The European Central Bank (“the ECB”) in Frankfurt, which sets one interest rate for every country that uses the euro, including Germany. Its decision-making group is the Governing Council: the 6 members of the ECB's Executive Board (led by President Christine Lagarde) plus the heads of the 21 national central banks. Germany's voice is Joachim Nagel, President of the Deutsche Bundesbank.",
-  "days_to_decision": 13
+  "days_to_decision": 12
  },
  "kpis": [
   {
@@ -728,7 +728,7 @@
    "url": "https://fred.stlouisfed.org/series/PNGASEUUSDM",
    "value": "$28.63 per million BTU",
    "period": "Oct 2026",
-   "released": "Dec 1, 2026",
+   "released": "Dec 5, 2026",
    "previous": "$25.49 (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -781,14 +781,8 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "Euro-area inflation eased to 3.7% in November and German inflation moderated to +2.6%, while senior ECB officials delivered fresh commentary ahead of the December meeting.",
-   "items": [
-    "<strong>Euro-area inflation (HICP)</strong> decreased from 4.0% to 3.7% in November.",
-    "<strong>Euro-area core inflation</strong> fell from 2.6% to 2.4% in November.",
-    "<strong>Euro-area energy prices</strong> moderated from 21.0% to 18.1% in November.",
-    "<strong>German consumer prices (CPI)</strong> eased to +2.6% vs a year ago in November (−0.5% in the month), from +2.8% in October.",
-    "<strong>ECB officials</strong> including Executive Board member Philip R. Lane and Vice-President Boris Vujčić delivered fresh speeches and interviews covering the economic governance framework, artificial intelligence, and macroprudential policy."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -2978,6 +2972,6 @@
    "automatic": 19,
    "manual": 19
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }

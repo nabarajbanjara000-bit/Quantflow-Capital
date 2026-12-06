@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "japan",
- "asof_date": "2026-12-04",
- "asof_label": "Dec 4, 2026",
- "generated_at": "2026-12-05T01:05:29.349Z",
- "data_updated_at": "2026-12-05T01:05:29.349Z",
- "narrative_updated_at": "2026-12-03T19:35:34.932Z",
- "narrative_stale": true,
+ "asof_date": "2026-12-05",
+ "asof_label": "Dec 5, 2026",
+ "generated_at": "2026-12-06T00:09:50.134Z",
+ "data_updated_at": "2026-12-06T00:09:50.134Z",
+ "narrative_updated_at": "2026-12-06T00:09:50.134Z",
+ "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "japan",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
   "calendar_label": "Official BoJ meeting schedule",
   "who": "The Bank of Japan (“the BoJ”), Japan's central bank. Its 9-person voting group is called the Policy Board: Governor Ueda Kazuo, two Deputy Governors (Himino Ryozo and Uchida Shinichi) and six other members.",
-  "days_to_decision": 14
+  "days_to_decision": 13
  },
  "kpis": [
   {
@@ -920,10 +920,11 @@
   "what_changed": {
    "headline": "Here is what is new since the last update.",
    "items": [
-    "<strong>2-year government bond rate</strong> moved +0.06 pts: now 1.86%, was 1.80%.",
-    "<strong>10-year government bond rate</strong> moved +0.10 pts: now 2.81%, was 2.71%.",
-    "<strong>30-year government bond rate</strong> moved +0.10 pts: now 4.04%, was 3.94%.",
-    "New official item: <a href=\"http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm\" target=\"_blank\" rel=\"noopener noreferrer\">(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience</a> (2026-12-04)."
+    "<strong>2-year government bond rate</strong> moved +0.01 pts: now 1.86%, was 1.85%.",
+    "<strong>10-year government bond rate</strong> moved +0.03 pts: now 2.81%, was 2.78%.",
+    "<strong>30-year government bond rate</strong> moved +0.04 pts: now 4.04%, was 4.00%.",
+    "<strong>Yen per US dollar</strong> moved: now ¥160.85, was ¥159.60.",
+    "New official item: (Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience (2026-12-04)."
    ]
   },
   "verdict": {
@@ -953,7 +954,7 @@
    },
    {
     "title": "Right now, the price picture is mixed",
-    "html": "On the surface, prices are close to the target. In October, consumer prices without fresh food (the BoJ's main measure, often called “core CPI”) were up <strong>2.2%</strong> on a year earlier, right around the 2% goal (<a href=\"https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html\" target=\"_blank\" rel=\"noopener noreferrer\">Statistics Bureau</a>). In simple terms: a basket of everyday things that cost ¥10,000 a year ago now costs about <strong>¥10,220</strong>.\n\nUnderneath, pressure remains visible. A Middle East conflict pushed oil prices up this year, and the yen is weak, at about <strong>¥159.60 per US dollar</strong>. Together these make imports expensive: prices Japanese companies pay for imports were up <strong>24.8%</strong> in yen terms in October, and prices companies charge each other were up <strong>7.1%</strong> (BoJ). Household energy bills look stable partly because the government is helping with subsidies (<a href=\"https://www.boj.or.jp/en/mopo/outlook/gor2610a.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Outlook Report</a>).\n\nTokyo figures for November showed core prices without fresh food at <strong>2.9%</strong> (<a href=\"https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Statistics Bureau</a>), showing inflation remains firm in the capital."
+    "html": "On the surface, prices are close to the target. In October, consumer prices without fresh food (the BoJ's main measure, often called “core CPI”) were up <strong>2.2%</strong> on a year earlier, right around the 2% goal (<a href=\"https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html\" target=\"_blank\" rel=\"noopener noreferrer\">Statistics Bureau</a>). In simple terms: a basket of everyday things that cost ¥10,000 a year ago now costs about <strong>¥10,220</strong>.\n\nUnderneath, pressure remains visible. A Middle East conflict pushed oil prices up this year, and the yen is weak, at about <strong>¥160.85 per US dollar</strong>. Together these make imports expensive: prices Japanese companies pay for imports were up <strong>24.8%</strong> in yen terms in October, and prices companies charge each other were up <strong>7.1%</strong> (BoJ). Household energy bills look stable partly because the government is helping with subsidies (<a href=\"https://www.boj.or.jp/en/mopo/outlook/gor2610a.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Outlook Report</a>).\n\nTokyo figures for November showed core prices without fresh food at <strong>2.9%</strong> (<a href=\"https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Statistics Bureau</a>), showing inflation remains firm in the capital."
    },
    {
     "title": "So the BoJ has been pressing the brake, step by step",
@@ -961,11 +962,11 @@
    },
    {
     "title": "Reasons the BoJ might wait",
-    "html": "<ul><li><strong>It just held.</strong> The BoJ kept rates steady at 1.25% at its late October meeting.</li><li><strong>Consumer prices are near 2%.</strong> National core CPI is 2.2% in October, moving right around the target.</li><li><strong>The economy is growing only slowly.</strong> Household spending and business investment have been subdued.</li><li><strong>The market already pressed the brake.</strong> The 10-year government bond rate has risen to about 2.71%, so home loans and company borrowing have already become more expensive.</li></ul>"
+    "html": "<ul><li><strong>It just held.</strong> The BoJ kept rates steady at 1.25% at its late October meeting.</li><li><strong>Consumer prices are near 2%.</strong> National core CPI is 2.2% in October, moving right around the target.</li><li><strong>The economy is growing only slowly.</strong> Household spending and business investment have been subdued.</li><li><strong>The market already pressed the brake.</strong> The 10-year government bond rate has risen to about 2.81%, so home loans and company borrowing have already become more expensive.</li></ul>"
    },
    {
     "title": "Reasons the BoJ might raise soon",
-    "html": "<ul><li><strong>Price pressure in the pipeline.</strong> Import prices up 24.8% and business prices up 7.1% usually reach shop shelves later.</li><li><strong>The weak yen.</strong> At about ¥159.60 per dollar, the yen makes imported food and fuel dearer. The BoJ says it does not target the yen, but it does say exchange rates affect prices.</li><li><strong>The BoJ expects inflation to stay up.</strong> The October Outlook Report points to sustained price trends around or above 2%.</li></ul>"
+    "html": "<ul><li><strong>Price pressure in the pipeline.</strong> Import prices up 24.8% and business prices up 7.1% usually reach shop shelves later.</li><li><strong>The weak yen.</strong> At about ¥160.85 per dollar, the yen makes imported food and fuel dearer. The BoJ says it does not target the yen, but it does say exchange rates affect prices.</li><li><strong>The BoJ expects inflation to stay up.</strong> The October Outlook Report points to sustained price trends around or above 2%.</li></ul>"
    },
    {
     "title": "Weighing both sides",
@@ -974,7 +975,7 @@
      "left": [
       "Import prices +24.8%, business prices +7.1%",
       "Tokyo core CPI rose to 2.9%",
-      "Yen near ¥159.60 per dollar",
+      "Yen near ¥160.85 per dollar",
       "Oil still very high"
      ],
      "right_title": "Pulls toward Hold",
@@ -982,7 +983,7 @@
       "Rate held in October",
       "National core CPI near target at 2.2%",
       "Weak spending and investment",
-      "Bond rates near 2.71%"
+      "Bond rates near 2.81%"
      ]
     },
     "html": "Both sides have real arguments. What keeps us leaning toward Hold for now is that the BoJ paused at its October meeting and wants to evaluate incoming data before taking the next step. However, rising pipeline pressures and higher bond yields mean the argument for another rate rise is active. That is why we say about <strong>60% Hold</strong> and <strong>37% Raise</strong>, with a small <strong>3%</strong> chance of a cut."
@@ -1202,8 +1203,8 @@
    "other_title": "Other things that could move our view",
    "other": [
     "<strong>Oil and the Middle East.</strong> Brent oil remains elevated around $98.28 a barrel. A new jump would raise the chance of a rate rise.",
-    "<strong>The yen.</strong> The yen is around ¥159.60 per dollar. A slide well past ¥160 would add import price pressure.",
-    "<strong>Long-term bond rates.</strong> The 10-year rate is about 2.71%. A sharp further rise would tighten financial conditions on its own."
+    "<strong>The yen.</strong> The yen is around ¥160.85 per dollar. A slide well past ¥160 would add import price pressure.",
+    "<strong>Long-term bond rates.</strong> The 10-year rate is about 2.81%. A sharp further rise would tighten financial conditions on its own."
    ]
   },
   "report_card": [
@@ -1239,7 +1240,7 @@
     "grade": "amber",
     "one": "Long-term borrowing costs are high and the yen is weak.",
     "look": "Government bond yields, yen exchange rate, and financial conditions.",
-    "why": "The 10-year yield is near 2.71% and the yen trades near ¥159.60 per dollar.",
+    "why": "The 10-year yield is near 2.81% and the yen trades near ¥160.85 per dollar.",
     "change": "A disorderly jump in bond rates or sharp yen weakness -> red.",
     "matters": "High bond rates argue for patience; a weak yen argues for vigilance."
    }
@@ -1417,19 +1418,19 @@
     "now_label": "Elevated",
     "now_tone": "mixed",
     "what": "yield on 2-year government bonds.",
-    "why": "at 1.80% on November 30."
+    "why": "at 1.86% on December 3."
    },
    "10_year_government_bond_rate": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "yield on 10-year government bonds.",
-    "why": "at 2.71% on November 30."
+    "why": "at 2.81% on December 3."
    },
    "30_year_government_bond_rate": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "yield on 30-year government bonds.",
-    "why": "at 3.94% on November 30."
+    "why": "at 4.04% on December 3."
    },
    "10_year_rate_monthly_average": {
     "now_label": "Elevated",
@@ -1441,7 +1442,7 @@
     "now_label": "Weak yen",
     "now_tone": "bad",
     "what": "yen exchange rate against the dollar.",
-    "why": "at ¥159.60 on December 1."
+    "why": "at ¥160.85 on December 2."
    },
    "exchange_rate_assumed_by_big_exporters": {
     "now_label": "Below market",
@@ -1487,6 +1488,23 @@
    }
   },
   "said": [
+   {
+    "n": "(Research Paper) Households' Inflation Expectations Formation",
+    "v": "Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+    "p": "BoJ Research Paper",
+    "r": "2026-12-04",
+    "pv": "Sources of Changes in Current Account Balances",
+    "s": "BoJ",
+    "u": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+    "now": [
+     "now-info",
+     "Research paper published"
+    ],
+    "w": [
+     "What it said: official research paper quantitatively analyzing the impact of perceived inflation and experience on household inflation expectations.",
+     "Why it matters: provides deeper insight into how consumers form price expectations, which is crucial for monetary policy transmission."
+    ]
+   },
    {
     "n": "Sources of Changes in Current Account Balances (Projections for Dec.)",
     "v": "Projections for Current Account Balances released for December",
@@ -1621,23 +1639,6 @@
     "w": [
      "What it said: remarks by Board Member Takata addressing economic activity, prices, and monetary policy transformations in Japan.",
      "Why it matters: provides insight into the board's perspective on market transformation and policy direction."
-    ]
-   },
-   {
-    "n": "Board Member Asada, Speech",
-    "v": "Economic Activity, Prices, and Monetary Policy in Japan",
-    "p": "Nagasaki speech",
-    "r": "2026-11-12",
-    "pv": "October speech",
-    "s": "BoJ",
-    "u": "http://www.boj.or.jp/en/about/press/koen_2026/ko261112a.htm",
-    "now": [
-     "now-info",
-     "Speech delivered"
-    ],
-    "w": [
-     "What it said: remarks by Board Member Asada addressing economic conditions, price developments, and monetary policy in Nagasaki.",
-     "Why it matters: provides insight into regional economic conditions and board member perspectives on policy direction."
     ]
    }
   ],
@@ -3096,9 +3097,7 @@
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [
-   "Expected ',' or '}' after property value in JSON at position 29929 (line 570 column 3)"
-  ],
+  "ai_errors": [],
   "sources_read": [
    {
     "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
