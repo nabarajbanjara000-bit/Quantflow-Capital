@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "uk",
- "asof_date": "2026-12-06",
- "asof_label": "Dec 6, 2026",
- "generated_at": "2026-12-07T00:21:07.926Z",
- "data_updated_at": "2026-12-07T00:21:07.926Z",
- "narrative_updated_at": "2026-12-05T01:14:28.946Z",
+ "asof_date": "2026-12-08",
+ "asof_label": "Dec 8, 2026",
+ "generated_at": "2026-12-08T06:17:33.851Z",
+ "data_updated_at": "2026-12-08T06:17:33.851Z",
+ "narrative_updated_at": "2026-12-08T06:17:33.851Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
   "calendar_label": "Official BoE announcement dates",
   "who": "The Bank of England (“the BoE”), the UK’s central bank. Its interest rate is set by the <strong>Monetary Policy Committee (MPC)</strong>: nine people, led by Governor Andrew Bailey. Five work at the Bank and four are “external” experts from outside. Each member votes, and the Bank publishes every vote by name, so we can see exactly who wanted what.",
-  "days_to_decision": 11
+  "days_to_decision": 9
  },
  "kpis": [
   {
    "label": "Bank of England rate",
    "value": "4.00%",
    "note": "",
-   "period": "Dec 3, 2026",
+   "period": "Dec 4, 2026",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year gilt rate",
-   "value": "5.22%",
+   "value": "5.24%",
    "note": "",
-   "period": "Dec 2, 2026",
+   "period": "Dec 3, 2026",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y"
   }
@@ -601,12 +601,12 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
    "value": "4.00%",
-   "period": "Dec 3, 2026",
-   "released": "Detected Dec 4, 2026",
-   "previous": "4.00% (Dec 2, 2026)",
+   "period": "Dec 4, 2026",
+   "released": "Detected Dec 8, 2026",
+   "previous": "4.00% (Dec 3, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-03",
+   "latest_date": "2026-12-04",
    "raw": {
     "v": 4
    },
@@ -619,14 +619,14 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
    "value": "3.986%",
-   "period": "Dec 2, 2026",
-   "released": "Detected Dec 4, 2026",
-   "previous": "3.985% (Dec 1, 2026)",
+   "period": "Dec 3, 2026",
+   "released": "Detected Dec 8, 2026",
+   "previous": "3.986% (Dec 2, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-03",
    "raw": {
-    "v": 3.9859
+    "v": 3.986
    },
    "estimate": false
   },
@@ -636,15 +636,15 @@
    "name": "10-year gilt yield",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "5.22%",
-   "period": "Dec 2, 2026",
-   "released": "Detected Dec 4, 2026",
-   "previous": "5.23% (Dec 1, 2026)",
+   "value": "5.24%",
+   "period": "Dec 3, 2026",
+   "released": "Detected Dec 8, 2026",
+   "previous": "5.22% (Dec 2, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-03",
    "raw": {
-    "v": 5.2248
+    "v": 5.2402
    },
    "estimate": false
   },
@@ -654,15 +654,15 @@
    "name": "5-year gilt yield",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "4.90%",
-   "period": "Dec 2, 2026",
-   "released": "Detected Dec 4, 2026",
-   "previous": "4.91% (Dec 1, 2026)",
+   "value": "4.91%",
+   "period": "Dec 3, 2026",
+   "released": "Detected Dec 8, 2026",
+   "previous": "4.90% (Dec 2, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-03",
    "raw": {
-    "v": 4.9034
+    "v": 4.9085
    },
    "estimate": false
   },
@@ -685,15 +685,15 @@
    "name": "Pound vs U.S. dollar",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "US$1.2978",
-   "period": "Dec 3, 2026",
-   "released": "Detected Dec 4, 2026",
-   "previous": "US$1.3026 (Dec 2, 2026)",
+   "value": "US$1.3000",
+   "period": "Dec 4, 2026",
+   "released": "Detected Dec 8, 2026",
+   "previous": "US$1.2978 (Dec 3, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-03",
+   "latest_date": "2026-12-04",
    "raw": {
-    "v": 1.2978
+    "v": 1.3
    },
    "estimate": false
   },
@@ -703,15 +703,15 @@
    "name": "Pound vs euro / trade-weighted index",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "€1.1988",
-   "period": "Dec 3, 2026",
-   "released": "Detected Dec 4, 2026",
-   "previous": "€1.1999 (Dec 2, 2026)",
+   "value": "€1.1990",
+   "period": "Dec 4, 2026",
+   "released": "Detected Dec 8, 2026",
+   "previous": "€1.1988 (Dec 3, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-03",
+   "latest_date": "2026-12-04",
    "raw": {
-    "v": 1.1988
+    "v": 1.199
    },
    "estimate": false
   },
@@ -797,12 +797,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 6, 2026",
-   "released": "Detected Dec 6, 2026",
-   "previous": "2.50% (Dec 5, 2026)",
+   "period": "Dec 8, 2026",
+   "released": "Detected Dec 8, 2026",
+   "previous": "2.50% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-06",
+   "latest_date": "2026-12-08",
    "raw": {
     "v": 2.5
    },
@@ -812,8 +812,11 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
-   "items": []
+   "headline": "No important new macroeconomic data since the last update; the Bank of England and FCA published a joint tokenisation roadmap.",
+   "items": [
+    "<strong>Tokenisation roadmap released.</strong> The Bank of England and the Financial Conduct Authority set out an 18-initiative joint roadmap to modernise UK wholesale markets through tokenisation, with full integration with central bank money planned for 2028 (<a href=\"https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation\" target=\"_blank\" rel=\"noopener noreferrer\">BoE</a>).",
+    "<strong>Governor Bailey speech.</strong> Andrew Bailey spoke on modernising UK financial markets and shifting from experimentation to adoption at a joint event on December 7 (<a href=\"https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg\" target=\"_blank\" rel=\"noopener noreferrer\">BoE</a>)."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
@@ -850,7 +853,7 @@
    },
    {
     "title": "Reasons the BoE might hold in December",
-    "html": "<ul><li><strong>Rates just went up.</strong> The MPC increased Bank Rate to 4.00% in November, providing a tighter policy stance to bear down on inflation.</li><li><strong>Pay growth remains moderate overall.</strong> Regular pay growth stands at 3.5% with forward-looking expectations contained at 3.4%.</li><li><strong>Job vacancies are cooling.</strong> Vacancies fell to 690,000 in October, showing some softening in employer demand (<a href=\"https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/november2026\" target=\"_blank\" rel=\"noopener noreferrer\">ONS</a>).</li><li><strong>Markets already pressed the brake.</strong> The 10-year gilt yield is <strong>5.22%</strong>, keeping borrowing conditions restrictive.</li><li><strong>The committee signaled a data-dependent pause.</strong> Policy is not on a pre-set path, and members will assess incoming evidence meeting by meeting.</li></ul>"
+    "html": "<ul><li><strong>Rates just went up.</strong> The MPC increased Bank Rate to 4.00% in November, providing a tighter policy stance to bear down on inflation.</li><li><strong>Pay growth remains moderate overall.</strong> Regular pay growth stands at 3.5% with forward-looking expectations contained at 3.4%.</li><li><strong>Job vacancies are cooling.</strong> Vacancies fell to 690,000 in October, showing some softening in employer demand (<a href=\"https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/november2026\" target=\"_blank\" rel=\"noopener noreferrer\">ONS</a>).</li><li><strong>Markets already pressed the brake.</strong> The 10-year gilt yield is <strong>5.24%</strong>, keeping borrowing conditions restrictive.</li><li><strong>The committee signaled a data-dependent pause.</strong> Policy is not on a pre-set path, and members will assess incoming evidence meeting by meeting.</li></ul>"
    },
    {
     "title": "Reasons the BoE might raise again",
@@ -1029,7 +1032,7 @@
     "for": [
      "<strong>Rates just went up.</strong> Bank Rate was increased to 4.00% in November.",
      "<strong>Pay and jobs remain mixed.</strong> Regular pay growth is 3.5% with cooling vacancies and unemployment at 4.6%.",
-     "<strong>Markets already tightened.</strong> The 10-year gilt rate is 5.22%, keeping borrowing conditions restrictive.",
+     "<strong>Markets already tightened.</strong> The 10-year gilt rate is 5.24%, keeping borrowing conditions restrictive.",
      "<strong>Data-dependent pause.</strong> The MPC indicated it will assess evidence meeting by meeting."
     ],
     "against": [
@@ -1088,7 +1091,7 @@
    "other_title": "Other things that could move our view",
    "other": [
     "<strong>Oil, gas and the Middle East.</strong> Brent crude at $98.28 a barrel continues to drive inflation pressures.",
-    "<strong>Gilt rates and the pound.</strong> 10-year gilt yields at 5.22% reflect tight financial conditions.",
+    "<strong>Gilt rates and the pound.</strong> 10-year gilt yields at 5.24% reflect tight financial conditions.",
     "<strong>Final words from MPC members.</strong> Speeches before December 17 provide policy hints."
    ]
   },
@@ -1126,9 +1129,9 @@
    {
     "area": "Money markets",
     "grade": "red",
-    "one": "Government borrowing costs remain elevated with 10-year gilt yields at 5.22%.",
+    "one": "Government borrowing costs remain elevated with 10-year gilt yields at 5.24%.",
     "look": "Gilt yields, SONIA, sterling exchange rates, and lending conditions.",
-    "why": "10-year gilt yields at 5.22% and 5-year yields at 4.90% keep borrowing conditions tight.",
+    "why": "10-year gilt yields at 5.24% and 5-year yields at 4.91% keep borrowing conditions tight.",
     "change": "Gilt yields settling back toward 5% → yellow.",
     "matters": "Higher market rates slow the economy, doing some of the BoE's tightening work.",
     "change_label": "What would change it"
@@ -1307,13 +1310,13 @@
     "now_label": "High",
     "now_tone": "bad",
     "what": "yield on 10-year UK government bonds.",
-    "why": "at 5.22%, influencing long-term borrowing costs."
+    "why": "at 5.24%, influencing long-term borrowing costs."
    },
    "5_year_gilt_yield": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "yield on 5-year UK government bonds.",
-    "why": "at 4.90%, keeping medium-term fixes elevated."
+    "why": "at 4.91%, keeping medium-term fixes elevated."
    },
    "market_path_for_bank_rate": {
     "now_label": "Rises priced in",
@@ -1325,13 +1328,13 @@
     "now_label": "Stable",
     "now_tone": "mixed",
     "what": "exchange rate between sterling and the U.S. dollar.",
-    "why": "stands at US$1.2978."
+    "why": "stands at US$1.3000."
    },
    "pound_vs_euro_trade_weighted_index": {
     "now_label": "Stable",
     "now_tone": "mixed",
     "what": "exchange rate between sterling and the euro.",
-    "why": "stands at €1.1988."
+    "why": "stands at €1.1990."
    },
    "boe_government_bond_holdings_qt": {
     "now_label": "Ongoing",
@@ -1371,6 +1374,23 @@
    }
   },
   "said": [
+   {
+    "n": "Andrew Bailey speech at joint FCA and BoE event",
+    "v": "Modernising UK financial markets: from experimentation to adoption",
+    "p": "Speech, Dec 7, 2026",
+    "r": "Dec 7, 2026",
+    "pv": "Speech in London",
+    "s": "Bank of England",
+    "u": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
+    "now": [
+     "now-info",
+     "Speech"
+    ],
+    "w": [
+     "What it said: The appropriate measure of success is not the number of experiments undertaken, but whether innovation produces better functioning financial markets that are more efficient, resilient, and competitive.",
+     "Why it matters: highlights the shift towards practical adoption of tokenisation under the joint regulatory roadmap."
+    ]
+   },
    {
     "n": "Andrew Bailey speech at Institute of Economic Development",
     "v": "The UK's regional growth and policy update",
@@ -1489,29 +1509,12 @@
      "What he said: interest rates may need to rise even as economic activity weakens.",
      "Why it matters: foreshadowed the Governor joining the majority to raise rates in November."
     ]
-   },
-   {
-    "n": "Catherine Mann, external member",
-    "v": "Wants a rate rise now",
-    "p": "Speech, Oct 1, 2026",
-    "r": "Oct 1, 2026",
-    "pv": "Voted to raise in July and September",
-    "s": "Bank of England",
-    "u": "https://www.bankofengland.co.uk/speech/2026/october/catherine-mann-nomura-investor-conference",
-    "now": [
-     "now-bad",
-     "Hawk"
-    ],
-    "w": [
-     "What she said: our current monetary policy stance is not sufficiently tight, and she cannot take comfort from tighter financial market conditions.",
-     "Why it matters: consistent hawk on the committee."
-    ]
    }
   ],
   "gaps": [
    "<strong>Market odds for December.</strong> Official live figures for market-implied rate chances from overnight index swaps were not collected.",
    "<strong>The 2-year gilt rate.</strong> We used the BoE’s 5-year and 10-year yields; a 2-year figure was not collected.",
-   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 4, 2026, fetching official pages directly from the BoE and ONS."
+   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 8, 2026, fetching official pages directly from the BoE and ONS."
   ],
   "group_intros": {
    "prices": "These numbers show how fast prices are rising. The BoE’s target is 2% a year for CPI. With October CPI at 3.6% and the BoE projecting inflation around 5% next year, the BoE watches closely for second-round effects.",
@@ -1641,8 +1644,8 @@
     "Sep"
    ],
    "10-yr": [
-    "5.22%",
-    "Dec 2"
+    "5.24%",
+    "Dec 3"
    ]
   },
   "rate_label": "Current Bank Rate",
@@ -1756,6 +1759,40 @@
   "the case for further rate increases is not compelling to me unless energy prices remain high for an extended period"
  ],
  "changelog": [
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "since": "2026-12-06",
+   "since_label": "Dec 6, 2026",
+   "summary": {
+    "headline": "No important new macroeconomic data since the last update; the Bank of England and FCA published a joint tokenisation roadmap.",
+    "items": [
+     "<strong>Tokenisation roadmap released.</strong> The Bank of England and the Financial Conduct Authority set out an 18-initiative joint roadmap to modernise UK wholesale markets through tokenisation, with full integration with central bank money planned for 2028 (<a href=\"https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation\" target=\"_blank\" rel=\"noopener noreferrer\">BoE</a>).",
+     "<strong>Governor Bailey speech.</strong> Andrew Bailey spoke on modernising UK financial markets and shifting from experimentation to adoption at a joint event on December 7 (<a href=\"https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg\" target=\"_blank\" rel=\"noopener noreferrer\">BoE</a>)."
+    ]
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+     "date": "2026-12-07",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation"
+    },
+    {
+     "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
+     "date": "2026-12-07",
+     "url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg"
+    },
+    {
+     "title": "A pathway to the UK’s future settlement regime",
+     "date": "2026-12-07",
+     "url": "https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-04",
    "date_label": "Dec 4, 2026",
@@ -3056,112 +3093,17 @@
    ],
    "verdict": null,
    "ai_written": true
-  },
-  {
-   "date": "2026-10-21",
-   "date_label": "Oct 21, 2026",
-   "since": "2026-10-20",
-   "since_label": "Oct 20, 2026",
-   "summary": {
-    "headline": "Inflation rose to 3.5% in September from 3.1% in August, while the unemployment rate ticked down from 4.9% to 4.7% for August.",
-    "items": [
-     "<strong>Consumer Price Index (CPI)</strong> rose from 3.1% in August to 3.5% for September (released October 21).",
-     "<strong>Core CPI</strong> rose from 2.6% in August to 2.8% for September (released October 21).",
-     "<strong>Services inflation</strong> rose from 3.4% in August to 3.7% for September (released October 21).",
-     "<strong>Unemployment rate</strong> fell from 4.9% to 4.7% for August (released October 20).",
-     "<strong>Regular pay growth (no bonuses)</strong> ticked up from 3.6% to 3.7% for August (released October 20)."
-    ]
-   },
-   "data": [
-    {
-     "id": "consumer_price_index_cpi_all_items",
-     "name": "Consumer Price Index (CPI), all items",
-     "from": "3.1%",
-     "from_period": "Aug 2026",
-     "to": "3.5%",
-     "to_period": "Sep 2026"
-    },
-    {
-     "id": "cpih_cpi_plus_owner_occupiers_housing",
-     "name": "CPIH (CPI plus owner-occupiers’ housing costs)",
-     "from": "3.3%",
-     "from_period": "Aug 2026",
-     "to": "3.6%",
-     "to_period": "Sep 2026"
-    },
-    {
-     "id": "core_cpi_no_energy_food_alcohol_or_tob",
-     "name": "Core CPI (no energy, food, alcohol or tobacco)",
-     "from": "2.6%",
-     "from_period": "Aug 2026",
-     "to": "2.8%",
-     "to_period": "Sep 2026"
-    },
-    {
-     "id": "services_inflation",
-     "name": "Services inflation",
-     "from": "3.4%",
-     "from_period": "Aug 2026",
-     "to": "3.7%",
-     "to_period": "Sep 2026"
-    },
-    {
-     "id": "goods_inflation",
-     "name": "Goods inflation",
-     "from": "2.7%",
-     "from_period": "Aug 2026",
-     "to": "3.2%",
-     "to_period": "Sep 2026"
-    },
-    {
-     "id": "motor_fuels",
-     "name": "Motor fuels",
-     "from": "23.0%",
-     "from_period": "Aug 2026",
-     "to": "29.8%",
-     "to_period": "Sep 2026"
-    },
-    {
-     "id": "food_and_non_alcoholic_drinks",
-     "name": "Food and non-alcoholic drinks",
-     "from": "1.3%",
-     "from_period": "Aug 2026",
-     "to": "1.3%",
-     "to_period": "Sep 2026"
-    }
-   ],
-   "market": [
-    {
-     "id": "10_year_gilt_yield",
-     "name": "10-year gilt yield",
-     "from": "5.30%",
-     "from_period": "Oct 16, 2026",
-     "to": "5.37%",
-     "to_period": "Oct 19, 2026",
-     "move": "+0.07 pts"
-    },
-    {
-     "id": "5_year_gilt_yield",
-     "name": "5-year gilt yield",
-     "from": "4.90%",
-     "from_period": "Oct 16, 2026",
-     "to": "4.97%",
-     "to_period": "Oct 19, 2026",
-     "move": "+0.07 pts"
-    }
-   ],
-   "fed": [],
-   "verdict": {
-    "from_text": "HOLD (hold 52% / raise 45% / cut 3%)",
-    "to_text": "HOLD (hold 50% / raise 47% / cut 3%)"
-   },
-   "ai_written": true
   }
  ],
  "qa": {
   "data_errors": [],
   "ai_errors": [],
   "sources_read": [
+   {
+    "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+    "date": "2026-12-07",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation"
+   },
    {
     "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
     "date": "2026-12-04",
@@ -3188,9 +3130,9 @@
     "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09"
    },
    {
-    "title": "Financial Policy Committee Record – November 2026",
-    "date": "2026-11-26",
-    "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026"
+    "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
+    "date": "2026-12-07",
+    "url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg"
    },
    {
     "title": "Sparks catching and damp squibs: where could we be really wrong? – speech by Sarah Breeden",
@@ -3218,9 +3160,9 @@
     "url": "https://www.bankofengland.co.uk/speech/2026/november/jon-hall-speech-at-cf-imperial-workshop"
    },
    {
-    "title": "UK Retail Payments Infrastructure: moving from vision to design − speech by Victoria Cleland",
-    "date": "2026-11-11",
-    "url": "https://www.bankofengland.co.uk/speech/2026/november/victoria-cleland-panel-at-the-ftt-fintech-festival-2026-london"
+    "title": "A pathway to the UK’s future settlement regime",
+    "date": "2026-12-07",
+    "url": "https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime"
    },
    {
     "title": "Estimating second-round effects in the UK with the Bernanke-Blanchard model",
@@ -3246,17 +3188,12 @@
     "title": "Bank of England Weekly Report 2 December 2026",
     "date": "2026-12-03",
     "url": "https://www.bankofengland.co.uk/weekly-report/2026/2-december-2026"
-   },
-   {
-    "title": "Artificial Intelligence Consortium Report 2026",
-    "date": "2026-12-03",
-    "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026"
    }
   ],
   "coverage": {
    "automatic": 25,
    "manual": 14
   },
-  "ai_ran": false
+  "ai_ran": true
  }
 }

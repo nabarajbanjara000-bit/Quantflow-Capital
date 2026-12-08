@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "canada",
- "asof_date": "2026-12-06",
- "asof_label": "Dec 6, 2026",
- "generated_at": "2026-12-07T00:19:11.356Z",
- "data_updated_at": "2026-12-07T00:19:11.356Z",
- "narrative_updated_at": "2026-12-05T01:09:52.613Z",
+ "asof_date": "2026-12-08",
+ "asof_label": "Dec 8, 2026",
+ "generated_at": "2026-12-08T06:12:10.214Z",
+ "data_updated_at": "2026-12-08T06:12:10.214Z",
+ "narrative_updated_at": "2026-12-08T06:12:10.213Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
   "calendar_label": "Official BoC announcement schedule",
   "who": "The Bank of Canada (“the BoC”), Canada’s central bank. Its decisions are made by a small group of senior officials called the Governing Council, led by Governor Tiff Macklem. It aims to agree as a group, so there is no published vote count like in the U.S.",
-  "days_to_decision": 3
+  "days_to_decision": 1
  },
  "kpis": [
   {
    "label": "Bank of Canada rate",
    "value": "2.50%",
    "note": "",
-   "period": "Dec 3, 2026",
+   "period": "Dec 4, 2026",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "3.84%",
+   "value": "3.77%",
    "note": "",
-   "period": "Dec 3, 2026",
+   "period": "Dec 4, 2026",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28"
   }
@@ -539,13 +539,14 @@
    "period": "Sep 2026",
    "released": "Nov 4, 2026",
    "previous": "$5.0 billion (Aug 2026)",
-   "tag": "official",
+   "tag": "old",
    "manual": false,
    "latest_date": "2026-09-01",
    "raw": {
     "v": 5.3501
    },
-   "estimate": false
+   "estimate": false,
+   "note": "Could not refresh today; showing last collected value."
   },
   "household_saving_rate": {
    "id": "household_saving_rate",
@@ -603,12 +604,12 @@
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
    "value": "2.50%",
-   "period": "Dec 3, 2026",
-   "released": "Detected Dec 4, 2026",
-   "previous": "2.50% (Dec 2, 2026)",
+   "period": "Dec 4, 2026",
+   "released": "Detected Dec 8, 2026",
+   "previous": "2.50% (Dec 3, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-03",
+   "latest_date": "2026-12-04",
    "raw": {
     "v": 2.5
    },
@@ -620,15 +621,15 @@
    "name": "CORRA (overnight lending rate)",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/AVG.INTWO/json?recent=6",
-   "value": "2.54%",
-   "period": "Dec 3, 2026",
-   "released": "Detected Dec 4, 2026",
-   "previous": "2.55% (Dec 2, 2026)",
+   "value": "2.51%",
+   "period": "Dec 4, 2026",
+   "released": "Detected Dec 8, 2026",
+   "previous": "2.54% (Dec 3, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-03",
+   "latest_date": "2026-12-04",
    "raw": {
-    "v": 2.54
+    "v": 2.51
    },
    "estimate": false
   },
@@ -638,15 +639,15 @@
    "name": "2-year Government of Canada bond",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
-   "value": "3.45%",
-   "period": "Dec 3, 2026",
-   "released": "Detected Dec 4, 2026",
-   "previous": "3.44% (Dec 2, 2026)",
+   "value": "3.38%",
+   "period": "Dec 4, 2026",
+   "released": "Detected Dec 8, 2026",
+   "previous": "3.45% (Dec 3, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-03",
+   "latest_date": "2026-12-04",
    "raw": {
-    "v": 3.45
+    "v": 3.38
    },
    "estimate": false
   },
@@ -656,15 +657,15 @@
    "name": "5-year Government of Canada bond",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
-   "value": "3.61%",
-   "period": "Dec 3, 2026",
-   "released": "Detected Dec 4, 2026",
-   "previous": "3.61% (Dec 2, 2026)",
+   "value": "3.53%",
+   "period": "Dec 4, 2026",
+   "released": "Detected Dec 8, 2026",
+   "previous": "3.61% (Dec 3, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-03",
+   "latest_date": "2026-12-04",
    "raw": {
-    "v": 3.61
+    "v": 3.53
    },
    "estimate": false
   },
@@ -674,15 +675,15 @@
    "name": "10-year Government of Canada bond",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
-   "value": "3.84%",
-   "period": "Dec 3, 2026",
-   "released": "Detected Dec 4, 2026",
-   "previous": "3.84% (Dec 2, 2026)",
+   "value": "3.77%",
+   "period": "Dec 4, 2026",
+   "released": "Detected Dec 8, 2026",
+   "previous": "3.84% (Dec 3, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-03",
+   "latest_date": "2026-12-04",
    "raw": {
-    "v": 3.84
+    "v": 3.77
    },
    "estimate": false
   },
@@ -692,15 +693,15 @@
    "name": "Canadian dollar (US$1 in C$)",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-08-25",
-   "value": "C$1.4213",
-   "period": "Dec 4, 2026",
-   "released": "Detected Dec 4, 2026",
-   "previous": "C$1.4266 (Dec 3, 2026)",
+   "value": "C$1.4239",
+   "period": "Dec 7, 2026",
+   "released": "Detected Dec 8, 2026",
+   "previous": "C$1.4213 (Dec 4, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-04",
+   "latest_date": "2026-12-07",
    "raw": {
-    "v": 1.4213
+    "v": 1.4239
    },
    "estimate": false
   },
@@ -836,8 +837,12 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
-   "items": []
+   "headline": "Here is what is new since the last update.",
+   "items": [
+    "<strong>2-year Government of Canada bond</strong> moved −0.07 pts: now 3.38%, was 3.45%.",
+    "<strong>5-year Government of Canada bond</strong> moved −0.08 pts: now 3.53%, was 3.61%.",
+    "<strong>10-year Government of Canada bond</strong> moved −0.07 pts: now 3.77%, was 3.84%."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
@@ -870,7 +875,7 @@
    },
    {
     "title": "Expensive oil cuts both ways for Canada",
-    "html": "This is where Canada is different from the U.S. or Europe. Canada is a big <strong>oil producer and exporter</strong>. When oil is expensive, two things happen at once:\n\n<ul><li><strong>It hurts as a shopper.</strong> Families pay more at the pump and for heating, and trucking and flying cost more. That pushes the CPI up and leaves less money for other things.</li><li><strong>It helps as a seller.</strong> Oil companies, workers and governments in producing provinces earn more.</li><li><strong>An unusual twist: the loonie.</strong> Normally expensive oil lifts the Canadian dollar. This time one U.S. dollar went to about C$1.4213 (<a href=\"https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-11-01\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>), partly due to interest rate differences with the U.S. A weaker loonie makes imported goods dearer, adding to inflation risk.</li></ul>"
+    "html": "This is where Canada is different from the U.S. or Europe. Canada is a big <strong>oil producer and exporter</strong>. When oil is expensive, two things happen at once:\n\n<ul><li><strong>It hurts as a shopper.</strong> Families pay more at the pump and for heating, and trucking and flying cost more. That pushes the CPI up and leaves less money for other things.</li><li><strong>It helps as a seller.</strong> Oil companies, workers and governments in producing provinces earn more.</li><li><strong>An unusual twist: the loonie.</strong> Normally expensive oil lifts the Canadian dollar. This time one U.S. dollar went to about C$1.4239 (<a href=\"https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-12-01\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>), partly due to interest rate differences with the U.S. A weaker loonie makes imported goods dearer, adding to inflation risk.</li></ul>"
    },
    {
     "title": "Jobs bounce back in November, while tariffs remain a factor",
@@ -1185,8 +1190,8 @@
    {
     "area": "Money markets",
     "grade": "amber",
-    "one": "Market borrowing costs have adjusted to the October rate hike, and the loonie trades near C$1.4213.",
-    "look": "Government of Canada bond yields, CORRA overnight lending rate (2.54%), and the exchange rate.",
+    "one": "Market borrowing costs have adjusted to the October rate hike, and the loonie trades near C$1.4239.",
+    "look": "Government of Canada bond yields, CORRA overnight lending rate (2.51%), and the exchange rate.",
     "why": "Financial markets have absorbed the BoC's move to 2.50%, and CORRA operates effectively near the target rate while the loonie remains soft.",
     "change": "Significant shifts in bond yields or exchange rates.",
     "matters": "Market rates reflect ongoing expectations for the path of monetary policy."
@@ -1347,31 +1352,31 @@
     "now_label": "On target",
     "now_tone": "info",
     "what": "the Canadian Overnight Repo Rate Average, representing actual overnight bank lending costs.",
-    "why": "at 2.54%, it operates effectively near the policy target."
+    "why": "at 2.51%, it operates effectively near the policy target."
    },
    "2_year_government_of_canada_bond": {
     "now_label": "Pricing in rates",
     "now_tone": "mixed",
     "what": "government borrowing costs for a two-year term.",
-    "why": "at 3.45%, it reflects investor expectations for monetary policy."
+    "why": "at 3.38%, it reflects investor expectations for monetary policy."
    },
    "5_year_government_of_canada_bond": {
     "now_label": "Higher",
     "now_tone": "mixed",
     "what": "government borrowing costs for a five-year term.",
-    "why": "at 3.61%, it influences fixed mortgage rates for households."
+    "why": "at 3.53%, it influences fixed mortgage rates for households."
    },
    "10_year_government_of_canada_bond": {
     "now_label": "Up over the year",
     "now_tone": "bad",
     "what": "government borrowing costs for a ten-year term.",
-    "why": "at 3.84%, higher long-term yields help cool borrowing independently."
+    "why": "at 3.77%, higher long-term yields help cool borrowing independently."
    },
    "canadian_dollar_us_1_in_c": {
     "now_label": "Weaker loonie",
     "now_tone": "bad",
     "what": "the exchange rate between the Canadian dollar and the U.S. dollar.",
-    "why": "at C$1.4213, a softer loonie makes imported goods dearer, adding slight price pressure."
+    "why": "at C$1.4239, a softer loonie makes imported goods dearer, adding slight price pressure."
    },
    "market_forecasters_expected_boc_rate_p": {
     "now_label": "Stable path",
@@ -1690,8 +1695,8 @@
     "Nov"
    ],
    "10-yr": [
-    "3.84%",
-    "Dec 3"
+    "3.77%",
+    "Dec 4"
    ]
   },
   "rate_label": "Current BoC rate",
@@ -1796,6 +1801,53 @@
   "Inflation in Canada has been higher than anticipated and is projected to remain around 3% through much of 2027. It then returns close to 2% by the middle of 2028."
  ],
  "changelog": [
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "since": "2026-12-06",
+   "since_label": "Dec 6, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "<strong>2-year Government of Canada bond</strong> moved −0.07 pts: now 3.38%, was 3.45%.",
+     "<strong>5-year Government of Canada bond</strong> moved −0.08 pts: now 3.53%, was 3.61%.",
+     "<strong>10-year Government of Canada bond</strong> moved −0.07 pts: now 3.77%, was 3.84%."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "2_year_government_of_canada_bond",
+     "name": "2-year Government of Canada bond",
+     "from": "3.45%",
+     "from_period": "Dec 3, 2026",
+     "to": "3.38%",
+     "to_period": "Dec 4, 2026",
+     "move": "−0.07 pts"
+    },
+    {
+     "id": "5_year_government_of_canada_bond",
+     "name": "5-year Government of Canada bond",
+     "from": "3.61%",
+     "from_period": "Dec 3, 2026",
+     "to": "3.53%",
+     "to_period": "Dec 4, 2026",
+     "move": "−0.08 pts"
+    },
+    {
+     "id": "10_year_government_of_canada_bond",
+     "name": "10-year Government of Canada bond",
+     "from": "3.84%",
+     "from_period": "Dec 3, 2026",
+     "to": "3.77%",
+     "to_period": "Dec 4, 2026",
+     "move": "−0.07 pts"
+    }
+   ],
+   "fed": [],
+   "verdict": null,
+   "ai_written": false
+  },
   {
    "date": "2026-12-04",
    "date_label": "Dec 4, 2026",
@@ -3045,7 +3097,9 @@
   }
  ],
  "qa": {
-  "data_errors": [],
+  "data_errors": [
+   "merchandise_trade_balance: StatCan WDS HTTP 409"
+  ],
   "ai_errors": [],
   "sources_read": [
    {
@@ -3103,6 +3157,6 @@
    "automatic": 27,
    "manual": 10
   },
-  "ai_ran": false
+  "ai_ran": true
  }
 }
