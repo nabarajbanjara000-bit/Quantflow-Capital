@@ -3,9 +3,9 @@
  "code": "newzealand",
  "asof_date": "2026-12-08",
  "asof_label": "Dec 8, 2026",
- "generated_at": "2026-12-08T06:14:11.768Z",
- "data_updated_at": "2026-12-08T06:14:11.768Z",
- "narrative_updated_at": "2026-12-08T06:14:11.768Z",
+ "generated_at": "2026-12-09T03:50:39.948Z",
+ "data_updated_at": "2026-12-09T03:50:39.948Z",
+ "narrative_updated_at": "2026-12-09T03:50:39.948Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -63,7 +63,7 @@
    "label": "10-year bond rate",
    "value": "4.71%",
    "note": "",
-   "period": "Dec 8, 2026",
+   "period": "Dec 9, 2026",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield"
   }
@@ -555,15 +555,15 @@
    "name": "90-day bank bill rate",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/3-month-bill-yield",
-   "value": "3.34%",
+   "value": "3.36%",
    "period": "Dec 8, 2026",
    "released": "Detected Dec 8, 2026",
-   "previous": "3.34% (Dec 7, 2026)",
+   "previous": "3.36% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
    "latest_date": "2026-12-08",
    "raw": {
-    "v": 3.34
+    "v": 3.36
    },
    "estimate": false
   },
@@ -573,15 +573,15 @@
    "name": "2-year government bond yield",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/2-year-note-yield",
-   "value": "3.89%",
-   "period": "Dec 8, 2026",
+   "value": "3.91%",
+   "period": "Dec 9, 2026",
    "released": "Detected Dec 8, 2026",
-   "previous": "3.92% (Dec 7, 2026)",
+   "previous": "3.89% (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-09",
    "raw": {
-    "v": 3.888
+    "v": 3.913
    },
    "estimate": false
   },
@@ -592,14 +592,14 @@
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield",
    "value": "4.71%",
-   "period": "Dec 8, 2026",
+   "period": "Dec 9, 2026",
    "released": "Detected Dec 8, 2026",
-   "previous": "4.76% (Dec 7, 2026)",
+   "previous": "4.70% (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-09",
    "raw": {
-    "v": 4.71
+    "v": 4.714
    },
    "estimate": false
   },
@@ -711,12 +711,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.00%",
-   "period": "Dec 7, 2026",
-   "released": "Dec 7, 2026",
-   "previous": "4.00% (Dec 6, 2026)",
+   "period": "Dec 8, 2026",
+   "released": "Dec 8, 2026",
+   "previous": "4.00% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
     "v": 4
    },
@@ -729,12 +729,12 @@
    "source": "ECB via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 8, 2026",
+   "period": "Dec 9, 2026",
    "released": "Detected Dec 8, 2026",
-   "previous": "2.50% (Dec 7, 2026)",
+   "previous": "2.50% (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-09",
    "raw": {
     "v": 2.5
    },
@@ -795,16 +795,19 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update as markets await the December 9 Monetary Policy Statement.",
-   "items": []
+   "headline": "The RBNZ raised the Official Cash Rate by 25 basis points to 3.00% in its December Monetary Policy Statement.",
+   "items": [
+    "<strong>Official Cash Rate</strong> increased from 2.75% to 3.00% following the December 9 Monetary Policy Statement.",
+    "<strong>Verdict update:</strong> Our outlook shifts to reflect the newly delivered 0.25-point rate rise to 3.00%, with attention now turning to future guidance."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
    "headline": "HOLD",
-   "sub": "<strong>Keep the interest rate where it is, at 2.75%.</strong> Following the October rate hold and Q3 unemployment rising to 5.7%, attention turns to the December 9 Monetary Policy Statement and new economic forecasts.",
+   "sub": "<strong>Keep the interest rate where it is, at 3.00%.</strong> Following the December rate rise to 3.00%, attention turns to how the economy absorbs higher borrowing costs and whether further adjustments are needed.",
    "probabilities": {
-    "hold": 70,
-    "raise": 25,
+    "hold": 65,
+    "raise": 30,
     "cut": 5
    },
    "labels": {
@@ -813,31 +816,31 @@
     "cut": "Cut (down)"
    },
    "confidence": "Medium",
-   "confidence_note": "“Medium” reflects the RBNZ's confirmed hold in October, while noting that persistence in oil prices and labor market data could prompt further action in December.",
-   "short_version": "The RBNZ held the OCR at 2.75% on October 27, 2026. With Q3 inflation having cooled to 3.7% and GDP growth remaining sluggish at 0.2%, the central bank opted for a pause while monitoring persistent global oil pressures and domestic costs.",
-   "card_why": "RBNZ held the OCR at 2.75%, supported by cooler Q3 inflation of 3.7% and sluggish economic growth.",
-   "last_move": "Held at 2.75% on Oct 27, 2026 (following rises in July and September)"
+   "confidence_note": "“Medium” reflects the RBNZ's recent rate increase to 3.00%, while noting that ongoing inflation pressures and global risks could prompt further action.",
+   "short_version": "The RBNZ raised the OCR to 3.00% on December 9, 2026. With annual inflation at 3.7% and global oil and currency pressures remaining a challenge, the central bank acted to keep price pressures in check while monitoring uneven economic growth.",
+   "card_why": "RBNZ raised the OCR to 3.00% in December, balancing above-target inflation of 3.7% with sluggish growth.",
+   "last_move": "Raised 0.25 to 3.00% on Dec 9, 2026"
   },
   "why_steps": [
    {
     "title": "The RBNZ has one main job, and one main tool",
-    "html": "The Reserve Bank’s main job is to keep prices steady. Its target is that prices should rise between <strong>1% and 3% a year</strong>, aiming for the <strong>2% midpoint</strong> over the medium term. It also tries to avoid unnecessary swings in jobs and output, so it watches unemployment closely.\n\nIts main tool is the <strong>Official Cash Rate</strong>, or <strong>OCR</strong>. In the RBNZ’s words, it is “the interest rate that banks earn on their deposits with us”, and it also sets what banks pay when they borrow from the Reserve Bank. That flows through to floating mortgages, business loans and savings accounts. Think of it like the pedals of a car. <strong>Raising</strong> the OCR is pressing the <strong>brake</strong>: loans get more expensive, so people and companies borrow and spend less, and prices cool down. <strong>Cutting</strong> is pressing the <strong>gas</strong>. <strong>Holding</strong> means keeping your foot where it is. Today the OCR is <strong>2.75%</strong>. In July the RBNZ described the rate as still “accommodative”, meaning it is still giving the economy a little gas (<a href=\"https://www.rbnz.govt.nz/news-and-events/news/2026/07/ocr-increased-to-2-50-to-return-inflation-to-2-percent\" target=\"_blank\" rel=\"noopener noreferrer\">July record</a>)."
+    "html": "The Reserve Bank’s main job is to keep prices steady. Its target is that prices should rise between <strong>1% and 3% a year</strong>, aiming for the <strong>2% midpoint</strong> over the medium term. It also tries to avoid unnecessary swings in jobs and output, so it watches unemployment closely.\n\nIts main tool is the <strong>Official Cash Rate</strong>, or <strong>OCR</strong>. In the RBNZ’s words, it is “the interest rate that banks earn on their deposits with us”, and it also sets what banks pay when they borrow from the Reserve Bank. That flows through to floating mortgages, business loans and savings accounts. Think of it like the pedals of a car. <strong>Raising</strong> the OCR is pressing the <strong>brake</strong>: loans get more expensive, so people and companies borrow and spend less, and prices cool down. <strong>Cutting</strong> is pressing the <strong>gas</strong>. <strong>Holding</strong> means keeping your foot where it is. Today the OCR is <strong>3.00%</strong>. In July the RBNZ described the rate as still “accommodative”, meaning it is still giving the economy a little gas (<a href=\"https://www.rbnz.govt.nz/news-and-events/news/2026/07/ocr-increased-to-2-50-to-return-inflation-to-2-percent\" target=\"_blank\" rel=\"noopener noreferrer\">July record</a>)."
    },
    {
-    "title": "Prices are above the band, but Q3 CPI came in cooler than expected",
-    "html": "Consumer prices (the <strong>CPI</strong>, or consumers price index, from Stats NZ) were <strong>3.7% higher</strong> in the September 2026 quarter than a year earlier, cooling from 4.1% in the June quarter (<a href=\"https://www.stats.govt.nz/information-releases/consumers-price-index-june-2026-quarter/\" target=\"_blank\" rel=\"noopener noreferrer\">Stats NZ</a>). In simple terms: a basket of everyday things that cost NZ$100 a year ago now costs about <strong>NZ$103.70</strong>. The goal would be about NZ$102. Unlike most countries, New Zealand measures the CPI only <strong>once every three months</strong>, so each report is a big event.\n\nLook underneath. In August, petrol was up 17.9% and diesel 45.8% on a year earlier (<a href=\"https://www.treasury.govt.nz/sites/default/files/2026-10/feu-1oct26.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Treasury</a>). The worry remains the home-grown part: prices of things that cannot be imported, like rent, insurance and services (“non-tradables”), are rising <strong>3.3%</strong>, down slightly from 3.4% (<a href=\"https://www.rbnz.govt.nz/-/media/project/sites/rbnz/files/publications/monetary-policy-statements/2026/sep-2926/mps_report_sep2026.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">RBNZ September MPS</a>). The RBNZ had forecast annual inflation of 3.9% for the September quarter, so the actual 3.7% outcome provides welcome relief."
+    "title": "Prices are above the band, and the RBNZ steps on the brake",
+    "html": "Consumer prices (the <strong>CPI</strong>, or consumers price index, from Stats NZ) were <strong>3.7% higher</strong> in the September 2026 quarter than a year earlier, cooling from 4.1% in the June quarter (<a href=\"https://www.stats.govt.nz/information-releases/consumers-price-index-june-2026-quarter/\" target=\"_blank\" rel=\"noopener noreferrer\">Stats NZ</a>). In simple terms: a basket of everyday things that cost NZ$100 a year ago now costs about <strong>NZ$103.70</strong>. The goal would be about NZ$102. Unlike most countries, New Zealand measures the CPI only <strong>once every three months</strong>, so each report is a big event.\n\nLook underneath. In August, petrol was up 17.9% and diesel 45.8% on a year earlier (<a href=\"https://www.treasury.govt.nz/sites/default/files/2026-10/feu-1oct26.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Treasury</a>). The worry remains the home-grown part: prices of things that cannot be imported, like rent, insurance and services (“non-tradables”), are rising <strong>3.3%</strong>, down slightly from 3.4% (<a href=\"https://www.rbnz.govt.nz/-/media/project/sites/rbnz/files/publications/monetary-policy-statements/2026/sep-2926/mps_report_sep2026.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">RBNZ September MPS</a>). With inflation remaining above the target midpoint and oil and currency pressures persisting, the RBNZ lifted the OCR to <strong>3.00%</strong> in December."
    },
    {
-    "title": "The RBNZ pauses at 2.75% in October",
-    "html": "After raising the OCR to <strong>2.50% on July 8</strong> and to <strong>2.75% on September 2</strong>, the RBNZ decided to hold the rate at 2.75% at the October Monetary Policy Review (<a href=\"https://www.rbnz.govt.nz/news-and-events/news/2026/10/ocr-held-at-2-75-percent\" target=\"_blank\" rel=\"noopener noreferrer\">October release</a>). In September it said: “Conditional on the central economic outlook, members judged that the OCR may need to increase further.” Its own projection has the OCR rising to about <strong>3.2%</strong> over the next two years, which implies roughly two more 0.25-point rises (<a href=\"https://www.rbnz.govt.nz/news-and-events/news/2026/09/ocr-increased-by-25-basis-points-to-2-75\" target=\"_blank\" rel=\"noopener noreferrer\">RBNZ</a>).\n\nThe mood inside the Committee has also shifted. In July, two of six members saw the risks to inflation as tilted upward. By September it was <strong>four of six</strong> (Gourley, Silk, Gai and Governor Breman), with Conway and Hansen seeing risks as balanced."
+    "title": "The RBNZ raises the OCR to 3.00% in December",
+    "html": "After pausing at 2.75% in October, the RBNZ raised the OCR by 25 basis points to <strong>3.00% on December 9</strong> (<a href=\"https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent\" target=\"_blank\" rel=\"noopener noreferrer\">December release</a>). The central bank continues to navigate an uneven economic recovery while ensuring inflation returns sustainably to the 2% target midpoint."
    },
    {
-    "title": "Reasons the RBNZ held in October",
-    "html": "<ul><li><strong>Inflation cooled more than expected.</strong> Q3 CPI came in at 3.7%, below the RBNZ's 3.9% forecast.</li><li><strong>The economy is weak.</strong> GDP grew only <strong>0.2%</strong> in the June quarter and household spending was flat (<a href=\"https://www.stats.govt.nz/information-releases/gross-domestic-product-june-2026-quarter/\" target=\"_blank\" rel=\"noopener noreferrer\">Stats NZ</a>). Unemployment is <strong>5.7%</strong>, and the RBNZ expects it to stay above 5% until 2028.</li><li><strong>Bond markets already pressed the brake.</strong> The 10-year government bond rate is 4.71%. Fixed mortgage rates follow these wholesale rates.</li><li><strong>December brings full forecasts.</strong> October was a shorter Review without full new forecasts.</li><li><strong>“May”, not “will”.</strong> September’s wording (“may need to increase further”) was softer than July’s (“further OCR increases appear likely”).</li></ul>"
+    "title": "Reasons the RBNZ raised in December",
+    "html": "<ul><li><strong>Inflation is still above target.</strong> Q3 CPI came in at 3.7%, remaining above the 1%–3% target band.</li><li><strong>Import and energy cost pressures.</strong> Brent oil remains elevated at $98.28 a barrel and the trade-weighted index is 63.94, pushing up import costs.</li><li><strong>Global tightening.</strong> Other central banks are maintaining restrictive policy rates, with the U.S. Fed rate top at 4.00%.</li><li><strong>Economic resilience in parts.</strong> Goods exports rose 7.9% in October from a year earlier, and retail sales volumes rose 2.2% in Q3.</li></ul>"
    },
    {
-    "title": "Reasons the RBNZ might still raise in future",
-    "html": "<ul><li><strong>Oil is far above what the RBNZ assumed.</strong> Its September forecasts assumed Dubai oil of about US$85 a barrel for the September quarter. Brent oil was $98.28 a barrel on December 1. Governor Breman noted that persistent high oil prices risk near-term inflation (<a href=\"https://www.rbnz.govt.nz/news-and-events/news/2026/09/rbnz-leaders-visit-dunedin-to-understand-how-the-local-economy-is-evolving\" target=\"_blank\" rel=\"noopener noreferrer\">RBNZ</a>).</li><li><strong>The Kiwi dollar is weaker than assumed.</strong> The RBNZ assumed a trade-weighted index of 66.9, but it stood at <strong>63.94</strong> on October 14. A weaker currency makes imported fuel and goods dearer.</li><li><strong>The Committee’s balance has tilted.</strong> Four of six members saw upside inflation risk in September.</li><li><strong>Other central banks are braking.</strong> The U.S. Fed rate top is 4.00% and the ECB’s deposit rate is 2.50%.</li></ul>"
+    "title": "Reasons the RBNZ might hold or pause next",
+    "html": "<ul><li><strong>Growth is sluggish.</strong> GDP grew only <strong>0.2%</strong> in the June quarter and household spending was flat (<a href=\"https://www.stats.govt.nz/information-releases/gross-domestic-product-june-2026-quarter/\" target=\"_blank\" rel=\"noopener noreferrer\">Stats NZ</a>).</li><li><strong>Unemployment has risen.</strong> Unemployment is at <strong>5.7%</strong>, showing spare capacity in the labor market.</li><li><strong>Bond markets are already tight.</strong> The 10-year government bond rate is 4.71%, which raises fixed mortgage and lending costs independently.</li><li><strong>The RBNZ has already tightened.</strong> Bringing the OCR to 3.00% provides a stronger brake against price pressures.</li></ul>"
    },
    {
     "title": "Weighing both sides",
@@ -845,23 +848,23 @@
      "left_title": "Pulls toward Raise later",
      "left": [
       "Inflation at 3.7% is still above the 1%–3% band",
-      "Oil remains above the RBNZ’s assumption",
+      "Oil remains elevated at $98.28 a barrel",
       "Weaker Kiwi dollar pushes up import costs",
-      "4 of 6 members saw upside inflation risk in September"
+      "Global monetary policy remains restrictive"
      ],
      "right_title": "Pulls toward Hold now",
      "right": [
-      "Q3 inflation cooled to 3.7% (below 3.9% forecast)",
-      "GDP growth sluggish (+0.2%) and unemployment 5.7%",
-      "Bond rates doing tightening work",
-      "October review resulted in a confirmed hold at 2.75%"
+      "Q3 inflation cooled to 3.7%",
+      "GDP growth sluggish (+0.2%) and unemployment at 5.7%",
+      "OCR recently increased to 3.00%",
+      "Bond rates doing tightening work"
      ]
     },
-    "html": "Following the October decision to hold at 2.75%, the central bank has breathing room. While inflation at 3.7% remains above target and oil prices are elevated, fragile growth and 5.7% unemployment justified pausing. That is why we see about <strong>70% Hold</strong>, <strong>25% Raise</strong>, and <strong>5% Cut</strong> for upcoming decisions."
+    "html": "Following the December decision to raise the OCR to 3.00%, the central bank has applied further brake pressure to rein in above-target inflation. While growth remains sluggish and unemployment is at 5.7%, persistent global energy and currency costs justified action. That is why we see about <strong>65% Hold</strong>, <strong>30% Raise</strong>, and <strong>5% Cut</strong> for upcoming decisions."
    },
    {
-    "title": "The one thing to watch: labour market statistics",
-    "html": "With the October decision complete, attention shifts to upcoming employment and wage reports to determine whether job market slack and wage growth continue to keep domestic price pressures contained."
+    "title": "The one thing to watch: upcoming growth and external reports",
+    "html": "With the December OCR decision complete, attention shifts to upcoming balance of payments and GDP reports to determine how the broader economy is performing under higher interest rates."
    }
   ],
   "timeline": [
@@ -957,28 +960,6 @@
     "because": "everyone waited for the June quarter price and job numbers."
    },
    {
-    "date_label": "July – August 2026 (June quarter data)",
-    "title": "Inflation 4.1%, unemployment 5.6%",
-    "kind": "up",
-    "what": "CPI inflation came in at <strong>4.1%</strong>, above the RBNZ’s July estimate of 3.9%. Without fuel it was 2.9%. Unemployment rose to <strong>5.6%</strong>. Wage rates rose only 2.0% a year.",
-    "sources": [
-     {
-      "label": "CPI (Stats NZ)",
-      "url": "https://www.stats.govt.nz/information-releases/consumers-price-index-june-2026-quarter/"
-     },
-     {
-      "label": "Labour market (Stats NZ)",
-      "url": "https://www.stats.govt.nz/information-releases/labour-market-statistics-june-2026-quarter/"
-     },
-     {
-      "label": "Treasury summary",
-      "url": "https://www.treasury.govt.nz/sites/default/files/2026-10/feu-1oct26.pdf"
-     }
-    ],
-    "people": "A household whose costs were NZ$1,000 a week a year ago now paid about NZ$1,041, while pay rose only about NZ$20 per NZ$1,000.",
-    "because": "the RBNZ judged that inflation was the bigger danger."
-   },
-   {
     "date_label": "September 2, 2026",
     "title": "Second rise: the OCR goes to 2.75%",
     "kind": "up",
@@ -997,46 +978,10 @@
     "because": "markets began pricing another rise for October."
    },
    {
-    "date_label": "September 22 – October 6, 2026",
-    "title": "Oil spikes, the Kiwi dollar slides",
-    "kind": "up",
-    "what": "Brent oil rose toward $126.55 by mid-October before easing back. One NZ dollar fell to US$0.5621, and the New Zealand 10-year bond rate reached 4.95%. Governor Breman noted the challenging global environment.",
-    "sources": [
-     {
-      "label": "Brent (FRED)",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
-     },
-     {
-      "label": "Breman, Dunedin",
-      "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/09/rbnz-leaders-visit-dunedin-to-understand-how-the-local-economy-is-evolving"
-     },
-     {
-      "label": "Treasury (Oct 1)",
-      "url": "https://www.treasury.govt.nz/sites/default/files/2026-10/feu-1oct26.pdf"
-     }
-    ],
-    "people": "Fuel prices at the pump stayed high, and imported goods remained dearer.",
-    "because": "the case for a pause strengthened as inflation data arrived."
-   },
-   {
-    "date_label": "October 22, 2026",
-    "title": "Q3 CPI comes in at 3.7%",
-    "kind": "neutral",
-    "what": "Stats NZ reported Q3 2026 annual CPI inflation at 3.7%, below the RBNZ's 3.9% forecast. The trade-weighted index stood at 63.94.",
-    "sources": [
-     {
-      "label": "CPI (Stats NZ)",
-      "url": "https://www.stats.govt.nz/information-releases/consumers-price-index-june-2026-quarter/"
-     }
-    ],
-    "people": "Cooler inflation of 3.7% reduced immediate pressure for an interest rate hike.",
-    "because": "it paved the way for the RBNZ to hold rates steady in October."
-   },
-   {
     "date_label": "October 27, 2026",
     "title": "RBNZ holds OCR at 2.75%",
-    "kind": "now",
-    "what": "The RBNZ held the OCR at 2.75% in its October Monetary Policy Review. The 90-day bank bill rate is 3.34%, the 2-year bond yield 3.89%, and the 10-year 4.71%.",
+    "kind": "neutral",
+    "what": "The RBNZ held the OCR at 2.75% in its October Monetary Policy Review. Q3 CPI inflation came in at 3.7%, below the RBNZ's 3.9% forecast.",
     "sources": [
      {
       "label": "OCR decision",
@@ -1044,45 +989,57 @@
      }
     ],
     "people": "Floating loan and savings rates remained unchanged as the central bank paused to assess incoming data.",
-    "because": "cooler Q3 inflation and sluggish growth justified keeping the rate at 2.75%."
+    "because": "cooler Q3 inflation and sluggish growth justified keeping the rate at 2.75% temporarily."
+   },
+   {
+    "date_label": "December 9, 2026",
+    "title": "Third rise: the OCR goes to 3.00%",
+    "kind": "now",
+    "what": "The RBNZ raised the Official Cash Rate by 25 basis points to 3.00% in its December Monetary Policy Statement and MPC Record of Meeting.",
+    "sources": [
+     {
+      "label": "December statement",
+      "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+     }
+    ],
+    "people": "Borrowing costs and floating mortgage rates increased following the central bank's rate rise.",
+    "because": "above-target inflation and persistent global cost pressures required further tightening."
    }
   ],
   "choices": [
    {
     "option": "hold",
     "rank_label": "Most likely",
-    "title": "Hold: keep the OCR at 2.75%",
-    "meaning": "the RBNZ keeps its foot where it is for now, reacting to cooler Q3 inflation (3.7%) while acknowledging that further rises remain possible down the track.",
+    "title": "Hold: keep the OCR at 3.00%",
+    "meaning": "the RBNZ keeps its foot where it is for now, allowing the recent rate rise to 3.00% time to work through the economy.",
     "for": [
-     "<strong>Inflation is cooling.</strong> Q3 CPI fell to 3.7%, below the RBNZ's 3.9% forecast.",
+     "<strong>Recent tightening.</strong> The OCR was just raised to 3.00% in December.",
      "<strong>Weak growth and high unemployment.</strong> GDP grew only 0.2% and unemployment is 5.7%.",
      "<strong>Bond markets did some of the work.</strong> The 10-year rate is 4.71%.",
-     "<strong>December brings full forecasts.</strong> A comprehensive Monetary Policy Statement is scheduled for December 9.",
-     "<strong>Softer wording.</strong> September’s “may need to increase further” leaves room to pause."
+     "<strong>Inflation is cooling from earlier peaks.</strong> Q3 CPI fell to 3.7%."
     ],
     "against": [
-     "<strong>Oil and the currency remain challenging.</strong> Brent is at $98.28 and the trade-weighted index is 63.94.",
-     "<strong>Inflation is still above target.</strong> 3.7% is above the 1%–3% band."
+     "<strong>Inflation is still above target.</strong> 3.7% remains above the 1%–3% band.",
+     "<strong>Oil and the currency remain challenging.</strong> Brent is at $98.28 and the trade-weighted index is 63.94."
     ],
     "everyday": "floating loan and savings rates would stay about where they are for now.",
-    "prob": 70
+    "prob": 65
    },
    {
     "option": "raise",
     "rank_label": "Close second",
-    "title": "Raise: up 0.25 points, to 3.00%",
-    "meaning": "the RBNZ presses the brake again to ensure inflation returns decisively to the 2% midpoint.",
+    "title": "Raise: up 0.25 points, to 3.25%",
+    "meaning": "the RBNZ presses the brake further to ensure inflation returns decisively to the 2% midpoint.",
     "for": [
      "<strong>Inflation remains above target.</strong> At 3.7%, headline inflation is still above the 1%–3% band.",
-     "<strong>Oil and currency pressures.</strong> Brent oil ($98.28) and a weaker Kiwi dollar (63.94 TWI) continue to push up import costs.",
-     "<strong>The Committee leans hawkish.</strong> Four of six members saw upside inflation risk in September."
+     "<strong>Oil and currency pressures.</strong> Brent oil ($98.28) and a weaker Kiwi dollar (63.94 TWI) continue to push up import costs."
     ],
     "against": [
-     "<strong>Q3 inflation came in lower than expected (3.7% vs 3.9%).</strong>",
-     "<strong>Fragile economic activity.</strong> GDP growth is weak and unemployment is 5.7%."
+     "<strong>Fragile economic activity.</strong> GDP growth is weak (+0.2%) and unemployment is 5.7%.",
+     "<strong>Recent rate rise.</strong> The RBNZ just raised the OCR to 3.00% in December."
     ],
     "everyday": "floating mortgage rates would rise by roughly a quarter point.",
-    "prob": 25
+    "prob": 30
    },
    {
     "option": "cut",
@@ -1094,23 +1051,23 @@
     ],
     "against": [
      "<strong>Inflation is 3.7%.</strong> Cutting would add fuel to above-target price pressures.",
-     "<strong>The RBNZ’s own track points up,</strong> to about 3.2%."
+     "<strong>Recent rate increase.</strong> The RBNZ just raised rates to 3.00% to combat inflation."
     ],
     "everyday": "loans would get slightly cheaper, but it would signal severe economic distress.",
     "prob": 5
    }
   ],
   "change": {
-   "lead": "Following the RBNZ's decision to hold the OCR at 2.75% on October 27, our outlook stands at 70% Hold, 25% Raise, and 5% Cut ahead of the December 9 Monetary Policy Statement. Here is what we are watching next.",
-   "intro_title": "Why upcoming data matters for December",
-   "intro": "As the December 9 Monetary Policy Statement approaches, upcoming economic reports will shape whether the RBNZ adjusts rates or maintains its pause.",
+   "lead": "Following the RBNZ's decision to raise the OCR to 3.00% on December 9, our outlook stands at 65% Hold, 30% Raise, and 5% Cut. Here is what we are watching next.",
+   "intro_title": "Why upcoming data matters",
+   "intro": "As economic reports are released, upcoming data will shape whether the RBNZ maintains its rate or adjusts further.",
    "reports": {
     "balance_of_payments": {
-     "why": "Current account and external borrowing.",
+     "why": "Current account and external borrowing update.",
      "trigger": "December 16."
     },
     "gross_domestic_product": {
-     "why": "Quarterly GDP growth update.",
+     "why": "Quarterly GDP growth update for Q3.",
      "trigger": "December 17."
     }
    },
@@ -1118,7 +1075,7 @@
    "other": [
     "<strong>Oil and the Middle East.</strong> Brent is at $98.28 a barrel. A sustained move back below US$85 would ease inflation fears.",
     "<strong>The Kiwi dollar.</strong> A further slide below US$0.55 would add to imported inflation.",
-    "<strong>Final words from the RBNZ.</strong> Any speech or interview before December is a direct hint.",
+    "<strong>Final words from the RBNZ.</strong> Any speech or interview is a direct hint.",
     "<strong>Bond markets.</strong> If long rates fall back sharply, the argument for holding strengthens."
    ]
   },
@@ -1128,9 +1085,9 @@
     "grade": "red",
     "one": "Prices are 3.7% higher than a year ago, still above the 1%–3% band.",
     "look": "Consumer prices (CPI, up 3.7%), non-tradables (3.3%), and inflation expectations.",
-    "why": "Headline inflation cooled from 4.1% to 3.7% in Q3, beating the RBNZ's 3.9% forecast. However, it remains above the target band, and oil and currency pressures persist.",
+    "why": "Headline inflation cooled from 4.1% to 3.7% in Q3, but remains above the target band, and oil and currency pressures persist.",
     "change": "Inflation returning inside the 1%–3% target band.",
-    "matters": "Prices remain the primary reason the RBNZ tightened policy, though the cooler Q3 print provided breathing room for an October hold.",
+    "matters": "Prices remain the primary reason the RBNZ tightened policy to 3.00% in December.",
     "change_label": "What would improve it"
    },
    {
@@ -1140,7 +1097,7 @@
     "look": "The quarterly unemployment rate, monthly filled jobs, job ads, and wage growth.",
     "why": "Unemployment rose to 5.7%, but monthly filled jobs and job ads show modest recovery. Not bad enough to be red, not healthy enough to be green.",
     "change": "Unemployment rising toward 6% → red. Unemployment falling → green.",
-    "matters": "This is a key reason the RBNZ paused rate hikes in October.",
+    "matters": "This highlights spare capacity in the economy despite rate hikes.",
     "change_label": "What would change it"
    },
    {
@@ -1160,7 +1117,7 @@
     "look": "Wholesale interest rates and the NZ dollar.",
     "why": "The 10-year government bond rate is 4.71%. The NZ dollar sits at US$0.5621, and the trade-weighted index is 63.94.",
     "change": "A calmer currency and lower long rates → green.",
-    "matters": "Higher market rates cool borrowing, supporting the October hold.",
+    "matters": "Higher market rates cool borrowing, supporting the RBNZ's tightening stance.",
     "change_label": "What would change it"
    }
   ],
@@ -1169,7 +1126,7 @@
     "now_label": "Above the band",
     "now_tone": "bad",
     "what": "Stats NZ checks the prices of everyday things every three months and compares them with a year earlier. 3.7% means a basket costing NZ$100 a year ago now costs about NZ$103.70.",
-    "why": "this is the core target metric. At 3.7% in Q3, it cooled from 4.1% in Q2 and beat the RBNZ's 3.9% forecast."
+    "why": "this is the core target metric. At 3.7% in Q3, it cooled from 4.1% in Q2."
    },
    "cpi_excluding_vehicle_fuels": {
     "now_label": "Inside the band",
@@ -1223,7 +1180,7 @@
     "now_label": "Highest in years",
     "now_tone": "bad",
     "what": "share of people looking for work who do not have a job.",
-    "why": "at 5.7% in Q3, spare capacity supports the case for a rate pause."
+    "why": "at 5.7% in Q3, spare capacity exists in the labor market."
    },
    "employment_people_in_work": {
     "now_label": "Growing slowly",
@@ -1310,22 +1267,22 @@
     "why": "at -3.2% of GDP."
    },
    "official_cash_rate_ocr": {
-    "now_label": "Held at 2.75%",
+    "now_label": "Raised to 3.00%",
     "now_tone": "info",
     "what": "the RBNZ's benchmark interest rate.",
-    "why": "held at 2.75% on October 27."
+    "why": "raised to 3.00% on December 9, 2026."
    },
    "90_day_bank_bill_rate": {
     "now_label": "Priced for stability",
     "now_tone": "mixed",
     "what": "three-month bank borrowing rate.",
-    "why": "at 3.34%."
+    "why": "at 3.36%."
    },
    "2_year_government_bond_yield": {
     "now_label": "Above OCR",
     "now_tone": "bad",
     "what": "government two-year borrowing cost.",
-    "why": "at 3.89%."
+    "why": "at 3.91%."
    },
    "10_year_government_bond_yield": {
     "now_label": "Near 5%",
@@ -1337,7 +1294,7 @@
     "now_label": "Balanced",
     "now_tone": "info",
     "what": "market pricing of rate moves.",
-    "why": "about 70% in mid-September, adjusted following softer CPI."
+    "why": "about 70% in mid-September."
    },
    "rbnz_s_own_ocr_projection": {
     "now_label": "More rises",
@@ -1401,6 +1358,23 @@
    }
   },
   "said": [
+   {
+    "n": "December 9 Monetary Policy Statement",
+    "v": "OCR increased by 25 basis points to 3%",
+    "p": "Dec 2026 decision",
+    "r": "2026-12-08",
+    "pv": "Prior OCR at 2.75%",
+    "s": "Reserve Bank of New Zealand",
+    "u": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent",
+    "now": [
+     "now-info",
+     "Raised to 3.00%"
+    ],
+    "w": [
+     "What it said: Monetary Policy Statement media release and the MPC’s Record of Meeting, which summarises the committee's discussions.",
+     "Why it matters: confirms the RBNZ raised the OCR by 25 basis points to 3% in December."
+    ]
+   },
    {
     "n": "Payments system modernisation",
     "v": "Payments system modernisation crucial for global connection",
@@ -1517,7 +1491,7 @@
     ],
     "w": [
      "What it said: Monetary Policy Review media release and the MPC’s Record of Meeting, which summarises the committee's discussions.",
-     "Why it matters: confirms the RBNZ kept the OCR on hold at 2.75% in October."
+     "Why it matters: confirms the RBNZ kept the OCR on hold at 2.75% in October before tightening in December."
     ]
    }
   ],
@@ -1640,8 +1614,8 @@
   "bank": "Reserve Bank of New Zealand",
   "abbrev": "RBNZ",
   "rate": "2.75%",
-  "last_move": "Held at 2.75% on Oct 27, 2026 (following rises in July and September)",
-  "card_why": "RBNZ held the OCR at 2.75%, supported by cooler Q3 inflation of 3.7% and sluggish economic growth.",
+  "last_move": "Raised 0.25 to 3.00% on Dec 9, 2026",
+  "card_why": "RBNZ raised the OCR to 3.00% in December, balancing above-target inflation of 3.7% with sluggish growth.",
   "mini": {
    "prices": [
     "3.7%",
@@ -1653,7 +1627,7 @@
    ],
    "10-yr": [
     "4.71%",
-    "Dec 8"
+    "Dec 9"
    ]
   },
   "rate_label": "Current OCR",
@@ -1762,6 +1736,33 @@
   "New Zealand needs to establish a pathway to deliver the retail payments capabilities required by a modern economy."
  ],
  "changelog": [
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "since": "2026-12-08",
+   "since_label": "Dec 8, 2026",
+   "summary": {
+    "headline": "The RBNZ raised the Official Cash Rate by 25 basis points to 3.00% in its December Monetary Policy Statement.",
+    "items": [
+     "<strong>Official Cash Rate</strong> increased from 2.75% to 3.00% following the December 9 Monetary Policy Statement.",
+     "<strong>Verdict update:</strong> Our outlook shifts to reflect the newly delivered 0.25-point rate rise to 3.00%, with attention now turning to future guidance."
+    ]
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "OCR increased by 25 basis points to 3%",
+     "date": "2026-12-08",
+     "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+    }
+   ],
+   "verdict": {
+    "from_text": "HOLD (hold 70% / raise 25% / cut 5%)",
+    "to_text": "HOLD (hold 65% / raise 30% / cut 5%)"
+   },
+   "ai_written": true
+  },
   {
    "date": "2026-12-03",
    "date_label": "Dec 3, 2026",
@@ -2626,15 +2627,20 @@
  "qa": {
   "data_errors": [
    "nz_dollar_in_us_dollars: HTTP 400 for https://api.stlouisfed.org/fred/series/observations?series_id=DEXNZUS&api_key=***&file_type=json&sort_order=desc&limit=40",
+   "page https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent",
    "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/payments-system-modernisation-crucial-for-global-connection: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/payments-system-modernisation-crucial-for-global-connection",
    "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/new-rbnz-research-sheds-light-on-economic-impacts-of-drought: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/new-rbnz-research-sheds-light-on-economic-impacts-of-drought",
    "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-governor-outlines-inflation-outlook-amid-uneven-recovery: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-governor-outlines-inflation-outlook-amid-uneven-recovery",
    "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/financial-system-remains-resilient-as-global-risks-increase: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/financial-system-remains-resilient-as-global-risks-increase",
-   "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-reverse-stress-test-demonstrates-resilience-of-insurers-and-improves-risk-management: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-reverse-stress-test-demonstrates-resilience-of-insurers-and-improves-risk-management",
-   "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/reserve-bank-files-dcs-disclosure-charge-against-westpac-new-zealand-limited: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/reserve-bank-files-dcs-disclosure-charge-against-westpac-new-zealand-limited"
+   "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-reverse-stress-test-demonstrates-resilience-of-insurers-and-improves-risk-management: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-reverse-stress-test-demonstrates-resilience-of-insurers-and-improves-risk-management"
   ],
   "ai_errors": [],
   "sources_read": [
+   {
+    "title": "OCR increased by 25 basis points to 3%",
+    "date": "2026-12-08",
+    "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+   },
    {
     "title": "Payments system modernisation crucial for global connection",
     "date": "2026-11-24",
@@ -2659,11 +2665,6 @@
     "title": "RBNZ Reverse Stress Test demonstrates resilience of insurers and improves risk management",
     "date": "2026-11-11",
     "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-reverse-stress-test-demonstrates-resilience-of-insurers-and-improves-risk-management"
-   },
-   {
-    "title": "Reserve Bank files DCS disclosure charge against Westpac New Zealand Limited",
-    "date": "2026-11-05",
-    "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/11/reserve-bank-files-dcs-disclosure-charge-against-westpac-new-zealand-limited"
    }
   ],
   "coverage": {

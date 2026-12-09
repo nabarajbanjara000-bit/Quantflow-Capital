@@ -3,8 +3,8 @@
  "code": "australia",
  "asof_date": "2026-12-08",
  "asof_label": "Dec 8, 2026",
- "generated_at": "2026-12-08T06:16:10.931Z",
- "data_updated_at": "2026-12-08T06:16:10.931Z",
+ "generated_at": "2026-12-09T03:53:16.893Z",
+ "data_updated_at": "2026-12-09T03:53:16.893Z",
  "narrative_updated_at": "2026-12-05T01:12:20.114Z",
  "narrative_stale": true,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -46,7 +46,7 @@
    "label": "RBA cash rate",
    "value": "4.85%",
    "note": "",
-   "period": "Dec 7, 2026",
+   "period": "Dec 8, 2026",
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html"
   },
@@ -593,12 +593,12 @@
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html",
    "value": "4.85%",
-   "period": "Dec 7, 2026",
+   "period": "Dec 8, 2026",
    "released": "Detected Dec 8, 2026",
    "previous": "4.60% (Nov 3, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
     "v": 4.85
    },
@@ -759,12 +759,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.00%",
-   "period": "Dec 7, 2026",
-   "released": "Dec 7, 2026",
-   "previous": "4.00% (Dec 6, 2026)",
+   "period": "Dec 8, 2026",
+   "released": "Dec 8, 2026",
+   "previous": "4.00% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
     "v": 4
    },
@@ -839,7 +839,7 @@
   "what_changed": {
    "headline": "Here is what is new since the last update.",
    "items": [
-    "New official item: <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" target=\"_blank\" rel=\"noopener noreferrer\">Statement by the Monetary Policy Board: Monetary Policy Decision</a> (2026-12-08)."
+    "New official item: <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-34.html\" target=\"_blank\" rel=\"noopener noreferrer\">Review of Payments System Regulation – Issues Prioritisation Paper</a> (2026-12-09)."
    ]
   },
   "verdict": {
@@ -1756,21 +1756,21 @@
   {
    "date": "2026-12-08",
    "date_label": "Dec 8, 2026",
-   "since": "2026-12-06",
-   "since_label": "Dec 6, 2026",
+   "since": "2026-12-08",
+   "since_label": "Dec 8, 2026",
    "summary": {
     "headline": "Here is what is new since the last update.",
     "items": [
-     "New official item: <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" target=\"_blank\" rel=\"noopener noreferrer\">Statement by the Monetary Policy Board: Monetary Policy Decision</a> (2026-12-08)."
+     "New official item: <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-34.html\" target=\"_blank\" rel=\"noopener noreferrer\">Review of Payments System Regulation – Issues Prioritisation Paper</a> (2026-12-09)."
     ]
    },
    "data": [],
    "market": [],
    "fed": [
     {
-     "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
-     "date": "2026-12-08",
-     "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+     "title": "Review of Payments System Regulation – Issues Prioritisation Paper",
+     "date": "2026-12-09",
+     "url": "https://www.rba.gov.au/media-releases/2026/mr-26-34.html"
     }
    ],
    "verdict": null,
@@ -2561,13 +2561,13 @@
  "qa": {
   "data_errors": [],
   "ai_errors": [
-   "Gemini stream error: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
+   "Expected ',' or '}' after property value in JSON at position 35136 (line 582 column 3)"
   ],
   "sources_read": [
    {
-    "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
-    "date": "2026-12-08",
-    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+    "title": "Review of Payments System Regulation – Issues Prioritisation Paper",
+    "date": "2026-12-09",
+    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-34.html"
    },
    {
     "title": "Speech: Operational Risk and Financial Stability",

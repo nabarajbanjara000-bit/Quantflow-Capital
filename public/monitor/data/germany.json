@@ -3,9 +3,9 @@
  "code": "germany",
  "asof_date": "2026-12-08",
  "asof_label": "Dec 8, 2026",
- "generated_at": "2026-12-08T06:10:55.148Z",
- "data_updated_at": "2026-12-08T06:10:55.148Z",
- "narrative_updated_at": "2026-12-05T01:08:02.841Z",
+ "generated_at": "2026-12-09T03:48:18.856Z",
+ "data_updated_at": "2026-12-09T03:48:18.856Z",
+ "narrative_updated_at": "2026-12-09T03:48:18.855Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -46,7 +46,7 @@
    "label": "ECB interest rate",
    "value": "2.50%",
    "note": "Deposit rate",
-   "period": "Dec 6, 2026",
+   "period": "Dec 9, 2026",
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year Bund rate",
-   "value": "3.29%",
+   "value": "3.28%",
    "note": "",
-   "period": "Dec 7, 2026",
+   "period": "Dec 8, 2026",
    "source": "Bundesbank",
    "url": "https://www.bundesbank.de/resource/blob/972754/3e7353c39e78276f7eaea6bb675f5428/472B63F073F071307366337C94F8C870/2026-10-data.pdf"
   }
@@ -557,17 +557,16 @@
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
    "value": "2.50%",
-   "period": "Dec 6, 2026",
-   "released": "Detected Dec 6, 2026",
-   "previous": "2.50% (Dec 5, 2026)",
-   "tag": "old",
+   "period": "Dec 9, 2026",
+   "released": "Detected Dec 8, 2026",
+   "previous": "2.50% (Dec 8, 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-06",
+   "latest_date": "2026-12-09",
    "raw": {
     "v": 2.5
    },
-   "estimate": false,
-   "note": "Could not refresh today; showing last collected value."
+   "estimate": false
   },
   "ecb_main_refinancing_rate": {
    "id": "ecb_main_refinancing_rate",
@@ -576,12 +575,12 @@
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
    "value": "2.65%",
-   "period": "Dec 8, 2026",
+   "period": "Dec 9, 2026",
    "released": "Detected Dec 8, 2026",
-   "previous": "2.65% (Dec 7, 2026)",
+   "previous": "2.65% (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-09",
    "raw": {
     "v": 2.65
    },
@@ -593,15 +592,15 @@
    "name": "2-year German government bond (Schatz)",
    "source": "Bundesbank",
    "url": "https://www.bundesbank.de/resource/blob/972754/3e7353c39e78276f7eaea6bb675f5428/472B63F073F071307366337C94F8C870/2026-10-data.pdf",
-   "value": "3.05%",
-   "period": "Dec 7, 2026",
+   "value": "3.04%",
+   "period": "Dec 8, 2026",
    "released": "Detected Dec 8, 2026",
-   "previous": "3.07% (Dec 4, 2026)",
+   "previous": "3.05% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
-    "v": 3.05
+    "v": 3.04
    },
    "estimate": false
   },
@@ -611,15 +610,15 @@
    "name": "10-year German government bond (Bund)",
    "source": "Bundesbank",
    "url": "https://www.bundesbank.de/resource/blob/972754/3e7353c39e78276f7eaea6bb675f5428/472B63F073F071307366337C94F8C870/2026-10-data.pdf",
-   "value": "3.29%",
-   "period": "Dec 7, 2026",
+   "value": "3.28%",
+   "period": "Dec 8, 2026",
    "released": "Detected Dec 8, 2026",
-   "previous": "3.31% (Dec 4, 2026)",
+   "previous": "3.29% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
-    "v": 3.29
+    "v": 3.28
    },
    "estimate": false
   },
@@ -630,12 +629,12 @@
    "source": "Bundesbank",
    "url": "https://www.bundesbank.de/resource/blob/972754/3e7353c39e78276f7eaea6bb675f5428/472B63F073F071307366337C94F8C870/2026-10-data.pdf",
    "value": "3.71%",
-   "period": "Dec 7, 2026",
+   "period": "Dec 8, 2026",
    "released": "Detected Dec 8, 2026",
-   "previous": "3.74% (Dec 4, 2026)",
+   "previous": "3.71% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
     "v": 3.71
    },
@@ -673,15 +672,15 @@
    "name": "Euro vs U.S. dollar",
    "source": "ECB reference rate",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
-   "value": "$1.0865 per euro",
-   "period": "Dec 7, 2026",
+   "value": "$1.0846 per euro",
+   "period": "Dec 8, 2026",
    "released": "Detected Dec 8, 2026",
-   "previous": "$1.0801 per euro (Dec 4, 2026)",
+   "previous": "$1.0865 per euro (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
-    "v": 1.0865
+    "v": 1.0846
    },
    "estimate": false
   },
@@ -729,7 +728,7 @@
    "url": "https://fred.stlouisfed.org/series/PNGASEUUSDM",
    "value": "$28.63 per million BTU",
    "period": "Oct 2026",
-   "released": "Dec 7, 2026",
+   "released": "Dec 8, 2026",
    "previous": "$25.49 (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -769,8 +768,11 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
-   "items": []
+   "headline": "Chief Economist Philip Lane gave an interview to Le Monde; no new economic data releases since our last update.",
+   "items": [
+    "<strong>Philip Lane interview:</strong> Chief Economist Philip Lane published an interview with Le Monde on December 8 discussing economic dynamics.",
+    "<strong>Verdict unchanged:</strong> We continue to estimate a 65% chance of a hold ahead of the December 16–17 meeting."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
@@ -807,11 +809,11 @@
    },
    {
     "title": "Reasons the ECB might wait until December",
-    "html": "<ul><li><strong>The ECB has been moving at “forecast” meetings.</strong> Both rises this year (June and September) came at meetings where staff also published new projections. Vice-President Boris Vujčić said it plainly: “<a href=\"https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in260918~33f023fe26.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">We had two rate increases at projection meetings.</a>” October had no new projections. December does.</li><li><strong>The market already pressed the brake a little.</strong> The 10-year German government bond rate rose to 3.31%. Chief Economist Philip Lane said a rise in long-term rates “<a href=\"https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261006~bc94400297.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">slows down the European economy and, on its own, reduces the inflation rate.</a>”</li><li><strong>No clear signs yet of prices spreading into wages.</strong> The ECB's September meeting notes said “<a href=\"https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg261008~a10153d090.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">So far, indirect effects remained contained, with no material signs of second-round effects.</a>” Bundesbank President Nagel said there are “<a href=\"https://www.bundesbank.de/en/press/speeches/shifting-ground-how-geopolitics-is-reshaping-growth-monetary-policy-and-the-role-of-gold-as-a-reserve-asset-1010452\" target=\"_blank\" rel=\"noopener noreferrer\">so far no clear signs that inflation has fed through to price and wage setting</a>.”</li><li><strong>Germany's economy is fragile.</strong> German employment is lower than a year earlier, and registered unemployment is near 3 million. The head of the ifo Institute said the September rise “comes at an inopportune time for Germany”.</li><li><strong>The brake takes time to work.</strong> A rate change takes many months to fully reach the economy.</li></ul>"
+    "html": "<ul><li><strong>The ECB has been moving at “forecast” meetings.</strong> Both rises this year (June and September) came at meetings where staff also published new projections. Vice-President Boris Vujčić said it plainly: “<a href=\"https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in260918~33f023fe26.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">We had two rate increases at projection meetings.</a>” October had no new projections. December does.</li><li><strong>The market already pressed the brake a little.</strong> The 10-year German government bond rate rose to 3.28%. Chief Economist Philip Lane said a rise in long-term rates “<a href=\"https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261006~bc94400297.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">slows down the European economy and, on its own, reduces the inflation rate.</a>”</li><li><strong>No clear signs yet of prices spreading into wages.</strong> The ECB's September meeting notes said “<a href=\"https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg261008~a10153d090.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">So far, indirect effects remained contained, with no material signs of second-round effects.</a>” Bundesbank President Nagel said there are “<a href=\"https://www.bundesbank.de/en/press/speeches/shifting-ground-how-geopolitics-is-reshaping-growth-monetary-policy-and-the-role-of-gold-as-a-reserve-asset-1010452\" target=\"_blank\" rel=\"noopener noreferrer\">so far no clear signs that inflation has fed through to price and wage setting</a>.”</li><li><strong>Germany's economy is fragile.</strong> German employment is lower than a year earlier, and registered unemployment is near 3 million. The head of the ifo Institute said the September rise “comes at an inopportune time for Germany”.</li><li><strong>The brake takes time to work.</strong> A rate change takes many months to fully reach the economy.</li></ul>"
    },
    {
     "title": "Reasons the ECB might raise rates further",
-    "html": "<ul><li><strong>Prices remain above the target.</strong> Euro-area inflation stands at 3.7% in November, above the 2% goal.</li><li><strong>Energy remains elevated.</strong> Brent oil stands at $98.28 a barrel.</li><li><strong>Businesses are passing costs on.</strong> The share of German firms planning to raise prices rose recently, and ifo said “<a href=\"https://www.ifo.de/en/press-release/2026-09-30/higher-energy-prices-germany-increasingly-being-passed\" target=\"_blank\" rel=\"noopener noreferrer\">This indicates that the higher energy prices are increasingly being passed on to sales prices.</a>”</li><li><strong>A weaker euro makes imports dearer.</strong> One euro bought $1.0801. Oil is priced in dollars, so exchange rate movements affect energy costs in Europe.</li><li><strong>Some officials already fear the worse case.</strong> The September meeting notes record that “the view was also held that the adverse scenario was more likely than the baseline.” Nagel said the uncertainty “calls for flexibility, not inaction.”</li></ul>"
+    "html": "<ul><li><strong>Prices remain above the target.</strong> Euro-area inflation stands at 3.7% in November, above the 2% goal.</li><li><strong>Energy remains elevated.</strong> Brent oil stands at $98.28 a barrel.</li><li><strong>Businesses are passing costs on.</strong> The share of German firms planning to raise prices rose recently, and ifo said “<a href=\"https://www.ifo.de/en/press-release/2026-09-30/higher-energy-prices-germany-increasingly-being-passed\" target=\"_blank\" rel=\"noopener noreferrer\">This indicates that the higher energy prices are increasingly being passed on to sales prices.</a>”</li><li><strong>A weaker euro makes imports dearer.</strong> One euro bought $1.0846. Oil is priced in dollars, so exchange rate movements affect energy costs in Europe.</li><li><strong>Some officials already fear the worse case.</strong> The September meeting notes record that “the view was also held that the adverse scenario was more likely than the baseline.” Nagel said the uncertainty “calls for flexibility, not inaction.”</li></ul>"
    },
    {
     "title": "Weighing both sides",
@@ -1063,7 +1065,7 @@
     "meaning": "the ECB keeps its foot where it is on the brake while evaluating incoming data.",
     "for": [
      "<strong>Forecast meetings.</strong> Both rises this year came at meetings with new staff projections.",
-     "<strong>The market did some of the work.</strong> The 10-year Bund rate rose to 3.31%, which makes mortgages and business loans dearer anyway.",
+     "<strong>The market did some of the work.</strong> The 10-year Bund rate rose to 3.28%, which makes mortgages and business loans dearer anyway.",
      "<strong>No wage spiral yet.</strong> The ECB and Nagel both say there are no clear signs that energy costs are feeding into wages.",
      "<strong>Germany is fragile.</strong> Employment is falling and unemployment is near 3 million.",
      "<strong>The previous rises need time to work.</strong>"
@@ -1123,7 +1125,7 @@
    "other_title": "Other things that could move our view",
    "other": [
     "<strong>Oil, gas and the Middle East.</strong> Energy is the main driver of today's inflation. Nagel warned that gas prices are especially vulnerable because storage levels are low. A new jump in oil or gas would make a rise more likely; a big drop would make waiting easier.",
-    "<strong>The euro.</strong> The euro trades near $1.0801 per euro. A slide makes imported energy dearer and adds to the case for a rise.",
+    "<strong>The euro.</strong> The euro trades near $1.0846 per euro. A slide makes imported energy dearer and adds to the case for a rise.",
     "<strong>Bond market rates.</strong> One reason for Hold is that German long-term rates already rose. If they fall back sharply, that reason weakens.",
     "<strong>Final words from ECB officials.</strong> ECB policymakers normally stop commenting on policy shortly before each meeting (a “quiet period”).",
     "<strong>A financial shock.</strong> Turmoil in euro-area government bond markets or trouble at a big bank would almost certainly push the ECB to hold."
@@ -1162,7 +1164,7 @@
     "grade": "amber",
     "one": "Borrowing costs are rising and the euro is active, but long-term inflation expectations are calm.",
     "look": "German government bond rates (Bund yields), the euro–dollar exchange rate, and long-term inflation expectations reported by the ECB.",
-    "why": "Worrying: the 10-year Bund rate rose to 3.31% and the 30-year rate is 3.74%, making mortgages dearer. Reassuring: the ECB says most measures of longer-term inflation expectations continue to stand at around 2%.",
+    "why": "Worrying: the 10-year Bund rate rose to 3.28% and the 30-year rate is 3.71%, making mortgages dearer. Reassuring: the ECB says most measures of longer-term inflation expectations continue to stand at around 2%.",
     "change": "Disorderly bond-market moves or a sharp rise in long-term inflation expectations → red. Bond rates and the euro stabilising → green.",
     "matters": "Higher market rates already slow the economy, one reason the ECB may wait. Calm long-term expectations mean the ECB does not need to panic."
    }
@@ -1333,19 +1335,19 @@
    "2_year_german_government_bond_schatz": {
     "now_label": "Pricing in rates",
     "now_tone": "mixed",
-    "what": "the yield on the federal note maturing in September 2028 (3.07%).",
+    "what": "the yield on the federal note maturing in September 2028 (3.04%).",
     "why": "tells us markets expect further rate action."
    },
    "10_year_german_government_bond_bund": {
     "now_label": "Rising",
     "now_tone": "bad",
-    "what": "the yield on the Bund maturing in August 2036 (3.31%).",
+    "what": "the yield on the Bund maturing in August 2036 (3.28%).",
     "why": "German fixed-rate mortgages follow this rate, making borrowing costlier."
    },
    "30_year_german_government_bond": {
     "now_label": "High, steady",
     "now_tone": "info",
-    "what": "the yield on the Bund maturing in 2056 (3.74%).",
+    "what": "the yield on the Bund maturing in 2056 (3.71%).",
     "why": "shows the long-term cost of government borrowing."
    },
    "market_expectations_for_ecb_rates": {
@@ -1363,7 +1365,7 @@
    "euro_vs_u_s_dollar": {
     "now_label": "Weaker euro",
     "now_tone": "bad",
-    "what": "how many U.S. dollars one euro buys ($1.0801 per euro).",
+    "what": "how many U.S. dollars one euro buys ($1.0846 per euro).",
     "why": "oil is priced in dollars; a weaker euro makes energy imports dearer."
    },
    "oil_price_brent_crude_european_benchma": {
@@ -1398,6 +1400,23 @@
    }
   },
   "said": [
+   {
+    "n": "Philip R. Lane: Interview with Le Monde",
+    "v": "Interview on monetary policy published",
+    "p": "ECB interview",
+    "r": "2026-12-08",
+    "pv": "December 8 interview release",
+    "s": "ECB",
+    "u": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+    "now": [
+     "now-info",
+     "Monetary policy"
+    ],
+    "w": [
+     "What it said: discussed economic policy developments and the macroeconomic outlook in an interview with Le Monde.",
+     "Why it matters: provides insight from the Chief Economist into the central bank's perspective on euro-area economic conditions."
+    ]
+   },
    {
     "n": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
     "v": "Speech on economic governance framework published",
@@ -1515,23 +1534,6 @@
     "w": [
      "What it said: discussed why financial literacy matters for Europe's future.",
      "Why it matters: reflects leadership engagement on broader economic education and public financial wellbeing."
-    ]
-   },
-   {
-    "n": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-    "v": "European Parliament hearing testimony delivered",
-    "p": "ECB speech",
-    "r": "2026-11-30",
-    "pv": "November 30 hearing",
-    "s": "ECB",
-    "u": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-    "now": [
-     "now-info",
-     "Monetary policy testimony"
-    ],
-    "w": [
-     "What it said: addressed economic developments and monetary policy before the European Parliament committee.",
-     "Why it matters: outlines the central bank President's perspective on euro-area inflation and policy stance ahead of the December meeting."
     ]
    }
   ],
@@ -1673,8 +1675,8 @@
     "Sep"
    ],
    "10-yr": [
-    "3.29%",
-    "Dec 7"
+    "3.28%",
+    "Dec 8"
    ]
   },
   "rate_label": "Current ECB rate",
@@ -1815,6 +1817,30 @@
   "Euro liquidity lines and the international monetary system"
  ],
  "changelog": [
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "since": "2026-12-08",
+   "since_label": "Dec 8, 2026",
+   "summary": {
+    "headline": "Chief Economist Philip Lane gave an interview to Le Monde; no new economic data releases since our last update.",
+    "items": [
+     "<strong>Philip Lane interview:</strong> Chief Economist Philip Lane published an interview with Le Monde on December 8 discussing economic dynamics.",
+     "<strong>Verdict unchanged:</strong> We continue to estimate a 65% chance of a hold ahead of the December 16–17 meeting."
+    ]
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "Philip R. Lane: Interview with Le Monde",
+     "date": "2026-12-08",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-04",
    "date_label": "Dec 4, 2026",
@@ -2882,51 +2908,17 @@
    ],
    "verdict": null,
    "ai_written": true
-  },
-  {
-   "date": "2026-10-22",
-   "date_label": "Oct 22, 2026",
-   "since": "2026-10-21",
-   "since_label": "Oct 21, 2026",
-   "summary": {
-    "headline": "Oil prices eased slightly from recent peaks, while executive board members continued discussing financial resilience.",
-    "items": [
-     "<strong>Brent crude oil</strong> moved from $118.82 to $115.22 a barrel between October 19 and October 20, 2026.",
-     "<strong>WTI crude oil</strong> moved from $110.01 to $107.89 a barrel between October 19 and October 20, 2026."
-    ]
-   },
-   "data": [],
-   "market": [
-    {
-     "id": "oil_price_brent_crude_european_benchma",
-     "name": "Oil price (Brent crude, European benchmark)",
-     "from": "$126.55 a barrel",
-     "from_period": "Oct 14, 2026",
-     "to": "$115.22 a barrel",
-     "to_period": "Oct 20, 2026",
-     "move": "-9.0%"
-    },
-    {
-     "id": "oil_price_wti_crude_u_s",
-     "name": "Oil price (WTI crude, U.S.)",
-     "from": "$101.91 a barrel",
-     "from_period": "Oct 14, 2026",
-     "to": "$107.89 a barrel",
-     "to_period": "Oct 20, 2026",
-     "move": "5.9%"
-    }
-   ],
-   "fed": [],
-   "verdict": null,
-   "ai_written": true
   }
  ],
  "qa": {
-  "data_errors": [
-   "ecb_deposit_facility_rate_the_main_pol: HTTP 503"
-  ],
+  "data_errors": [],
   "ai_errors": [],
   "sources_read": [
+   {
+    "title": "Philip R. Lane: Interview with Le Monde",
+    "date": "2026-12-08",
+    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html"
+   },
    {
     "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
     "date": "2026-12-04",
@@ -2951,17 +2943,12 @@
     "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
     "date": "2026-12-02",
     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
-   },
-   {
-    "title": "ECB publishes new digital euro progress report",
-    "date": "2026-12-02",
-    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
    }
   ],
   "coverage": {
    "automatic": 19,
    "manual": 19
   },
-  "ai_ran": false
+  "ai_ran": true
  }
 }

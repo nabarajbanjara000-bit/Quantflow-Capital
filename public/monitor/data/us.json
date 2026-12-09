@@ -3,9 +3,9 @@
  "code": "us",
  "asof_date": "2026-12-08",
  "asof_label": "Dec 8, 2026",
- "generated_at": "2026-12-08T06:08:41.462Z",
- "data_updated_at": "2026-12-08T06:08:41.462Z",
- "narrative_updated_at": "2026-12-08T06:08:41.462Z",
+ "generated_at": "2026-12-09T03:46:32.268Z",
+ "data_updated_at": "2026-12-09T03:46:32.268Z",
+ "narrative_updated_at": "2026-12-09T03:46:32.267Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -46,7 +46,7 @@
    "label": "Fed interest rate",
    "value": "3.75% – 4.00%",
    "note": "",
-   "period": "In effect Dec 7, 2026",
+   "period": "In effect Dec 8, 2026",
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
   },
@@ -70,7 +70,7 @@
    "label": "10-year bond rate",
    "value": "5.01%",
    "note": "",
-   "period": "Dec 7, 2026",
+   "period": "Dec 8, 2026",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610"
   }
@@ -178,7 +178,7 @@
    "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "value": "n/a",
    "period": "Oct 2026 (+0.4% in the month)",
-   "released": "Nov 12, 2026",
+   "released": "Nov 10, 2026",
    "previous": "+3.7% a year; +0.6% in the month (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -216,7 +216,7 @@
    "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "value": "n/a",
    "period": "Oct 2026 (+0.7% in the month)",
-   "released": "Nov 30, 2026",
+   "released": "Nov 12, 2026",
    "previous": "+20.4% a year; +5.2% in the month (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -235,7 +235,7 @@
    "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "value": "n/a",
    "period": "Oct 2026 (+0.3% in the month)",
-   "released": "Nov 10, 2026",
+   "released": "Nov 12, 2026",
    "previous": "+3.2% a year; +0.4% in the month (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -309,15 +309,15 @@
    "name": "10-year inflation expectation (from bond markets)",
    "source": "FRED (St. Louis Fed)",
    "url": "https://fred.stlouisfed.org/series/T10YIE",
-   "value": "2.12%",
-   "period": "Dec 7, 2026",
-   "released": "Dec 7, 2026",
-   "previous": "2.11% (Dec 4, 2026)",
+   "value": "2.13%",
+   "period": "Dec 8, 2026",
+   "released": "Dec 8, 2026",
+   "previous": "2.12% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
-    "v": 2.12
+    "v": 2.13
    },
    "estimate": false
   },
@@ -385,7 +385,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "61.8%",
    "period": "Nov 2026",
-   "released": "Dec 4, 2026",
+   "released": "Dec 5, 2026",
    "previous": "61.9% (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -439,7 +439,7 @@
    "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
    "value": "7.7 million",
    "period": "Oct 2026",
-   "released": "Dec 2, 2026",
+   "released": "Dec 1, 2026",
    "previous": "7.5 million (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -457,7 +457,7 @@
    "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
    "value": "2.1%",
    "period": "Oct 2026",
-   "released": "Dec 4, 2026",
+   "released": "Dec 1, 2026",
    "previous": "2.2% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -475,7 +475,7 @@
    "url": "https://www.bea.gov/data/gdp/gross-domestic-product",
    "value": "4.3%",
    "period": "Q3 2026",
-   "released": "Nov 26, 2026",
+   "released": "Nov 25, 2026",
    "previous": "2.2% (Q2 2026)",
    "tag": "official",
    "manual": false,
@@ -491,15 +491,15 @@
    "name": "GDPNow model estimate (current quarter)",
    "source": "Atlanta Fed",
    "url": "https://www.atlantafed.org/cqer/research/gdpnow",
-   "value": "3.1% (estimate)",
+   "value": "1.6% (estimate)",
    "period": "Q4 2026",
-   "released": "Dec 1, 2026",
+   "released": "Dec 8, 2026",
    "previous": "3.3% (Q3 2026)",
    "tag": "official",
    "manual": false,
    "latest_date": "2026-10-01",
    "raw": {
-    "v": 3.1036
+    "v": 1.6079
    },
    "estimate": true
   },
@@ -530,7 +530,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "−0.0% in the month",
    "period": "Oct 2026",
-   "released": "Nov 25, 2026",
+   "released": "Nov 27, 2026",
    "previous": "+0.1% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -548,7 +548,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "+0.5% in the month",
    "period": "Oct 2026",
-   "released": "Nov 25, 2026",
+   "released": "Dec 1, 2026",
    "previous": "−0.2% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -566,7 +566,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "4.1%",
    "period": "Oct 2026",
-   "released": "Dec 1, 2026",
+   "released": "Nov 27, 2026",
    "previous": "3.6% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -583,12 +583,12 @@
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
    "value": "3.75% – 4.00%",
-   "period": "In effect Dec 7, 2026",
+   "period": "In effect Dec 8, 2026",
    "released": "Changed Sep 17, 2026",
    "previous": "3.50% – 3.75% (before Sep 17, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
     "lo": 3.75,
     "hi": 4,
@@ -605,12 +605,12 @@
    "source": "Federal Reserve Bank of New York",
    "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "value": "3.89%",
-   "period": "Dec 4, 2026",
-   "released": "Dec 7, 2026",
-   "previous": "3.89% (Dec 3, 2026)",
+   "period": "Dec 7, 2026",
+   "released": "Dec 8, 2026",
+   "previous": "3.89% (Dec 4, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-04",
+   "latest_date": "2026-12-07",
    "raw": {
     "v": 3.89
    },
@@ -623,12 +623,12 @@
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
    "value": "4.37%",
-   "period": "Dec 7, 2026",
+   "period": "Dec 8, 2026",
    "released": "Detected Dec 8, 2026",
-   "previous": "4.34% (Dec 4, 2026)",
+   "previous": "4.37% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
     "v": 4.37
    },
@@ -640,15 +640,15 @@
    "name": "2-year Treasury yield",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "4.79%",
-   "period": "Dec 7, 2026",
+   "value": "4.83%",
+   "period": "Dec 8, 2026",
    "released": "Detected Dec 8, 2026",
-   "previous": "4.79% (Dec 4, 2026)",
+   "previous": "4.79% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
-    "v": 4.79
+    "v": 4.83
    },
    "estimate": false
   },
@@ -659,12 +659,12 @@
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
    "value": "5.01%",
-   "period": "Dec 7, 2026",
+   "period": "Dec 8, 2026",
    "released": "Detected Dec 8, 2026",
-   "previous": "5.01% (Dec 4, 2026)",
+   "previous": "5.01% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
     "v": 5.01
    },
@@ -676,15 +676,15 @@
    "name": "30-year Treasury yield",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "5.37%",
-   "period": "Dec 7, 2026",
+   "value": "5.38%",
+   "period": "Dec 8, 2026",
    "released": "Detected Dec 8, 2026",
-   "previous": "5.37% (Dec 4, 2026)",
+   "previous": "5.37% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
-    "v": 5.37
+    "v": 5.38
    },
    "estimate": false
   },
@@ -694,15 +694,15 @@
    "name": "High-yield credit spread",
    "source": "FRED / ICE BofA",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "value": "3.55%",
-   "period": "Dec 4, 2026",
-   "released": "Dec 7, 2026",
-   "previous": "3.48% (Dec 3, 2026)",
+   "value": "3.63%",
+   "period": "Dec 7, 2026",
+   "released": "Dec 8, 2026",
+   "previous": "3.55% (Dec 4, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-04",
+   "latest_date": "2026-12-07",
    "raw": {
-    "v": 3.55
+    "v": 3.63
    },
    "estimate": false
   },
@@ -714,7 +714,7 @@
    "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
    "value": "Median 3.6%",
    "period": "End of 2029",
-   "released": "Nov 5, 2026",
+   "released": "Nov 12, 2026",
    "previous": "—",
    "tag": "official",
    "manual": false,
@@ -761,15 +761,15 @@
    "name": "U.S. gasoline, regular",
    "source": "EIA",
    "url": "https://www.eia.gov/petroleum/gasdiesel/",
-   "value": "$3.505 a gallon",
-   "period": "Week ending Nov 30, 2026",
-   "released": "Dec 4, 2026",
-   "previous": "$3.642 (Week ending Nov 23, 2026)",
+   "value": "$3.464 a gallon",
+   "period": "Week ending Dec 7, 2026",
+   "released": "Dec 8, 2026",
+   "previous": "$3.505 (Week ending Nov 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-30",
+   "latest_date": "2026-12-07",
    "raw": {
-    "v": 3.505
+    "v": 3.464
    },
    "estimate": false
   },
@@ -780,12 +780,12 @@
    "source": "ECB via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 7, 2026",
-   "released": "Dec 7, 2026",
-   "previous": "2.50% (Dec 6, 2026)",
+   "period": "Dec 8, 2026",
+   "released": "Dec 8, 2026",
+   "previous": "2.50% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
     "v": 2.5
    },
@@ -917,8 +917,12 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update as the Fed meets on December 8–9.",
-   "items": []
+   "headline": "Minor adjustments in growth estimates and market yields ahead of the Fed's December 8–9 meeting.",
+   "items": [
+    "<strong>Atlanta Fed's GDPNow model</strong> for Q4 2026 was updated from 3.1% to 1.6% (estimate).",
+    "<strong>U.S. regular gasoline</strong> edged down from $3.505 to $3.464 a gallon for the week ending December 7, 2026.",
+    "<strong>High-yield credit spread</strong> widened slightly from 3.55% to 3.63% as of December 7, 2026."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
@@ -947,7 +951,7 @@
    },
    {
     "title": "Right now, prices are the bigger problem",
-    "html": "Prices are rising about <strong>3.8% a year</strong>, measured by the Fed's preferred price gauge, called <strong>PCE</strong> (the Personal Consumption Expenditures price index from the Commerce Department's Bureau of Economic Analysis). In simple terms: a basket of everyday things that cost $100 a year ago now costs about <strong>$103.80</strong>. The goal would be about $102.\n\nThe main cause is <strong>energy</strong>. Conflict in the Middle East pushed up oil prices this year, with WTI crude recently moving around <strong>$86.72 a barrel</strong> in early December. Regular gasoline averaged <strong>$3.505 a gallon</strong> in the week ending November 30, 2026. Energy matters for everything, because trucks carry food to shops, factories run machines, and airlines burn fuel, so higher energy costs slowly spread into the price of almost everything. Fed officials point out that prices have now been above the 2% goal for <strong>more than five years</strong>, and they worry people will start to expect high inflation as normal."
+    "html": "Prices are rising about <strong>3.8% a year</strong>, measured by the Fed's preferred price gauge, called <strong>PCE</strong> (the Personal Consumption Expenditures price index from the Commerce Department's Bureau of Economic Analysis). In simple terms: a basket of everyday things that cost $100 a year ago now costs about <strong>$103.80</strong>. The goal would be about $102.\n\nThe main cause is <strong>energy</strong>. Conflict in the Middle East pushed up oil prices this year, with WTI crude recently moving around <strong>$86.72 a barrel</strong> in early December. Regular gasoline averaged <strong>$3.464 a gallon</strong> in the week ending December 7, 2026. Energy matters for everything, because trucks carry food to shops, factories run machines, and airlines burn fuel, so higher energy costs slowly spread into the price of almost everything. Fed officials point out that prices have now been above the 2% goal for <strong>more than five years</strong>, and they worry people will start to expect high inflation as normal."
    },
    {
     "title": "The Fed held in October, but dissenters wanted a rise",
@@ -959,7 +963,7 @@
    },
    {
     "title": "Why a December rise remains on the table",
-    "html": "<ul><li><strong>Inflation is too high and not improving.</strong> Official statements and recent speeches emphasize that progress on lowering inflation has stalled and that further tightening may be needed.</li><li><strong>Two officials dissented.</strong> Lisa D. Cook and Beth M. Hammack voted to raise rates in October, showing real appetite inside the Fed to keep tightening.</li><li><strong>The economy is strong overall.</strong> Q3 real GDP growth came in at 4.3% at an annual pace, and the Atlanta Fed's GDPNow model estimates 3.1% for Q4. A strong economy can absorb a higher rate.</li><li><strong>Recent leadership commentary.</strong> In November speeches, Governor Waller argued that further tightening is needed to return inflation to 2 percent, while Vice Chair Bowman noted that bringing inflation down remains a priority.</li></ul>"
+    "html": "<ul><li><strong>Inflation is too high and not improving.</strong> Official statements and recent speeches emphasize that progress on lowering inflation has stalled and that further tightening may be needed.</li><li><strong>Two officials dissented.</strong> Lisa D. Cook and Beth M. Hammack voted to raise rates in October, showing real appetite inside the Fed to keep tightening.</li><li><strong>The economy is strong overall.</strong> Q3 real GDP growth came in at 4.3% at an annual pace, and the Atlanta Fed's GDPNow model estimates 1.6% for Q4. A strong economy can absorb a higher rate.</li><li><strong>Recent leadership commentary.</strong> In November speeches, Governor Waller argued that further tightening is needed to return inflation to 2 percent, while Vice Chair Bowman noted that bringing inflation down remains a priority.</li></ul>"
    },
    {
     "scale": {
@@ -1138,7 +1142,7 @@
      }
     ],
     "title": "Market interest rates climbed further",
-    "what": "The interest rate on 10-year U.S. government bonds rose to <strong>5.01%</strong>. The 2-year rate stood at 4.79%.",
+    "what": "The interest rate on 10-year U.S. government bonds rose to <strong>5.01%</strong>. The 2-year rate stood at 4.83%.",
     "why": "When investors expect the Fed to keep rates high and prices to stay high, they demand more interest to lend money for years at a time."
    },
    {
@@ -1187,9 +1191,9 @@
     ],
     "meaning": "the Fed keeps its foot where it is on the brake, choosing to assess incoming economic reports before making its next move.",
     "option": "hold",
+    "prob": 70,
     "rank_label": "Most likely",
-    "title": "Hold: keep the rate at 3.75%–4.00%",
-    "prob": 70
+    "title": "Hold: keep the rate at 3.75%–4.00%"
    },
    {
     "against": [
@@ -1204,9 +1208,9 @@
     ],
     "meaning": "the Fed presses the brake a little harder to show it is serious about bringing prices down.",
     "option": "raise",
+    "prob": 28,
     "rank_label": "Close second",
-    "title": "Raise: up 0.25 points, to 4.00%–4.25%",
-    "prob": 28
+    "title": "Raise: up 0.25 points, to 4.00%–4.25%"
    },
    {
     "against": [
@@ -1219,9 +1223,9 @@
     ],
     "meaning": "the Fed would switch from the brake to the gas, reversing its September decision.",
     "option": "cut",
+    "prob": 2,
     "rank_label": "Unlikely",
-    "title": "Cut: lower the rate",
-    "prob": 2
+    "title": "Cut: lower the rate"
    }
   ],
   "change": {
@@ -1229,29 +1233,9 @@
    "intro_title": "Why upcoming reports matter for December",
    "intro": "The Fed meets this week on December 8–9. Incoming reports published right before the meeting will heavily shape the final decision.",
    "reports": {
-    "jobs_report": {
-     "why": "Shows whether hiring trends remain robust.",
-     "trigger": "Weak job gains (like November's −6,000) → hold; strong gains → raise."
-    },
     "consumer_price_index_cpi": {
      "why": "Key early indicator of consumer price trends.",
      "trigger": "Hot CPI readings increase pressure for December."
-    },
-    "weekly_jobless_claims": {
-     "why": "The fastest signal of layoffs. Right now it is very low (about 181,000).",
-     "trigger": "A steady climb toward 250,000 or more → hold firms up."
-    },
-    "producer_price_index_ppi": {
-     "why": "Business costs today often become shop prices a few months later. It is an early warning.",
-     "trigger": "A big jump would add to the case for a December rise."
-    },
-    "retail_sales": {
-     "why": "If spending stays strong, the economy can handle a higher rate, and demand keeps pushing prices up.",
-     "trigger": "Another solid gain → leans toward a rise. A drop → leans toward hold."
-    },
-    "housing_starts": {
-     "why": "Housing reacts first to higher mortgage rates. A sharp fall would show the brake is already biting.",
-     "trigger": "A big drop → leans toward hold."
     },
     "durable_goods_orders": {
      "why": "Shows whether businesses are still investing heavily.",
@@ -1261,9 +1245,29 @@
      "why": "Key inputs for December to gauge summer growth and inflation.",
      "trigger": "Stronger growth or hot PCE prices → raises chance of a December hike."
     },
+    "housing_starts": {
+     "why": "Housing reacts first to higher mortgage rates. A sharp fall would show the brake is already biting.",
+     "trigger": "A big drop → leans toward hold."
+    },
+    "jobs_report": {
+     "why": "Shows whether hiring trends remain robust.",
+     "trigger": "Weak job gains (like November's −6,000) → hold; strong gains → raise."
+    },
     "pce_prices_and_spending": {
      "why": "The Fed's official inflation target is measured here.",
      "trigger": "Core PCE staying around 3% or higher keeps pressure on the Fed."
+    },
+    "producer_price_index_ppi": {
+     "why": "Business costs today often become shop prices a few months later. It is an early warning.",
+     "trigger": "A big jump would add to the case for a December rise."
+    },
+    "retail_sales": {
+     "why": "If spending stays strong, the economy can handle a higher rate, and demand keeps pushing prices up.",
+     "trigger": "Another solid gain → leans toward a rise. A drop → leans toward hold."
+    },
+    "weekly_jobless_claims": {
+     "why": "The fastest signal of layoffs. Right now it is very low (about 181,000).",
+     "trigger": "A steady climb toward 250,000 or more → hold firms up."
     }
    },
    "other_title": "Other things that could move our view",
@@ -1277,39 +1281,39 @@
   "report_card": [
    {
     "area": "Prices",
+    "change": "Several months of core prices rising 0.2% a month or less, and energy prices falling back.",
     "grade": "red",
     "look": "The Fed's preferred price gauge (PCE, up 3.8%), core PCE (up 3.3%), and consumer prices (CPI).",
+    "matters": "This is the main reason the Fed raised rates in September and why two members dissented in October.",
     "one": "Things cost 3.8% more than a year ago, far above the 2% goal.",
-    "why": "The Fed's official measure (PCE) is well above the goal, and prices have been above target for over five years. Energy and AI-related demand continue to keep core pressures elevated. Business costs (PPI) are up 6.5%.",
-    "change": "Several months of core prices rising 0.2% a month or less, and energy prices falling back.",
-    "matters": "This is the main reason the Fed raised rates in September and why two members dissented in October."
+    "why": "The Fed's official measure (PCE) is well above the goal, and prices have been above target for over five years. Energy and AI-related demand continue to keep core pressures elevated. Business costs (PPI) are up 6.5%."
    },
    {
     "area": "Jobs",
+    "change": "Rising layoff claims or continued payroll contractions → red. A rebound in job growth → green.",
     "grade": "amber",
     "look": "New jobs each month, the unemployment rate, weekly claims for unemployment benefits, and job openings.",
+    "matters": "A robust job market gives the Fed more room to raise rates without harming workers; a softening labor market makes holding more likely.",
     "one": "Hiring contracted with a loss of 6,000 jobs in November, though unemployment ticked down to 4.0%.",
-    "why": "<em>Mixed news:</em> unemployment is low at 4.0% and weekly layoff claims are very low (181,000), but November payrolls dropped by 6,000, signaling a sudden hiring slowdown.",
-    "change": "Rising layoff claims or continued payroll contractions → red. A rebound in job growth → green.",
-    "matters": "A robust job market gives the Fed more room to raise rates without harming workers; a softening labor market makes holding more likely."
+    "why": "<em>Mixed news:</em> unemployment is low at 4.0% and weekly layoff claims are very low (181,000), but November payrolls dropped by 6,000, signaling a sudden hiring slowdown."
    },
    {
     "area": "Growth",
+    "change": "A sharp drop in spending or a weak official GDP number → yellow.",
     "grade": "green",
     "look": "GDP (gross domestic product, the total value of everything the country produces), consumer spending and retail sales.",
+    "matters": "A strong economy can handle higher rates, giving the Fed room to raise without causing a recession.",
     "one": "The economy is growing at a solid pace, and people are still spending.",
-    "why": "The economy grew at a 4.3% yearly pace in Q3, and an Atlanta Fed model estimates about 3.1% for the current quarter. Businesses are investing heavily, especially in artificial intelligence.",
-    "change": "A sharp drop in spending or a weak official GDP number → yellow.",
-    "matters": "A strong economy can handle higher rates, giving the Fed room to raise without causing a recession."
+    "why": "The economy grew at a 4.3% yearly pace in Q3, and an Atlanta Fed model estimates about 1.6% for the current quarter. Businesses are investing heavily, especially in artificial intelligence."
    },
    {
     "area": "Money markets",
+    "change": "Credit spreads widening sharply or stock markets falling hard → red. Bond rates settling down → green.",
     "grade": "amber",
     "look": "U.S. government bond rates (Treasury yields), the extra interest risky companies pay to borrow (credit spreads), and market expectations for inflation.",
+    "matters": "Higher market rates are already slowing the economy, which acts as a natural brake.",
     "one": "Borrowing costs jumped, but lenders are still lending calmly.",
-    "why": "<em>Worrying:</em> the 10-year bond rate rose to 5.01%, making mortgages and loans more expensive. <em>Reassuring:</em> risky companies still borrow easily (spread of 3.55%), and investors still expect inflation of only about 2.12% a year over the long run.",
-    "change": "Credit spreads widening sharply or stock markets falling hard → red. Bond rates settling down → green.",
-    "matters": "Higher market rates are already slowing the economy, which acts as a natural brake."
+    "why": "<em>Worrying:</em> the 10-year bond rate rose to 5.01%, making mortgages and loans more expensive. <em>Reassuring:</em> risky companies still borrow easily (spread of 3.63%), and investors still expect inflation of only about 2.13% a year over the long run."
    }
   ],
   "indicators": {
@@ -1317,7 +1321,7 @@
     "now_label": "Calm",
     "now_tone": "good",
     "what": "by comparing two kinds of government bonds (one protected against inflation and one not), we can work out how much inflation investors expect on average over the next 10 years.",
-    "why": "at 2.12%, investors still believe inflation will settle near 2–2.5% in the long run."
+    "why": "at 2.13%, investors still believe inflation will settle near 2–2.5% in the long run."
    },
    "10_year_treasury_yield": {
     "now_label": "Big jump",
@@ -1329,13 +1333,13 @@
     "now_label": "Rising",
     "now_tone": "mixed",
     "what": "the interest the government pays to borrow for two years.",
-    "why": "at 4.79%, this rate is driven by what investors think the Fed will do over the next two years."
+    "why": "at 4.83%, this rate is driven by what investors think the Fed will do over the next two years."
    },
    "30_year_treasury_yield": {
     "now_label": "High, steady",
     "now_tone": "info",
     "what": "the interest the government pays to borrow for thirty years.",
-    "why": "at 5.37%, it shows the long-term cost of government borrowing."
+    "why": "at 5.38%, it shows the long-term cost of government borrowing."
    },
    "3_month_treasury_bill": {
     "now_label": "Pricing in rises",
@@ -1422,16 +1426,16 @@
     "why": "markets previously expected a rise by December."
    },
    "gdpnow_model_estimate_summer": {
-    "now_label": "Strong (estimate)",
-    "now_tone": "good",
+    "now_label": "Moderate (estimate)",
+    "now_tone": "mixed",
     "what": "a computer model run by the Atlanta Fed that estimates GDP before the official number is released.",
-    "why": "3.1% indicates strong current-quarter growth, supporting the view that the economy can handle higher rates."
+    "why": "1.6% indicates moderate current-quarter growth, reflecting some moderation in economic activity."
    },
    "high_yield_credit_spread": {
     "now_label": "Lenders calm",
     "now_tone": "good",
     "what": "the extra interest that riskier companies pay to borrow, on what the government pays.",
-    "why": "at 3.55%, it is low, meaning lenders are calm and businesses can still access credit."
+    "why": "at 3.63%, it remains low, meaning lenders are calm and businesses can still access credit."
    },
    "job_openings_jolts": {
     "now_label": "Stabilizing",
@@ -1509,7 +1513,7 @@
     "now_label": "Elevated",
     "now_tone": "bad",
     "what": "the average price at the pump across the country.",
-    "why": "at $3.505 a gallon, it hurts family budgets and shapes how people feel about inflation."
+    "why": "at $3.464 a gallon, it hurts family budgets and shapes how people feel about inflation."
    },
    "unemployment_rate": {
     "now_label": "Low",
@@ -1783,7 +1787,7 @@
    ],
    "10-yr": [
     "5.01%",
-    "Dec 7"
+    "Dec 8"
    ]
   },
   "rate_label": "Current Fed rate",
@@ -1915,40 +1919,43 @@
   {
    "date": "2026-12-08",
    "date_label": "Dec 8, 2026",
-   "since": "2026-12-06",
-   "since_label": "Dec 6, 2026",
+   "since": "2026-12-08",
+   "since_label": "Dec 8, 2026",
    "summary": {
-    "headline": "No important new data since the last update as the Fed meets on December 8–9.",
-    "items": []
+    "headline": "Minor adjustments in growth estimates and market yields ahead of the Fed's December 8–9 meeting.",
+    "items": [
+     "<strong>Atlanta Fed's GDPNow model</strong> for Q4 2026 was updated from 3.1% to 1.6% (estimate).",
+     "<strong>U.S. regular gasoline</strong> edged down from $3.505 to $3.464 a gallon for the week ending December 7, 2026.",
+     "<strong>High-yield credit spread</strong> widened slightly from 3.55% to 3.63% as of December 7, 2026."
+    ]
    },
-   "data": [],
+   "data": [
+    {
+     "id": "gdpnow_model_estimate_summer",
+     "name": "GDPNow model estimate (current quarter)",
+     "from": "3.1% (estimate)",
+     "from_period": "Q4 2026",
+     "to": "1.6% (estimate)",
+     "to_period": "Q4 2026"
+    },
+    {
+     "id": "u_s_gasoline_regular",
+     "name": "U.S. gasoline, regular",
+     "from": "$3.505 a gallon",
+     "from_period": "Week ending Nov 30, 2026",
+     "to": "$3.464 a gallon",
+     "to_period": "Week ending Dec 7, 2026"
+    }
+   ],
    "market": [
-    {
-     "id": "2_year_treasury_yield",
-     "name": "2-year Treasury yield",
-     "from": "4.86%",
-     "from_period": "Dec 3, 2026",
-     "to": "4.79%",
-     "to_period": "Dec 7, 2026",
-     "move": "−0.07 pts"
-    },
-    {
-     "id": "10_year_treasury_yield",
-     "name": "10-year Treasury yield",
-     "from": "5.08%",
-     "from_period": "Dec 3, 2026",
-     "to": "5.01%",
-     "to_period": "Dec 7, 2026",
-     "move": "−0.07 pts"
-    },
     {
      "id": "high_yield_credit_spread",
      "name": "High-yield credit spread",
-     "from": "3.48%",
-     "from_period": "Dec 3, 2026",
-     "to": "3.55%",
-     "to_period": "Dec 4, 2026",
-     "move": "+0.07 pts"
+     "from": "3.55%",
+     "from_period": "Dec 4, 2026",
+     "to": "3.63%",
+     "to_period": "Dec 7, 2026",
+     "move": "+0.08 pts"
     }
    ],
    "fed": [],
