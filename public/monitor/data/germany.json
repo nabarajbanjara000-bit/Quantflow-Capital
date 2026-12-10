@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "germany",
- "asof_date": "2026-12-08",
- "asof_label": "Dec 8, 2026",
- "generated_at": "2026-12-09T03:48:18.856Z",
- "data_updated_at": "2026-12-09T03:48:18.856Z",
+ "asof_date": "2026-12-10",
+ "asof_label": "Dec 10, 2026",
+ "generated_at": "2026-12-10T07:41:58.438Z",
+ "data_updated_at": "2026-12-10T07:41:58.438Z",
  "narrative_updated_at": "2026-12-09T03:48:18.855Z",
- "narrative_stale": false,
+ "narrative_stale": true,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "germany",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
   "calendar_label": "Official ECB meeting calendar",
   "who": "The European Central Bank (“the ECB”) in Frankfurt, which sets one interest rate for every country that uses the euro, including Germany. Its decision-making group is the Governing Council: the 6 members of the ECB's Executive Board (led by President Christine Lagarde) plus the heads of the 21 national central banks. Germany's voice is Joachim Nagel, President of the Deutsche Bundesbank.",
-  "days_to_decision": 9
+  "days_to_decision": 7
  },
  "kpis": [
   {
    "label": "ECB interest rate",
    "value": "2.50%",
    "note": "Deposit rate",
-   "period": "Dec 9, 2026",
+   "period": "Dec 10, 2026",
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year Bund rate",
-   "value": "3.28%",
+   "value": "3.24%",
    "note": "",
-   "period": "Dec 8, 2026",
+   "period": "Dec 9, 2026",
    "source": "Bundesbank",
    "url": "https://www.bundesbank.de/resource/blob/972754/3e7353c39e78276f7eaea6bb675f5428/472B63F073F071307366337C94F8C870/2026-10-data.pdf"
   }
@@ -284,15 +284,15 @@
    "source": "Destatis",
    "url": "https://www.destatis.de/EN/Press/2026/10/PE26_364_611.html",
    "value": "+9.6% vs a year ago",
-   "period": "Nov 2026 (−2.2% in the month)",
+   "period": "Nov 2026 (−2.1% in the month)",
    "released": "Detected Dec 1, 2026",
    "previous": "+12.7% a year; −1.9% in the month (Oct 2026)",
    "tag": "official",
    "manual": false,
    "latest_date": "2026-11-01",
    "raw": {
-    "yoy": 9.56703910614527,
-    "mom": -2.182044887780543
+    "yoy": 9.636871508379908,
+    "mom": -2.1197007481296826
    },
    "estimate": false
   },
@@ -557,12 +557,12 @@
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
    "value": "2.50%",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "2.50% (Dec 8, 2026)",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "2.50% (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-10",
    "raw": {
     "v": 2.5
    },
@@ -575,12 +575,12 @@
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
    "value": "2.65%",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "2.65% (Dec 8, 2026)",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "2.65% (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-10",
    "raw": {
     "v": 2.65
    },
@@ -592,15 +592,15 @@
    "name": "2-year German government bond (Schatz)",
    "source": "Bundesbank",
    "url": "https://www.bundesbank.de/resource/blob/972754/3e7353c39e78276f7eaea6bb675f5428/472B63F073F071307366337C94F8C870/2026-10-data.pdf",
-   "value": "3.04%",
-   "period": "Dec 8, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "3.05% (Dec 7, 2026)",
+   "value": "3.02%",
+   "period": "Dec 9, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "3.04% (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-09",
    "raw": {
-    "v": 3.04
+    "v": 3.02
    },
    "estimate": false
   },
@@ -610,15 +610,15 @@
    "name": "10-year German government bond (Bund)",
    "source": "Bundesbank",
    "url": "https://www.bundesbank.de/resource/blob/972754/3e7353c39e78276f7eaea6bb675f5428/472B63F073F071307366337C94F8C870/2026-10-data.pdf",
-   "value": "3.28%",
-   "period": "Dec 8, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "3.29% (Dec 7, 2026)",
+   "value": "3.24%",
+   "period": "Dec 9, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "3.28% (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-09",
    "raw": {
-    "v": 3.28
+    "v": 3.24
    },
    "estimate": false
   },
@@ -628,15 +628,15 @@
    "name": "30-year German government bond",
    "source": "Bundesbank",
    "url": "https://www.bundesbank.de/resource/blob/972754/3e7353c39e78276f7eaea6bb675f5428/472B63F073F071307366337C94F8C870/2026-10-data.pdf",
-   "value": "3.71%",
-   "period": "Dec 8, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "3.71% (Dec 7, 2026)",
+   "value": "3.69%",
+   "period": "Dec 9, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "3.71% (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-09",
    "raw": {
-    "v": 3.71
+    "v": 3.69
    },
    "estimate": false
   },
@@ -672,15 +672,15 @@
    "name": "Euro vs U.S. dollar",
    "source": "ECB reference rate",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
-   "value": "$1.0846 per euro",
-   "period": "Dec 8, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "$1.0865 per euro (Dec 7, 2026)",
+   "value": "$1.0880 per euro",
+   "period": "Dec 9, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "$1.0846 per euro (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-09",
    "raw": {
-    "v": 1.0846
+    "v": 1.088
    },
    "estimate": false
   },
@@ -690,15 +690,15 @@
    "name": "Oil price (Brent crude, European benchmark)",
    "source": "EIA via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "value": "$98.28 a barrel",
-   "period": "Dec 1, 2026",
-   "released": "Dec 2, 2026",
-   "previous": "$99.13 (Nov 30, 2026)",
+   "value": "$101.36 a barrel",
+   "period": "Dec 8, 2026",
+   "released": "Dec 10, 2026",
+   "previous": "$95.19 (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-01",
+   "latest_date": "2026-12-08",
    "raw": {
-    "v": 98.28
+    "v": 101.36
    },
    "estimate": false
   },
@@ -708,15 +708,15 @@
    "name": "Oil price (WTI crude, U.S.)",
    "source": "EIA via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-   "value": "$86.72 a barrel",
-   "period": "Dec 1, 2026",
-   "released": "Dec 2, 2026",
-   "previous": "$82.77 (Nov 30, 2026)",
+   "value": "$84.21 a barrel",
+   "period": "Dec 8, 2026",
+   "released": "Dec 10, 2026",
+   "previous": "$83.58 (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-01",
+   "latest_date": "2026-12-08",
    "raw": {
-    "v": 86.72
+    "v": 84.21
    },
    "estimate": false
   },
@@ -728,7 +728,7 @@
    "url": "https://fred.stlouisfed.org/series/PNGASEUUSDM",
    "value": "$28.63 per million BTU",
    "period": "Oct 2026",
-   "released": "Dec 8, 2026",
+   "released": "Dec 9, 2026",
    "previous": "$25.49 (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -768,10 +768,11 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Chief Economist Philip Lane gave an interview to Le Monde; no new economic data releases since our last update.",
+   "headline": "Here is what is new since the last update.",
    "items": [
-    "<strong>Philip Lane interview:</strong> Chief Economist Philip Lane published an interview with Le Monde on December 8 discussing economic dynamics.",
-    "<strong>Verdict unchanged:</strong> We continue to estimate a 65% chance of a hold ahead of the December 16–17 meeting."
+    "<strong>Oil price (Brent crude, European benchmark)</strong> moved 3.1%: now $101.36 a barrel, was $98.28 a barrel.",
+    "New official item: <a href=\"https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Frank Elderson: Interview with Milano Finanza</a> (2026-12-10).",
+    "New official item: <a href=\"https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography</a> (2026-12-09)."
    ]
   },
   "verdict": {
@@ -1675,8 +1676,8 @@
     "Sep"
    ],
    "10-yr": [
-    "3.28%",
-    "Dec 8"
+    "3.24%",
+    "Dec 9"
    ]
   },
   "rate_label": "Current ECB rate",
@@ -1817,6 +1818,46 @@
   "Euro liquidity lines and the international monetary system"
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "date_label": "Dec 10, 2026",
+   "since": "2026-12-08",
+   "since_label": "Dec 8, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "<strong>Oil price (Brent crude, European benchmark)</strong> moved 3.1%: now $101.36 a barrel, was $98.28 a barrel.",
+     "New official item: <a href=\"https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Frank Elderson: Interview with Milano Finanza</a> (2026-12-10).",
+     "New official item: <a href=\"https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography</a> (2026-12-09)."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "oil_price_brent_crude_european_benchma",
+     "name": "Oil price (Brent crude, European benchmark)",
+     "from": "$98.28 a barrel",
+     "from_period": "Dec 1, 2026",
+     "to": "$101.36 a barrel",
+     "to_period": "Dec 8, 2026",
+     "move": "3.1%"
+    }
+   ],
+   "fed": [
+    {
+     "title": "Frank Elderson: Interview with Milano Finanza",
+     "date": "2026-12-10",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
+    },
+    {
+     "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+     "date": "2026-12-09",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
+    }
+   ],
+   "verdict": null,
+   "ai_written": false
+  },
   {
    "date": "2026-12-08",
    "date_label": "Dec 8, 2026",
@@ -2875,45 +2916,24 @@
    ],
    "verdict": null,
    "ai_written": false
-  },
-  {
-   "date": "2026-10-23",
-   "date_label": "Oct 23, 2026",
-   "since": "2026-10-22",
-   "since_label": "Oct 22, 2026",
-   "summary": {
-    "headline": "Natural gas prices in Europe rose to $25.49 per million BTU in September, up from $20.92 in August.",
-    "items": [
-     "<strong>Natural gas price, Europe</strong> moved from $20.92 (August 2026) to $25.49 per million BTU (September 2026).",
-     "<strong>Consumer Expectations Survey</strong> results for September 2026 were published by the ECB on October 23, 2026."
-    ]
-   },
-   "data": [
-    {
-     "id": "natural_gas_price_europe",
-     "name": "Natural gas price, Europe",
-     "from": "$17.93 per million BTU",
-     "from_period": "Jul 2026",
-     "to": "$25.49 per million BTU",
-     "to_period": "Sep 2026"
-    }
-   ],
-   "market": [],
-   "fed": [
-    {
-     "title": "ECB Consumer Expectations Survey results – September 2026",
-     "date": "2026-10-23",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261023~a3d201c97c.en.html"
-    }
-   ],
-   "verdict": null,
-   "ai_written": true
   }
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [],
+  "ai_errors": [
+   "Gemini stream error: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
+  ],
   "sources_read": [
+   {
+    "title": "Frank Elderson: Interview with Milano Finanza",
+    "date": "2026-12-10",
+    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
+   },
+   {
+    "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+    "date": "2026-12-09",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
+   },
    {
     "title": "Philip R. Lane: Interview with Le Monde",
     "date": "2026-12-08",
@@ -2933,16 +2953,6 @@
     "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
     "date": "2026-12-02",
     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html"
-   },
-   {
-    "title": "Philip R. Lane: Interview with Die Zeit",
-    "date": "2026-12-02",
-    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html"
-   },
-   {
-    "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-    "date": "2026-12-02",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
    }
   ],
   "coverage": {

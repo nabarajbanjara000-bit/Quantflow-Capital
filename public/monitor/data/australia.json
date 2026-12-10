@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "australia",
- "asof_date": "2026-12-08",
- "asof_label": "Dec 8, 2026",
- "generated_at": "2026-12-09T03:53:16.893Z",
- "data_updated_at": "2026-12-09T03:53:16.893Z",
- "narrative_updated_at": "2026-12-05T01:12:20.114Z",
- "narrative_stale": true,
+ "asof_date": "2026-12-10",
+ "asof_label": "Dec 10, 2026",
+ "generated_at": "2026-12-10T07:46:23.988Z",
+ "data_updated_at": "2026-12-10T07:46:23.988Z",
+ "narrative_updated_at": "2026-12-10T07:46:23.988Z",
+ "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "australia",
@@ -23,30 +23,30 @@
  },
  "meeting": {
   "next": {
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "label": "Monday–Tuesday, December 7–8, 2026",
-   "decision_label": "Tuesday, Dec 8, 2:30 p.m. Australian Eastern Daylight Time (Sydney), when the RBA publishes its statement. That is 03:30 GMT on Dec 8, or 10:30 p.m. U.S. Eastern Time on Monday, Dec 7. The Governor then holds a media conference.",
-   "time_label": "2:30 p.m. Australian Eastern Daylight Time (Sydney), when the RBA publishes its statement. That is 03:30 GMT on Dec 8, or 10:30 p.m. U.S. Eastern Time on Monday, Dec 7. The Governor then holds a media conference."
-  },
-  "after": {
    "start": "2027-02-08",
    "end": "2027-02-09",
    "label": "Monday–Tuesday, February 8–9, 2027, together with a new Statement on Monetary Policy (the RBA’s full forecast, published four times a year)",
    "decision_label": "Tuesday, Feb 9, 2:30 p.m. Australian Eastern Daylight Time (Sydney), when the RBA publishes its statement. That is 03:30 GMT on Feb 9, or 10:30 p.m. U.S. Eastern Time on Monday, Feb 8. The Governor then holds a media conference.",
    "time_label": "2:30 p.m. Australian Eastern Daylight Time (Sydney), when the RBA publishes its statement. That is 03:30 GMT on Feb 9, or 10:30 p.m. U.S. Eastern Time on Monday, Feb 8. The Governor then holds a media conference."
   },
+  "after": {
+   "start": "2027-03-22",
+   "end": "2027-03-23",
+   "label": "Monday–Tuesday, March 22–23, 2027",
+   "decision_label": "Tuesday, Mar 23, 2:30 p.m. Australian Eastern Daylight Time (Sydney), when the RBA publishes its statement. That is 03:30 GMT on Mar 23, or 11:30 p.m. U.S. Eastern Time on Monday, Mar 22. The Governor then holds a media conference.",
+   "time_label": "2:30 p.m. Australian Eastern Daylight Time (Sydney), when the RBA publishes its statement. That is 03:30 GMT on Mar 23, or 11:30 p.m. U.S. Eastern Time on Monday, Mar 22. The Governor then holds a media conference."
+  },
   "calendar_url": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html",
   "calendar_label": "Official RBA meeting schedule",
   "who": "The Reserve Bank of Australia (“the RBA”), Australia’s central bank. Since 2025 its rate decisions are made by a nine-member Monetary Policy Board, chaired by Governor Michele Bullock. Members vote. The RBA publishes how many voted each way, but not who voted which way (an “unattributed” vote).",
-  "days_to_decision": 0
+  "days_to_decision": 61
  },
  "kpis": [
   {
    "label": "RBA cash rate",
    "value": "4.85%",
    "note": "",
-   "period": "Dec 8, 2026",
+   "period": "Dec 9, 2026",
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html"
   },
@@ -593,12 +593,12 @@
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html",
    "value": "4.85%",
-   "period": "Dec 8, 2026",
-   "released": "Detected Dec 8, 2026",
+   "period": "Dec 9, 2026",
+   "released": "Detected Dec 10, 2026",
    "previous": "4.60% (Nov 3, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-09",
    "raw": {
     "v": 4.85
    },
@@ -695,15 +695,15 @@
    "name": "Australian dollar",
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
-   "value": "US$0.6561",
-   "period": "Dec 8, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "US$0.6578 (Dec 7, 2026)",
+   "value": "US$0.6591",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "US$0.6593 (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-10",
    "raw": {
-    "v": 0.6561
+    "v": 0.6591
    },
    "estimate": false,
    "note": "AUD/USD only (the snapshot also quotes the trade-weighted index)"
@@ -727,15 +727,15 @@
    "name": "Oil price (Brent)",
    "source": "U.S. EIA via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "value": "$98.28 a barrel",
-   "period": "Dec 1, 2026",
-   "released": "Dec 2, 2026",
-   "previous": "$99.13 (Nov 30, 2026)",
+   "value": "$101.36 a barrel",
+   "period": "Dec 8, 2026",
+   "released": "Dec 10, 2026",
+   "previous": "$95.19 (Dec 7, 2026)",
    "tag": "secondary",
    "manual": false,
-   "latest_date": "2026-12-01",
+   "latest_date": "2026-12-08",
    "raw": {
-    "v": 98.28
+    "v": 101.36
    },
    "estimate": false
   },
@@ -759,12 +759,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.00%",
-   "period": "Dec 8, 2026",
-   "released": "Dec 8, 2026",
-   "previous": "4.00% (Dec 7, 2026)",
+   "period": "Dec 9, 2026",
+   "released": "Dec 10, 2026",
+   "previous": "4.00% (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-09",
    "raw": {
     "v": 4
    },
@@ -808,7 +808,7 @@
    "weekly": false,
    "time": "11:30 a.m.",
    "url": "https://www.abs.gov.au/release-calendar/future-releases/202612",
-   "timing": "after"
+   "timing": "before"
   },
   {
    "id": "minutes_of_the_dec_7_8_meeting",
@@ -820,7 +820,7 @@
    "weekly": false,
    "time": "11:30 a.m.",
    "url": "https://www.rba.gov.au/schedules-events/",
-   "timing": "after"
+   "timing": "before"
   },
   {
    "id": "consumer_price_index_3",
@@ -832,14 +832,15 @@
    "weekly": false,
    "time": "11:30 a.m.",
    "url": "https://www.abs.gov.au/release-calendar/future-releases/202701",
-   "timing": "after"
+   "timing": "before"
   }
  ],
  "narrative": {
   "what_changed": {
    "headline": "Here is what is new since the last update.",
    "items": [
-    "New official item: <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-34.html\" target=\"_blank\" rel=\"noopener noreferrer\">Review of Payments System Regulation – Issues Prioritisation Paper</a> (2026-12-09)."
+    "New official item: <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-35.html\" target=\"_blank\" rel=\"noopener noreferrer\">Appointments to the Payments System Board</a> (2026-12-10).",
+    "Market data: Brent oil price increased from $98.28 a barrel on Dec 1 to $101.36 a barrel on Dec 8."
    ]
   },
   "verdict": {
@@ -857,9 +858,9 @@
     "cut": "Cut (down)"
    },
    "confidence": "Medium",
-   "confidence_note": "“Medium” means that although October inflation jumped significantly to 4.9%, the RBA is still widely expected to pause at the December 7–8 meeting to digest these figures after November's rate rise.",
-   "short_version": "Following November's rate hike to 4.85%, the RBA faces renewed pressure after October consumer price inflation jumped to 4.9% and trimmed mean inflation rose to 3.8%. Even with these strong price readings, the central bank is still expected to hold rates steady at its upcoming December 7–8 meeting.",
-   "card_why": "October CPI jumped to 4.9%, keeping rate-rise risks alive, but a December hold remains most likely.",
+   "confidence_note": "“Medium” means that although October inflation jumped significantly to 4.9%, the RBA is pausing to digest incoming economic figures after November's rate rise.",
+   "short_version": "Following November's rate hike to 4.85%, the RBA faces renewed pressure after October consumer price inflation jumped to 4.9% and trimmed mean inflation rose to 3.8%. Even with these strong price readings, the central bank is expected to hold rates steady while assessing prior policy tightening.",
+   "card_why": "October CPI jumped to 4.9%, keeping rate-rise risks alive, but a steady hold remains most likely.",
    "last_move": "Raised 0.25 pts on Nov 3, 2026 (6–3 vote)"
   },
   "why_steps": [
@@ -873,10 +874,10 @@
    },
    {
     "title": "The RBA raised rates to 4.85% in November",
-    "html": "The RBA raised its rate in <strong>February</strong> (to 3.85%), <strong>March</strong> (4.10%), <strong>May</strong> (4.35%), <strong>September</strong> (4.60%), and most recently on <strong>November 3</strong> (to <strong>4.85%</strong>). The November decision was decided by a <strong>6–3 majority</strong>, with three members voting to leave the rate unchanged at 4.60% (<a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-30.html\" target=\"_blank\" rel=\"noopener noreferrer\">RBA</a>).\n\nThe RBA stated that inflation remains elevated and broadly based, with updated staff forecasts revised materially higher. Inflation is now forecast to remain elevated through much of 2027 and is not expected to reach the top of the 2–3% target range until late 2027. There is one meeting left this year: <strong>December 7–8</strong>."
+    "html": "The RBA raised its rate in <strong>February</strong> (to 3.85%), <strong>March</strong> (4.10%), <strong>May</strong> (4.35%), <strong>September</strong> (4.60%), and most recently on <strong>November 3</strong> (to <strong>4.85%</strong>). The November decision was decided by a <strong>6–3 majority</strong>, with three members voting to leave the rate unchanged at 4.60% (<a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-30.html\" target=\"_blank\" rel=\"noopener noreferrer\">RBA</a>).\n\nThe RBA stated that inflation remains elevated and broadly based, with updated staff forecasts revised materially higher. Inflation is now forecast to remain elevated through much of 2027 and is not expected to reach the top of the 2–3% target range until late 2027."
    },
    {
-    "title": "Reasons the RBA will likely pause in December",
+    "title": "Reasons the RBA will likely pause",
     "html": "<ul><li><strong>It just moved.</strong> The RBA delivered a 25-basis-point rate rise on November 3, taking the cash rate to 4.85%. The brake takes months to fully work through household mortgages and business borrowing.</li><li><strong>New forecasts are in place.</strong> The RBA published its updated Statement on Monetary Policy on November 3, giving the board a comprehensive view of upgraded inflation paths and slowing economic growth.</li><li><strong>Jobs are softening.</strong> Unemployment stood at <strong>4.9%</strong> in October (<a href=\"https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release\" target=\"_blank\" rel=\"noopener noreferrer\">ABS</a>), and employment fell by 43,531 during the month.</li><li><strong>Households are feeling the squeeze.</strong> Monthly household spending indicators and cooling housing markets show monetary policy is biting.</li></ul>"
    },
    {
@@ -893,7 +894,7 @@
       "Inflation forecast not reaching target band until late 2027",
       "Domestic capacity pressures tighter than previously thought"
      ],
-     "right_title": "Pulls toward Hold in December",
+     "right_title": "Pulls toward Hold now",
      "right": [
       "RBA just raised rates to 4.85% on November 3",
       "Unemployment at 4.9% with employment falling in October",
@@ -904,8 +905,8 @@
     "html": "While October inflation figures surprised notably on the high side—with headline CPI hitting 4.9%—the RBA only just raised rates to 4.85% in November. The board is expected to weigh these price pressures carefully while giving prior tightening time to work through the economy. That is why our probabilities stand at <strong>65% Hold</strong>, <strong>30% Raise</strong> and <strong>5% Cut</strong>."
    },
    {
-    "title": "The decision ahead on December 7–8",
-    "html": "On <strong>Tuesday, December 8 at 2:30 p.m. AEDT</strong>, the RBA will announce its final interest rate decision of 2026. Following October's higher inflation report, attention turns to whether the board views the latest price spike as transient or reason for another immediate rate hike."
+    "title": "The decision ahead on February 8–9, 2027",
+    "html": "On <strong>Tuesday, February 9, 2027 at 2:30 p.m. AEDT</strong>, the RBA will announce its next interest rate decision alongside its updated Statement on Monetary Policy. Attention turns to whether incoming inflation and employment data will prompt further tightening or validate a continued pause."
    }
   ],
   "timeline": [
@@ -1051,7 +1052,22 @@
       "url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html"
      }
     ],
-    "because": "incoming October data showed inflation accelerating further to 4.9%, testing the RBA's resolve ahead of December."
+    "because": "incoming October data showed inflation accelerating further to 4.9%, testing the RBA's resolve."
+   },
+   {
+    "date_label": "December 10, 2026",
+    "title": "Where we are now",
+    "kind": "now",
+    "what": "The cash rate target stands at <strong>4.85%</strong> following the November increase. October headline CPI stands at 4.9% and trimmed mean at 3.8%.",
+    "why": "The RBA is assessing incoming data and maintaining a restrictive policy stance to bring inflation back to target over time.",
+    "people": "Borrowers face high monthly repayments, while savers continue to earn higher returns on term deposits and savings accounts.",
+    "sources": [
+     {
+      "label": "RBA cash rate target",
+      "url": "https://www.rba.gov.au/statistics/cash-rate.html"
+     }
+    ],
+    "because": "attention shifts toward the February 2027 meeting and upcoming Q4 inflation reports."
    }
   ],
   "choices": [
@@ -1059,7 +1075,7 @@
     "option": "hold",
     "rank_label": "Most likely",
     "title": "Hold: keep the cash rate at 4.85%",
-    "meaning": "the RBA keeps its foot where it is on the brake while assessing the impact of November's rate rise and reviewing incoming economic data ahead of December.",
+    "meaning": "the RBA keeps its foot where it is on the brake while assessing the impact of November's rate rise and reviewing incoming economic data.",
     "for": [
      "<strong>The November rise needs time.</strong> It has only just been delivered, taking the cash rate to 4.85%.",
      "<strong>Unemployment is rising.</strong> 4.9% in October, with employment falling by 43,531.",
@@ -1078,7 +1094,7 @@
     "option": "raise",
     "rank_label": "Close second",
     "title": "Raise: up 0.25 points, to 5.10%",
-    "meaning": "the RBA presses the brake further in December if October's inflation jump convinces the board that higher rates are urgently needed.",
+    "meaning": "the RBA presses the brake further if October's inflation jump convinces the board that higher rates are urgently needed.",
     "for": [
      "<strong>Accelerating inflation.</strong> October CPI jumped to 4.9% and trimmed mean rose to 3.8%.",
      "<strong>Energy shock.</strong> Automotive fuel prices surged 32.5% and electricity rose 25.2%.",
@@ -1110,7 +1126,7 @@
   "change": {
    "lead": "Our 65% / 30% / 5% probability split reflects the tension between October's sharp inflation jump to 4.9% and the RBA's recent November rate hike to 4.85%.",
    "intro_title": "Why upcoming reports matter",
-   "intro": "The RBA reviews all available data before each decision. Reports released in November and December directly shape the upcoming verdict for the December meeting.",
+   "intro": "The RBA reviews all available data before each decision. Reports released in December and January directly shape the upcoming verdict for early 2027.",
    "reports": {
     "labour_force_3": {
      "why": "Tracks the latest unemployment rate and job creation.",
@@ -1127,7 +1143,7 @@
    },
    "other_title": "Other factors influencing our view",
    "other": [
-    "<strong>Oil and energy markets.</strong> Brent oil at $98.28 a barrel keeps pressure on transport and production costs.",
+    "<strong>Oil and energy markets.</strong> Brent oil at $101.36 a barrel keeps pressure on transport and production costs.",
     "<strong>Global central banks.</strong> The U.S. Federal Reserve rate at 4.00% and ECB deposit rate at 2.50% show global monetary policy remains restrictive.",
     "<strong>RBA board split.</strong> The 6–3 vote on November 3 shows differing views on how much further tightening may be needed."
    ]
@@ -1149,7 +1165,7 @@
     "look": "Unemployment rate (4.9%), employment change (−43,531), and participation rate (66.6%).",
     "why": "While employment dropped in October, the RBA notes that capacity pressures and underlying labour market tightness persist.",
     "change": "Unemployment rising toward 5% (red) or falling back solidly with strong job creation (green).",
-    "matters": "The softening job market provides the main reason for the RBA to consider pausing after November."
+    "matters": "The softening job market provides the main reason for the RBA to consider pausing."
    },
    {
     "area": "Growth",
@@ -1164,7 +1180,7 @@
     "area": "Money markets",
     "grade": "amber",
     "one": "Borrowing costs remain elevated following the November rate hike and firm bond yields.",
-    "look": "10-year government bond rate (4.92%), 2-year government bond rate (4.67%), and the Australian dollar (US$0.6604).",
+    "look": "10-year government bond rate (4.92%), 2-year government bond rate (4.67%), and the Australian dollar (US$0.6591).",
     "why": "Financial conditions are restrictive, helping to cool demand even without immediate additional central bank action.",
     "change": "A disorderly surge in yields or sharp currency depreciation moving conditions to red.",
     "matters": "Higher market rates reinforce monetary policy tightening."
@@ -1361,7 +1377,7 @@
     "now_label": "Steady",
     "now_tone": "mixed",
     "what": "exchange rate of the Australian dollar against the U.S. dollar.",
-    "why": "stands at US$0.6604 on December 4, helping moderate import price pressures."
+    "why": "stands at US$0.6591 on Dec 10, helping moderate import price pressures."
    },
    "mortgage_payments_vs_income": {
     "now_label": "Squeezing",
@@ -1373,7 +1389,7 @@
     "now_label": "Very high",
     "now_tone": "bad",
     "what": "world benchmark price of crude oil.",
-    "why": "stands at $98.28 a barrel on December 1, significantly above RBA forecast assumptions."
+    "why": "stands at $101.36 a barrel on Dec 8, significantly above RBA forecast assumptions."
    },
    "rba_oil_assumption_august": {
     "now_label": "Far too low",
@@ -1401,6 +1417,23 @@
    }
   },
   "said": [
+   {
+    "n": "Appointments to the Payments System Board",
+    "v": "New appointments announced",
+    "p": "Dec 2026 release",
+    "r": "2026-12-10",
+    "pv": "Nov 3 statement",
+    "s": "Reserve Bank of Australia",
+    "u": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
+    "now": [
+     "now-info",
+     "Governance update"
+    ],
+    "w": [
+     "What it said: The RBA welcomed the appointment of Christine Holman and reappointment of Scott Farrell to the Payments System Board.",
+     "Why it matters: ensures ongoing governance and oversight of financial markets infrastructure."
+    ]
+   },
    {
     "n": "November 3 statement",
     "v": "Raised to 4.85% (6–3 vote)",
@@ -1505,7 +1538,7 @@
    }
   ],
   "gaps": [
-   "<strong>Market odds specifically for December.</strong> Official market pricing reflects expectations out to year-end and early 2027, but exact daily probabilities for the December meeting alone are estimated.",
+   "<strong>Market odds specifically for February 2027.</strong> Official market pricing reflects expectations out to early 2027, but exact daily probabilities for the February meeting alone are estimated.",
    "<strong>Daily government bond yields.</strong> Current 10-year (4.92%) and 2-year (4.67%) yields are drawn from secondary financial market data sources rather than direct RBA tables.",
    "<strong>Detailed survey breakdowns of inflation expectations.</strong> While the RBA notes short-term expectations remain elevated, detailed household and business survey datasets were not fully collected."
   ],
@@ -1620,7 +1653,7 @@
   "abbrev": "RBA",
   "rate": "4.85%",
   "last_move": "Raised 0.25 pts on Nov 3, 2026 (6–3 vote)",
-  "card_why": "October CPI jumped to 4.9%, keeping rate-rise risks alive, but a December hold remains most likely.",
+  "card_why": "October CPI jumped to 4.9%, keeping rate-rise risks alive, but a steady hold remains most likely.",
   "mini": {
    "prices": [
     "4.9%",
@@ -1636,7 +1669,7 @@
    ]
   },
   "rate_label": "Current RBA cash rate",
-  "time_label": "2:30 p.m. Australian Eastern Daylight Time (Sydney), when the RBA publishes its statement. That is 03:30 GMT on Dec 8, or 10:30 p.m. U.S. Eastern Time on Monday, Dec 7. The Governor then holds a media conference."
+  "time_label": "2:30 p.m. Australian Eastern Daylight Time (Sydney), when the RBA publishes its statement. That is 03:30 GMT on Feb 9, or 10:30 p.m. U.S. Eastern Time on Monday, Feb 8. The Governor then holds a media conference."
  },
  "live_series": [
   {
@@ -1753,6 +1786,40 @@
   "At its meeting today, the Board decided to increase the cash rate target by 25 basis points to 4.85 per cent. Inflation remains elevated and recent data indicate that it is broadly based."
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "date_label": "Dec 10, 2026",
+   "since": "2026-12-08",
+   "since_label": "Dec 8, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "New official item: <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-35.html\" target=\"_blank\" rel=\"noopener noreferrer\">Appointments to the Payments System Board</a> (2026-12-10).",
+     "Market data: Brent oil price increased from $98.28 a barrel on Dec 1 to $101.36 a barrel on Dec 8."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "oil_price_brent",
+     "name": "Oil price (Brent)",
+     "from": "$98.28 a barrel",
+     "from_period": "Dec 1, 2026",
+     "to": "$101.36 a barrel",
+     "to_period": "Dec 8, 2026",
+     "move": "3.1%"
+    }
+   ],
+   "fed": [
+    {
+     "title": "Appointments to the Payments System Board",
+     "date": "2026-12-10",
+     "url": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-08",
    "date_label": "Dec 8, 2026",
@@ -2560,14 +2627,12 @@
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [
-   "Expected ',' or '}' after property value in JSON at position 35136 (line 582 column 3)"
-  ],
+  "ai_errors": [],
   "sources_read": [
    {
-    "title": "Review of Payments System Regulation – Issues Prioritisation Paper",
-    "date": "2026-12-09",
-    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-34.html"
+    "title": "Appointments to the Payments System Board",
+    "date": "2026-12-10",
+    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html"
    },
    {
     "title": "Speech: Operational Risk and Financial Stability",

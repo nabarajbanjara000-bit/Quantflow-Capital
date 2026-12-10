@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "newzealand",
- "asof_date": "2026-12-08",
- "asof_label": "Dec 8, 2026",
- "generated_at": "2026-12-09T03:50:39.948Z",
- "data_updated_at": "2026-12-09T03:50:39.948Z",
- "narrative_updated_at": "2026-12-09T03:50:39.948Z",
+ "asof_date": "2026-12-10",
+ "asof_label": "Dec 10, 2026",
+ "generated_at": "2026-12-10T07:44:52.197Z",
+ "data_updated_at": "2026-12-10T07:44:52.197Z",
+ "narrative_updated_at": "2026-12-10T07:44:52.197Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -32,7 +32,8 @@
   "calendar_url": "https://www.rbnz.govt.nz/monetary-policy/about-monetary-policy/the-official-cash-rate",
   "calendar_label": "Official RBNZ OCR page with upcoming dates",
   "who": "The Reserve Bank of New Zealand (“the RBNZ”, often called “the Reserve Bank”), New Zealand’s central bank. Its interest rate decisions are made by the Monetary Policy Committee (MPC), chaired by Governor Anna Breman. The MPC tries to agree as a group (by “consensus”). When it cannot, it votes, and since May 2026 each member’s vote is published by name. From October 15 the Committee gains a seventh member, Rebecca Williams.",
-  "days_to_decision": 1
+  "days_to_decision": 1,
+  "calendar_stale": true
  },
  "kpis": [
   {
@@ -61,9 +62,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "4.71%",
+   "value": "4.67%",
    "note": "",
-   "period": "Dec 9, 2026",
+   "period": "Dec 10, 2026",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield"
   }
@@ -555,15 +556,15 @@
    "name": "90-day bank bill rate",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/3-month-bill-yield",
-   "value": "3.36%",
-   "period": "Dec 8, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "3.36% (Dec 7, 2026)",
+   "value": "3.35%",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "3.36% (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-10",
    "raw": {
-    "v": 3.36
+    "v": 3.35
    },
    "estimate": false
   },
@@ -573,15 +574,15 @@
    "name": "2-year government bond yield",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/2-year-note-yield",
-   "value": "3.91%",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "3.89% (Dec 8, 2026)",
+   "value": "3.89%",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "3.91% (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-10",
    "raw": {
-    "v": 3.913
+    "v": 3.89
    },
    "estimate": false
   },
@@ -591,15 +592,15 @@
    "name": "10-year government bond yield",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield",
-   "value": "4.71%",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "4.70% (Dec 8, 2026)",
+   "value": "4.67%",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "4.72% (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-10",
    "raw": {
-    "v": 4.714
+    "v": 4.669
    },
    "estimate": false
   },
@@ -661,15 +662,15 @@
    "name": "Brent crude oil",
    "source": "U.S. EIA via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "value": "$98.28 a barrel",
-   "period": "Dec 1, 2026",
-   "released": "Dec 2, 2026",
-   "previous": "$99.13 (Nov 30, 2026)",
+   "value": "$101.36 a barrel",
+   "period": "Dec 8, 2026",
+   "released": "Dec 10, 2026",
+   "previous": "$95.19 (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-01",
+   "latest_date": "2026-12-08",
    "raw": {
-    "v": 98.28
+    "v": 101.36
    },
    "estimate": false
   },
@@ -679,15 +680,15 @@
    "name": "WTI crude oil",
    "source": "U.S. EIA via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-   "value": "$86.72 a barrel",
-   "period": "Dec 1, 2026",
-   "released": "Dec 2, 2026",
-   "previous": "$82.77 (Nov 30, 2026)",
+   "value": "$84.21 a barrel",
+   "period": "Dec 8, 2026",
+   "released": "Dec 9, 2026",
+   "previous": "$83.58 (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-01",
+   "latest_date": "2026-12-08",
    "raw": {
-    "v": 86.72
+    "v": 84.21
    },
    "estimate": false
   },
@@ -711,12 +712,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.00%",
-   "period": "Dec 8, 2026",
-   "released": "Dec 8, 2026",
-   "previous": "4.00% (Dec 7, 2026)",
+   "period": "Dec 9, 2026",
+   "released": "Dec 9, 2026",
+   "previous": "4.00% (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-09",
    "raw": {
     "v": 4
    },
@@ -729,12 +730,12 @@
    "source": "ECB via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "2.50% (Dec 8, 2026)",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "2.50% (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-10",
    "raw": {
     "v": 2.5
    },
@@ -795,10 +796,10 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "The RBNZ raised the Official Cash Rate by 25 basis points to 3.00% in its December Monetary Policy Statement.",
+   "headline": "Brent crude oil ticked up to $101.36 a barrel following recent market updates, while other core indicators remain unchanged.",
    "items": [
-    "<strong>Official Cash Rate</strong> increased from 2.75% to 3.00% following the December 9 Monetary Policy Statement.",
-    "<strong>Verdict update:</strong> Our outlook shifts to reflect the newly delivered 0.25-point rate rise to 3.00%, with attention now turning to future guidance."
+    "<strong>Brent crude oil</strong> rose from $98.28 to $101.36 a barrel as energy markets adjusted.",
+    "<strong>Market indicators</strong> show minor day-to-day shifts in bond yields, with the 2-year yield at 3.89% and 10-year yield at 4.67%."
    ]
   },
   "verdict": {
@@ -836,11 +837,11 @@
    },
    {
     "title": "Reasons the RBNZ raised in December",
-    "html": "<ul><li><strong>Inflation is still above target.</strong> Q3 CPI came in at 3.7%, remaining above the 1%–3% target band.</li><li><strong>Import and energy cost pressures.</strong> Brent oil remains elevated at $98.28 a barrel and the trade-weighted index is 63.94, pushing up import costs.</li><li><strong>Global tightening.</strong> Other central banks are maintaining restrictive policy rates, with the U.S. Fed rate top at 4.00%.</li><li><strong>Economic resilience in parts.</strong> Goods exports rose 7.9% in October from a year earlier, and retail sales volumes rose 2.2% in Q3.</li></ul>"
+    "html": "<ul><li><strong>Inflation is still above target.</strong> Q3 CPI came in at 3.7%, remaining above the 1%–3% target band.</li><li><strong>Import and energy cost pressures.</strong> Brent oil remains elevated at $101.36 a barrel and the trade-weighted index is 63.94, pushing up import costs.</li><li><strong>Global tightening.</strong> Other central banks are maintaining restrictive policy rates, with the U.S. Fed rate top at 4.00%.</li><li><strong>Economic resilience in parts.</strong> Goods exports rose 7.9% in October from a year earlier, and retail sales volumes rose 2.2% in Q3.</li></ul>"
    },
    {
     "title": "Reasons the RBNZ might hold or pause next",
-    "html": "<ul><li><strong>Growth is sluggish.</strong> GDP grew only <strong>0.2%</strong> in the June quarter and household spending was flat (<a href=\"https://www.stats.govt.nz/information-releases/gross-domestic-product-june-2026-quarter/\" target=\"_blank\" rel=\"noopener noreferrer\">Stats NZ</a>).</li><li><strong>Unemployment has risen.</strong> Unemployment is at <strong>5.7%</strong>, showing spare capacity in the labor market.</li><li><strong>Bond markets are already tight.</strong> The 10-year government bond rate is 4.71%, which raises fixed mortgage and lending costs independently.</li><li><strong>The RBNZ has already tightened.</strong> Bringing the OCR to 3.00% provides a stronger brake against price pressures.</li></ul>"
+    "html": "<ul><li><strong>Growth is sluggish.</strong> GDP grew only <strong>0.2%</strong> in the June quarter and household spending was flat (<a href=\"https://www.stats.govt.nz/information-releases/gross-domestic-product-june-2026-quarter/\" target=\"_blank\" rel=\"noopener noreferrer\">Stats NZ</a>).</li><li><strong>Unemployment has risen.</strong> Unemployment is at <strong>5.7%</strong>, showing spare capacity in the labor market.</li><li><strong>Bond markets are already tight.</strong> The 10-year government bond rate is 4.67%, which raises fixed mortgage and lending costs independently.</li><li><strong>The RBNZ has already tightened.</strong> Bringing the OCR to 3.00% provides a stronger brake against price pressures.</li></ul>"
    },
    {
     "title": "Weighing both sides",
@@ -848,7 +849,7 @@
      "left_title": "Pulls toward Raise later",
      "left": [
       "Inflation at 3.7% is still above the 1%–3% band",
-      "Oil remains elevated at $98.28 a barrel",
+      "Oil remains elevated at $101.36 a barrel",
       "Weaker Kiwi dollar pushes up import costs",
       "Global monetary policy remains restrictive"
      ],
@@ -1015,12 +1016,12 @@
     "for": [
      "<strong>Recent tightening.</strong> The OCR was just raised to 3.00% in December.",
      "<strong>Weak growth and high unemployment.</strong> GDP grew only 0.2% and unemployment is 5.7%.",
-     "<strong>Bond markets did some of the work.</strong> The 10-year rate is 4.71%.",
+     "<strong>Bond markets did some of the work.</strong> The 10-year rate is 4.67%.",
      "<strong>Inflation is cooling from earlier peaks.</strong> Q3 CPI fell to 3.7%."
     ],
     "against": [
      "<strong>Inflation is still above target.</strong> 3.7% remains above the 1%–3% band.",
-     "<strong>Oil and the currency remain challenging.</strong> Brent is at $98.28 and the trade-weighted index is 63.94."
+     "<strong>Oil and the currency remain challenging.</strong> Brent is at $101.36 and the trade-weighted index is 63.94."
     ],
     "everyday": "floating loan and savings rates would stay about where they are for now.",
     "prob": 65
@@ -1032,7 +1033,7 @@
     "meaning": "the RBNZ presses the brake further to ensure inflation returns decisively to the 2% midpoint.",
     "for": [
      "<strong>Inflation remains above target.</strong> At 3.7%, headline inflation is still above the 1%–3% band.",
-     "<strong>Oil and currency pressures.</strong> Brent oil ($98.28) and a weaker Kiwi dollar (63.94 TWI) continue to push up import costs."
+     "<strong>Oil and currency pressures.</strong> Brent oil ($101.36) and a weaker Kiwi dollar (63.94 TWI) continue to push up import costs."
     ],
     "against": [
      "<strong>Fragile economic activity.</strong> GDP growth is weak (+0.2%) and unemployment is 5.7%.",
@@ -1073,7 +1074,7 @@
    },
    "other_title": "Other things that could move our view",
    "other": [
-    "<strong>Oil and the Middle East.</strong> Brent is at $98.28 a barrel. A sustained move back below US$85 would ease inflation fears.",
+    "<strong>Oil and the Middle East.</strong> Brent is at $101.36 a barrel. A sustained move back below US$85 would ease inflation fears.",
     "<strong>The Kiwi dollar.</strong> A further slide below US$0.55 would add to imported inflation.",
     "<strong>Final words from the RBNZ.</strong> Any speech or interview is a direct hint.",
     "<strong>Bond markets.</strong> If long rates fall back sharply, the argument for holding strengthens."
@@ -1115,7 +1116,7 @@
     "grade": "amber",
     "one": "Borrowing costs have jumped, and the Kiwi dollar is weak.",
     "look": "Wholesale interest rates and the NZ dollar.",
-    "why": "The 10-year government bond rate is 4.71%. The NZ dollar sits at US$0.5621, and the trade-weighted index is 63.94.",
+    "why": "The 10-year government bond rate is 4.67%. The NZ dollar sits at US$0.5621, and the trade-weighted index is 63.94.",
     "change": "A calmer currency and lower long rates → green.",
     "matters": "Higher market rates cool borrowing, supporting the RBNZ's tightening stance.",
     "change_label": "What would change it"
@@ -1276,19 +1277,19 @@
     "now_label": "Priced for stability",
     "now_tone": "mixed",
     "what": "three-month bank borrowing rate.",
-    "why": "at 3.36%."
+    "why": "at 3.35%."
    },
    "2_year_government_bond_yield": {
     "now_label": "Above OCR",
     "now_tone": "bad",
     "what": "government two-year borrowing cost.",
-    "why": "at 3.91%."
+    "why": "at 3.89%."
    },
    "10_year_government_bond_yield": {
     "now_label": "Near 5%",
     "now_tone": "bad",
     "what": "government ten-year borrowing cost.",
-    "why": "at 4.71%."
+    "why": "at 4.67%."
    },
    "market_odds_of_an_october_rise": {
     "now_label": "Balanced",
@@ -1318,13 +1319,13 @@
     "now_label": "High",
     "now_tone": "bad",
     "what": "world crude benchmark.",
-    "why": "at $98.28 a barrel."
+    "why": "at $101.36 a barrel."
    },
    "wti_crude_oil": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "US crude benchmark.",
-    "why": "at $86.72 a barrel."
+    "why": "at $84.21 a barrel."
    },
    "rbnz_oil_assumption": {
     "now_label": "Below market",
@@ -1358,6 +1359,23 @@
    }
   },
   "said": [
+   {
+    "n": "Assistant Governor appointments",
+    "v": "Reserve Bank confirms acting Assistant Governor appointments",
+    "p": "Bank leadership",
+    "r": "2026-12-09",
+    "pv": "Prior leadership structure",
+    "s": "Reserve Bank of New Zealand",
+    "u": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/reserve-bank-confirms-acting-assistant-governor-appointments",
+    "now": [
+     "now-info",
+     "Leadership update"
+    ],
+    "w": [
+     "What it said: The Reserve Bank of New Zealand – Te Pūtea Matua (RBNZ) has confirmed four acting Assistant Governor appointments, effective 21 December 2026.",
+     "Why it matters: highlights organizational continuity and leadership updates at the central bank."
+    ]
+   },
    {
     "n": "December 9 Monetary Policy Statement",
     "v": "OCR increased by 25 basis points to 3%",
@@ -1476,29 +1494,12 @@
      "What it said: “The Reserve Bank of New Zealand – Te Pūtea Matua has filed a charge against Westpac New Zealand Limited in the District Court.”",
      "Why it matters: highlights regulatory enforcement action regarding bank disclosure requirements."
     ]
-   },
-   {
-    "n": "October 27 Monetary Policy Review",
-    "v": "OCR held at 2.75%",
-    "p": "Oct 2026 decision",
-    "r": "2026-10-27",
-    "pv": "September: raised to 2.75%",
-    "s": "Reserve Bank of New Zealand",
-    "u": "https://www.rbnz.govt.nz/news-and-events/news/2026/10/ocr-held-at-2-75-percent",
-    "now": [
-     "now-info",
-     "Paused at 2.75%"
-    ],
-    "w": [
-     "What it said: Monetary Policy Review media release and the MPC’s Record of Meeting, which summarises the committee's discussions.",
-     "Why it matters: confirms the RBNZ kept the OCR on hold at 2.75% in October before tightening in December."
-    ]
    }
   ],
   "gaps": [
    "<strong>Full Stats NZ releases.</strong> For the Q3 CPI and other releases we could read only headline summaries; further details come from RBNZ and Treasury summaries. <em>Why it matters:</em> small details could differ from full official tables.",
    "<strong>Individual core inflation measures and household inflation expectations</strong> were not collected; we have only the RBNZ’s average and description.",
-   "<strong>How we gathered data:</strong> data were gathered via web search and direct page reads on December 8, 2026."
+   "<strong>How we gathered data:</strong> data were gathered via web search and direct page reads on December 10, 2026."
   ],
   "group_intros": {
    "prices": "These numbers tell us how fast things are getting more expensive in New Zealand. The RBNZ’s job is to keep yearly inflation between 1% and 3%, aiming for the 2% midpoint over the medium term. New Zealand measures consumer prices quarterly.",
@@ -1626,8 +1627,8 @@
     "Q3"
    ],
    "10-yr": [
-    "4.71%",
-    "Dec 9"
+    "4.67%",
+    "Dec 10"
    ]
   },
   "rate_label": "Current OCR",
@@ -1736,6 +1737,40 @@
   "New Zealand needs to establish a pathway to deliver the retail payments capabilities required by a modern economy."
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "date_label": "Dec 10, 2026",
+   "since": "2026-12-08",
+   "since_label": "Dec 8, 2026",
+   "summary": {
+    "headline": "Brent crude oil ticked up to $101.36 a barrel following recent market updates, while other core indicators remain unchanged.",
+    "items": [
+     "<strong>Brent crude oil</strong> rose from $98.28 to $101.36 a barrel as energy markets adjusted.",
+     "<strong>Market indicators</strong> show minor day-to-day shifts in bond yields, with the 2-year yield at 3.89% and 10-year yield at 4.67%."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "brent_crude_oil",
+     "name": "Brent crude oil",
+     "from": "$98.28 a barrel",
+     "from_period": "Dec 1, 2026",
+     "to": "$101.36 a barrel",
+     "to_period": "Dec 8, 2026",
+     "move": "3.1%"
+    }
+   ],
+   "fed": [
+    {
+     "title": "Reserve Bank confirms acting Assistant Governor appointments",
+     "date": "2026-12-09",
+     "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/reserve-bank-confirms-acting-assistant-governor-appointments"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-08",
    "date_label": "Dec 8, 2026",
@@ -2627,15 +2662,20 @@
  "qa": {
   "data_errors": [
    "nz_dollar_in_us_dollars: HTTP 400 for https://api.stlouisfed.org/fred/series/observations?series_id=DEXNZUS&api_key=***&file_type=json&sort_order=desc&limit=40",
+   "page https://www.rbnz.govt.nz/news-and-events/news/2026/12/reserve-bank-confirms-acting-assistant-governor-appointments: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/12/reserve-bank-confirms-acting-assistant-governor-appointments",
    "page https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent",
    "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/payments-system-modernisation-crucial-for-global-connection: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/payments-system-modernisation-crucial-for-global-connection",
    "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/new-rbnz-research-sheds-light-on-economic-impacts-of-drought: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/new-rbnz-research-sheds-light-on-economic-impacts-of-drought",
    "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-governor-outlines-inflation-outlook-amid-uneven-recovery: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-governor-outlines-inflation-outlook-amid-uneven-recovery",
-   "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/financial-system-remains-resilient-as-global-risks-increase: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/financial-system-remains-resilient-as-global-risks-increase",
-   "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-reverse-stress-test-demonstrates-resilience-of-insurers-and-improves-risk-management: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-reverse-stress-test-demonstrates-resilience-of-insurers-and-improves-risk-management"
+   "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/financial-system-remains-resilient-as-global-risks-increase: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/financial-system-remains-resilient-as-global-risks-increase"
   ],
   "ai_errors": [],
   "sources_read": [
+   {
+    "title": "Reserve Bank confirms acting Assistant Governor appointments",
+    "date": "2026-12-09",
+    "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/reserve-bank-confirms-acting-assistant-governor-appointments"
+   },
    {
     "title": "OCR increased by 25 basis points to 3%",
     "date": "2026-12-08",
@@ -2660,11 +2700,6 @@
     "title": "Financial system remains resilient as global risks increase",
     "date": "2026-11-16",
     "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/11/financial-system-remains-resilient-as-global-risks-increase"
-   },
-   {
-    "title": "RBNZ Reverse Stress Test demonstrates resilience of insurers and improves risk management",
-    "date": "2026-11-11",
-    "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-reverse-stress-test-demonstrates-resilience-of-insurers-and-improves-risk-management"
    }
   ],
   "coverage": {

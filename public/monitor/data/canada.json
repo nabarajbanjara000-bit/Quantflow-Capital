@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "canada",
- "asof_date": "2026-12-08",
- "asof_label": "Dec 8, 2026",
- "generated_at": "2026-12-09T03:49:12.159Z",
- "data_updated_at": "2026-12-09T03:49:12.159Z",
- "narrative_updated_at": "2026-12-09T03:49:12.159Z",
+ "asof_date": "2026-12-10",
+ "asof_label": "Dec 10, 2026",
+ "generated_at": "2026-12-10T07:43:13.227Z",
+ "data_updated_at": "2026-12-10T07:43:13.227Z",
+ "narrative_updated_at": "2026-12-10T07:43:13.226Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -24,29 +24,29 @@
  "meeting": {
   "next": {
    "start": null,
-   "end": "2026-12-09",
-   "label": "Wednesday, December 9, 2026",
-   "decision_label": "Wednesday, Dec 9, 9:45 a.m. Eastern Time (when the BoC publishes its press release)",
-   "time_label": "9:45 a.m. Eastern Time"
-  },
-  "after": {
-   "start": null,
    "end": "2027-01-27",
    "label": "Wednesday, January 27, 2027, together with a new Monetary Policy Report (the BoC’s full forecast, published four times a year)",
    "decision_label": "Wednesday, Jan 27, 9:45 a.m. Eastern Time (when the BoC publishes its press release)",
    "time_label": "9:45 a.m. Eastern Time"
   },
+  "after": {
+   "start": null,
+   "end": "2027-03-03",
+   "label": "Wednesday, March 3, 2027",
+   "decision_label": "Wednesday, Mar 3, 9:45 a.m. Eastern Time (when the BoC publishes its press release)",
+   "time_label": "9:45 a.m. Eastern Time"
+  },
   "calendar_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
   "calendar_label": "Official BoC announcement schedule",
   "who": "The Bank of Canada (“the BoC”), Canada’s central bank. Its decisions are made by a small group of senior officials called the Governing Council, led by Governor Tiff Macklem. It aims to agree as a group, so there is no published vote count like in the U.S.",
-  "days_to_decision": 1
+  "days_to_decision": 48
  },
  "kpis": [
   {
    "label": "Bank of Canada rate",
    "value": "2.50%",
    "note": "",
-   "period": "Dec 7, 2026",
+   "period": "Dec 8, 2026",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "3.75%",
+   "value": "3.71%",
    "note": "",
-   "period": "Dec 7, 2026",
+   "period": "Dec 8, 2026",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28"
   }
@@ -603,12 +603,12 @@
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
    "value": "2.50%",
-   "period": "Dec 7, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "2.50% (Dec 4, 2026)",
+   "period": "Dec 8, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "2.50% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
     "v": 2.5
    },
@@ -621,12 +621,12 @@
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/AVG.INTWO/json?recent=6",
    "value": "2.50%",
-   "period": "Dec 7, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "2.51% (Dec 4, 2026)",
+   "period": "Dec 8, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "2.50% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
     "v": 2.5
    },
@@ -638,15 +638,15 @@
    "name": "2-year Government of Canada bond",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
-   "value": "3.36%",
-   "period": "Dec 7, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "3.38% (Dec 4, 2026)",
+   "value": "3.35%",
+   "period": "Dec 8, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "3.36% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
-    "v": 3.36
+    "v": 3.35
    },
    "estimate": false
   },
@@ -656,15 +656,15 @@
    "name": "5-year Government of Canada bond",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
-   "value": "3.51%",
-   "period": "Dec 7, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "3.53% (Dec 4, 2026)",
+   "value": "3.48%",
+   "period": "Dec 8, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "3.51% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
-    "v": 3.51
+    "v": 3.48
    },
    "estimate": false
   },
@@ -674,15 +674,15 @@
    "name": "10-year Government of Canada bond",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
-   "value": "3.75%",
-   "period": "Dec 7, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "3.77% (Dec 4, 2026)",
+   "value": "3.71%",
+   "period": "Dec 8, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "3.75% (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "raw": {
-    "v": 3.75
+    "v": 3.71
    },
    "estimate": false
   },
@@ -692,15 +692,15 @@
    "name": "Canadian dollar (US$1 in C$)",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-08-25",
-   "value": "C$1.4256",
-   "period": "Dec 8, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "C$1.4239 (Dec 7, 2026)",
+   "value": "C$1.4288",
+   "period": "Dec 9, 2026",
+   "released": "Detected Dec 10, 2026",
+   "previous": "C$1.4256 (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-09",
    "raw": {
-    "v": 1.4256
+    "v": 1.4288
    },
    "estimate": false
   },
@@ -836,18 +836,19 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
+   "headline": "The Bank of Canada raised its policy rate by 25 basis points to 2¾% (2.50%) on December 9, and our verdict now looks ahead to January 27, 2027.",
    "items": [
+    "<strong>BoC policy rate</strong> moved: raised 25 basis points to 2.50% on December 9, 2026.",
     "<strong>Merchandise trade balance</strong> moved: now $4.5 billion (October), was $5.7 billion (September)."
    ]
   },
   "verdict": {
    "most_likely": "hold",
    "headline": "HOLD",
-   "sub": "<strong>Keep the interest rate where it is, at 2.50%.</strong> Even though employment bounced back in November, the BoC is expected to maintain its pause at the December 9 meeting while assessing inflation persistence and growth risks.",
+   "sub": "<strong>Keep the interest rate where it is, at 2.50%.</strong> Following the December 9 rate increase, the Bank of Canada is expected to pause at its January 27, 2027 meeting while evaluating inflation persistence and growth risks.",
    "probabilities": {
-    "hold": 75,
-    "raise": 20,
+    "hold": 70,
+    "raise": 25,
     "cut": 5
    },
    "labels": {
@@ -856,27 +857,27 @@
     "cut": "Cut (down)"
    },
    "confidence": "Medium",
-   "confidence_note": "“Medium” reflects a balanced outlook where a rebound in November employment is weighed against persistent inflation around 3% and lingering growth uncertainties.",
-   "short_version": "With the policy rate at 2.50% following the October increase, the Bank of Canada is widely expected to hold steady at its December 9 meeting. Although November job growth rebounded and unemployment ticked down to 6.4%, inflation remains near 3% and officials continue to evaluate incoming data before taking further steps.",
-   "card_why": "The BoC is expected to hold the rate at 2.50% at the December 9 meeting while monitoring inflation persistence and labor market trends.",
-   "last_move": "Raised 0.25 points to 2.50% on Oct 28, 2026"
+   "confidence_note": "“Medium” reflects a cautious pause as the BoC evaluates the impact of its December rate increase against lingering inflation near 3%.",
+   "short_version": "Following its decision to raise the policy rate to 2.50% on December 9, the Bank of Canada is widely expected to hold steady at its January 27, 2027 meeting. Officials continue to monitor inflation persistence and incoming economic data before considering further steps.",
+   "card_why": "The BoC is expected to hold the rate at 2.50% at the January 27 meeting while assessing inflation persistence and labor market trends.",
+   "last_move": "Raised 0.25 points to 2.50% on Dec 9, 2026"
   },
   "why_steps": [
    {
     "title": "The BoC has one main job, and one main tool",
-    "html": "The Bank of Canada’s main job is to keep prices steady. Its target is that things should cost about <strong>2% more each year</strong>, with a comfort zone of 1% to 3%. Unlike the U.S. Fed, it does not have a second official job about jobs, but it watches jobs closely because a weak job market usually pulls prices down later.\n\nIts main tool is its <strong>interest rate</strong> (officially the “overnight rate”), the cost of borrowing money between banks, which flows through to mortgages, car loans and savings accounts. Think of it like the pedals of a car. Raising the rate is pressing the <strong>brake</strong>: loans get more expensive, so people and companies borrow and spend less, and prices cool down. Cutting the rate is pressing the <strong>gas</strong>. Holding means keeping your foot where it is. Today the rate is <strong>2.50%</strong>, following the October 28 increase. The BoC thinks a “neutral” rate, one that neither brakes nor speeds up the economy, is somewhere between 2.25% and 3.25% (<a href=\"https://www.bankofcanada.ca/publications/mpr/mpr-2026-07-15/tariff-assumptions/\" target=\"_blank\" rel=\"noopener noreferrer\">July 2026 report</a>). So today’s rate sits comfortably within that neutral range."
+    "html": "The Bank of Canada’s main job is to keep prices steady. Its target is that things should cost about <strong>2% more each year</strong>, with a comfort zone of 1% to 3%. Unlike the U.S. Fed, it does not have a second official job about jobs, but it watches jobs closely because a weak job market usually pulls prices down later.\n\nIts main tool is its <strong>interest rate</strong> (officially the “overnight rate”), the cost of borrowing money between banks, which flows through to mortgages, car loans and savings accounts. Think of it like the pedals of a car. Raising the rate is pressing the <strong>brake</strong>: loans get more expensive, so people and companies borrow and spend less, and prices cool down. Cutting the rate is pressing the <strong>gas</strong>. Holding means keeping your foot where it is. Today the rate is <strong>2.50%</strong>, following the December 9 increase (<a href=\"https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>). The BoC thinks a “neutral” rate, one that neither brakes nor speeds up the economy, is somewhere between 2.25% and 3.25% (<a href=\"https://www.bankofcanada.ca/publications/mpr/mpr-2026-07-15/tariff-assumptions/\" target=\"_blank\" rel=\"noopener noreferrer\">July 2026 report</a>). So today’s rate sits comfortably within that neutral range."
    },
    {
     "title": "Prices look high, but it is mostly gasoline",
-    "html": "Consumer prices (the <strong>CPI</strong>, or Consumer Price Index from Statistics Canada) were <strong>3.1% higher</strong> in October than a year earlier, unchanged from September (<a href=\"https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.htm\" target=\"_blank\" rel=\"noopener noreferrer\">StatCan</a>). In simple terms: a basket of everyday things that cost $100 a year ago now costs about <strong>$103</strong>. The goal would be about $102. That puts Canada right at the top edge of the BoC’s 1%–3% comfort zone.\n\nIn its October Monetary Policy Report, the BoC noted that inflation has been higher than anticipated and is projected to remain around 3% through much of 2027 before returning close to 2% by the middle of 2028 (<a href=\"https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>). Gasoline is up <strong>30.9%</strong> in a year because of global energy shocks. Take gasoline out and prices are up only <strong>2.2%</strong>. The BoC’s two favourite “core” measures, which strip out the most jumpy prices, are at <strong>1.8% (CPI-trim)</strong> and <strong>2.0% (CPI-median)</strong>, right on target (<a href=\"https://www.bankofcanada.ca/rates/price-indexes/cpi/\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>)."
+    "html": "Consumer prices (the <strong>CPI</strong>, or Consumer Price Index from Statistics Canada) were <strong>3.1% higher</strong> in October than a year earlier (<a href=\"https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.htm\" target=\"_blank\" rel=\"noopener noreferrer\">StatCan</a>). In simple terms: a basket of everyday things that cost $100 a year ago now costs about <strong>$103</strong>. The goal would be about $102. That puts Canada right at the top edge of the BoC’s 1%–3% comfort zone.\n\nIn its October Monetary Policy Report, the BoC noted that inflation has been higher than anticipated and is projected to remain around 3% through much of 2027 before returning close to 2% by the middle of 2028 (<a href=\"https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>). Gasoline is up <strong>30.9%</strong> in a year because of global energy shocks. Take gasoline out and prices are up only <strong>2.2%</strong>. The BoC’s two favourite “core” measures, which strip out the most jumpy prices, are at <strong>1.8% (CPI-trim)</strong> and <strong>2.0% (CPI-median)</strong>, right on target (<a href=\"https://www.bankofcanada.ca/rates/price-indexes/cpi/\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>)."
    },
    {
     "title": "Expensive oil cuts both ways for Canada",
-    "html": "This is where Canada is different from the U.S. or Europe. Canada is a big <strong>oil producer and exporter</strong>. When oil is expensive, two things happen at once:\n\n<ul><li><strong>It hurts as a shopper.</strong> Families pay more at the pump and for heating, and trucking and flying cost more. That pushes the CPI up and leaves less money for other things.</li><li><strong>It helps as a seller.</strong> Oil companies, workers and governments in producing provinces earn more.</li><li><strong>An unusual twist: the loonie.</strong> Normally expensive oil lifts the Canadian dollar. This time one U.S. dollar went to about C$1.4256 (<a href=\"https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-12-01\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>), partly due to interest rate differences with the U.S. A weaker loonie makes imported goods dearer, adding to inflation risk.</li></ul>"
+    "html": "This is where Canada is different from the U.S. or Europe. Canada is a big <strong>oil producer and exporter</strong>. When oil is expensive, two things happen at once:\n\n<ul><li><strong>It hurts as a shopper.</strong> Families pay more at the pump and for heating, and trucking and flying cost more. That pushes the CPI up and leaves less money for other things.</li><li><strong>It helps as a seller.</strong> Oil companies, workers and governments in producing provinces earn more.</li><li><strong>An unusual twist: the loonie.</strong> Normally expensive oil lifts the Canadian dollar. This time one U.S. dollar went to about C$1.4288 (<a href=\"https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-12-01\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>), partly due to interest rate differences with the U.S. A weaker loonie makes imported goods dearer, adding to inflation risk.</li></ul>"
    },
    {
-    "title": "Jobs bounce back in November, while tariffs remain a factor",
-    "html": "Canada added <strong>23,900 jobs in November</strong>, helping push the unemployment rate down to <strong>6.4%</strong>. Average hourly wages rose <strong>2.4%</strong> from a year earlier, while the participation rate stood at 64.7% and the employment rate held at 60.5% (<a href=\"https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm\" target=\"_blank\" rel=\"noopener noreferrer\">StatCan</a>).\n\nEven with the November labor market bounce, new U.S. tariffs covering about 5% of Canada’s goods exports to the U.S. continue to create uncertainty. Officials want to ensure that growth remains resilient against external headwinds without letting inflation expectations drift."
+    "title": "Jobs rebound and framework renewal anchor policy",
+    "html": "Canada added <strong>23,900 jobs in November</strong>, helping push the unemployment rate down to <strong>6.4%</strong>. Average hourly wages rose <strong>2.4%</strong> from a year earlier, while the participation rate stood at 64.7% and the employment rate held at 60.5% (<a href=\"https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm\" target=\"_blank\" rel=\"noopener noreferrer\">StatCan</a>).\n\nMeanwhile, the Government of Canada and the Bank of Canada concluded their five-year review, renewing the monetary policy framework to keep the 2% inflation target as a trusted anchor through December 2031 (<a href=\"https://www.bankofcanada.ca/2026/11/joint-statement-of-the-government-of-canada-and-the-bank-of-canada-on-the-renewal-of-the-monetary-policy-framework-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>)."
    },
    {
     "title": "Weighing both sides",
@@ -884,7 +885,7 @@
      "left_title": "Pulls toward Raise now",
      "left": [
       "Headline inflation 3.1%, staying around 3% through 2027 (BoC forecast)",
-      "BoC raised rates in October to address upside risks",
+      "BoC raised rates in December to address upside risks",
       "Firms expect 3%–3.5% inflation (BoC survey)",
       "Weaker loonie and global rate differences"
      ],
@@ -896,15 +897,15 @@
       "BoC expects to pause and assess impact"
      ]
     },
-    "html": "Having delivered a 25 basis point hike in October to 2.50%, the BoC has pressed the brake to ensure energy-driven price pressures do not become permanent. Although November employment rebounded with 23,900 new jobs and an unemployment rate of 6.4%, incoming inflation projections and tariff uncertainties mean further immediate hikes are unlikely ahead of the December 9 decision. That is why we estimate a <strong>75% Hold</strong>, <strong>20% Raise</strong>, and <strong>5% Cut</strong> for the December meeting."
+    "html": "Having delivered a 25 basis point hike in December to 2.50%, the BoC has pressed the brake to ensure energy-driven price pressures do not become permanent. Although November employment rebounded with 23,900 new jobs and an unemployment rate of 6.4%, incoming inflation projections and tariff uncertainties mean further immediate hikes are unlikely ahead of the January 27 decision. That is why we estimate a <strong>70% Hold</strong>, <strong>25% Raise</strong>, and <strong>5% Cut</strong> for the January meeting."
    },
    {
     "title": "What the BoC has been saying",
-    "html": "In recent speeches and releases, BoC officials emphasized that while the outlook for growth has improved, uncertainty remains elevated. Recent remarks highlight the challenges of communicating monetary policy paths when economic signals are mixed. The October rate hike reflects the central bank's determination to keep inflation expectations anchored while watching incoming labor market and trade data."
+    "html": "In recent statements and press conferences, BoC officials emphasized that inflation has been higher than anticipated and is projected to remain around 3% through much of 2027 before returning close to 2% by mid-2028. Governor Tiff Macklem noted that the December rate increase was necessary to keep inflation expectations anchored while monitoring incoming economic data."
    },
    {
-    "title": "The road to the December 9 decision",
-    "html": "On <strong>Wednesday, December 9</strong>, the BoC announces its final rate decision of the year. Incoming reports on retail trade, monthly GDP, and upcoming inflation figures will shape whether the Governing Council maintains the 2.50% rate or considers further adjustments."
+    "title": "The road to the January 27 decision",
+    "html": "On <strong>Wednesday, January 27, 2027</strong>, the BoC announces its first rate decision of the new year, alongside a new Monetary Policy Report. Incoming reports on retail trade, monthly GDP, and upcoming inflation figures will shape whether the Governing Council maintains the 2.50% rate or considers further adjustments."
    }
   ],
   "timeline": [
@@ -1025,24 +1026,6 @@
     "because": "incoming data through September set the stage for autumn policy tightening."
    },
    {
-    "date_label": "September 14 – October 9, 2026",
-    "title": "Underlying inflation steady, but jobs contract",
-    "kind": "neutral",
-    "what": "Core inflation measures remained near 2% (CPI-trim 1.8%, CPI-median 1.9% in September), but employment fell sharply with <strong>68,300 jobs lost in September</strong> and unemployment rising to <strong>6.5%</strong>.",
-    "sources": [
-     {
-      "label": "CPI",
-      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260914/dq260914a-eng.htm"
-     },
-     {
-      "label": "Jobs",
-      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261009/dq261009a-eng.htm"
-     }
-    ],
-    "people": "Workers faced a weaker hiring environment alongside rising living costs.",
-    "because": "conflicting signals between sticky inflation and weak jobs created a delicate decision for October."
-   },
-   {
     "date_label": "October 28, 2026",
     "title": "BoC raises the policy rate by 25 basis points to 2.50%",
     "kind": "up",
@@ -1059,22 +1042,37 @@
       "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/"
      }
     ],
-    "because": "with the rate now at 2.50%, the BoC enters a pause phase to evaluate incoming data ahead of December."
+    "because": "with the rate now at 2.50%, the BoC evaluated incoming data ahead of December."
    },
    {
-    "date_label": "October 28 – December 9, 2026",
-    "title": "Assessing the new rate path ahead of December",
+    "date_label": "December 9, 2026",
+    "title": "BoC raises the policy rate by 25 basis points to 2¾%",
+    "kind": "up",
+    "what": "The Bank of Canada raised its policy interest rate by 25 basis points to <strong>2.50%</strong> (2¾%) to address persistent inflation pressures.",
+    "why": "Inflation has been higher than anticipated and is projected to remain around 3% through much of 2027.",
+    "people": "Borrowing costs on variable-rate loans and mortgages increased further.",
+    "sources": [
+     {
+      "label": "Statement",
+      "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+     }
+    ],
+    "because": "with the rate at 2.50%, the BoC enters a pause phase ahead of the January 2027 meeting."
+   },
+   {
+    "date_label": "December 10, 2026 – January 27, 2027",
+    "title": "Assessing the new rate path ahead of January",
     "kind": "now",
-    "what": "Following the October hike, the BoC is holding steady at 2.50% while monitoring employment, retail sales, and tariff impacts.",
-    "why": "The Governing Council wants to evaluate how the economy absorbs the October rate increase before considering further moves.",
+    "what": "Following the December hike, the BoC is holding steady at 2.50% while monitoring employment, retail sales, and tariff impacts.",
+    "why": "The Governing Council wants to evaluate how the economy absorbs the December rate increase before considering further moves.",
     "people": "Borrowers and savers adjust to the 2.50% benchmark rate.",
     "sources": [
      {
       "label": "Decision",
-      "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/"
+      "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
      }
     ],
-    "because": "incoming reports through November will determine whether a hold or another hike is warranted in December."
+    "because": "incoming reports through December and January will determine whether a hold or another hike is warranted."
    }
   ],
   "choices": [
@@ -1082,25 +1080,25 @@
     "option": "hold",
     "rank_label": "Most likely",
     "title": "Hold: keep the rate at 2.50%",
-    "meaning": "the BoC pauses after its October hike to assess economic conditions and the impact of higher borrowing costs.",
+    "meaning": "the BoC pauses after its December hike to assess economic conditions and the impact of higher borrowing costs.",
     "for": [
-     "<strong>Recent rate hike:</strong> The BoC already raised rates to 2.50% in October to address persistent inflation risks.",
+     "<strong>Recent rate hike:</strong> The BoC already raised rates to 2.50% in December to address persistent inflation risks.",
      "<strong>Core inflation on target:</strong> Core measures (CPI-trim 1.8%, CPI-median 2.0%) remain near the 2% goal.",
      "<strong>New U.S. tariffs:</strong> Trade pressures create growth uncertainty that counsels caution.",
-     "<strong>Steady policy approach:</strong> The central bank prefers to evaluate the full impact of its October adjustment."
+     "<strong>Steady policy approach:</strong> The central bank prefers to evaluate the full impact of its December adjustment."
     ],
     "against": [
-     "Headline inflation is projected to stay around 3% through much of 2027 according to the new MPR.",
+     "Headline inflation is projected to stay around 3% through much of 2027 according to the MPR.",
      "November employment rebounded (+23,900) and unemployment fell to 6.4%."
     ],
-    "everyday": "variable-rate mortgages, lines of credit, and savings rates would stay at their current levels following the October adjustment.",
-    "prob": 75
+    "everyday": "variable-rate mortgages, lines of credit, and savings rates would stay at their current levels following the December adjustment.",
+    "prob": 70
    },
    {
     "option": "raise",
     "rank_label": "Possible",
     "title": "Raise: up 0.25 points, to 2.75%",
-    "meaning": "the BoC tightens further if inflation proves stickier than expected through late 2026.",
+    "meaning": "the BoC tightens further if inflation proves stickier than expected through early 2027.",
     "for": [
      "Headline inflation remains elevated and is projected to linger near 3% through much of 2027.",
      "November employment rebounded strongly with 23,900 new jobs.",
@@ -1112,7 +1110,7 @@
      "New U.S. tariffs and ongoing trade uncertainties argue against aggressive tightening."
     ],
     "everyday": "variable-rate mortgage payments and borrowing costs would rise further, while savers would earn higher returns.",
-    "prob": 20
+    "prob": 25
    },
    {
     "option": "cut",
@@ -1121,7 +1119,7 @@
     "meaning": "the BoC reverses course to support growth if the economy experiences a severe downturn.",
     "for": [
      "Tariff escalation could severely impact Canadian exports.",
-     "Growth momentum remains subdued heading into late 2026."
+     "Growth momentum remains subdued heading into early 2027."
     ],
     "against": [
      "Inflation is projected to remain around 3% through much of 2027, making rate cuts inappropriate.",
@@ -1132,21 +1130,21 @@
    }
   ],
   "change": {
-   "lead": "Our 75% / 20% / 5% forecast for December is based on today's data. Incoming economic reports will determine whether the BoC maintains its pause or considers further adjustments.",
-   "intro_title": "Why upcoming data matters for December",
-   "intro": "Now that the November employment figures are complete, all eyes turn to incoming reports on trade, retail sales, and CPI to see how the economy is responding to the 2.50% rate.",
+   "lead": "Our 70% / 25% / 5% forecast for January is based on today's data. Incoming economic reports will determine whether the BoC maintains its pause or considers further adjustments.",
+   "intro_title": "Why upcoming data matters for January",
+   "intro": "Now that the December rate decision is complete, all eyes turn to incoming reports on November CPI, trade, and employment to see how the economy is responding to the 2.50% rate.",
    "reports": {
-    "building_permits": {
-     "why": "Provides a forward-looking gauge of construction intentions and housing sector health.",
-     "trigger": "Significant unexpected strength or weakness in permits could shift growth expectations ahead of December."
-    },
     "consumer_price_index_cpi_dec": {
      "why": "Provides the next crucial reading on whether headline inflation remains elevated near 3% or shows signs of easing.",
      "trigger": "An unexpected jump or drop in November CPI figures would directly challenge the current hold expectation."
     },
-    "retail_trade_nov": {
-     "why": "Measures consumer spending resilience following the October rate increase.",
-     "trigger": "Strong retail growth would suggest consumers are absorbing higher borrowing costs easily, while weak sales would point to slowing momentum."
+    "summary_of_deliberations_dec": {
+     "why": "Reveals the debates and voting context behind the December 9 rate increase.",
+     "trigger": "Hawkish or dovish surprises in the minutes could shift expectations for the January meeting."
+    },
+    "labour_force_survey_jan": {
+     "why": "Gives the first reading on employment trends for December.",
+     "trigger": "Strong job gains or unexpected job losses would alter the view on labor market slack ahead of January."
     }
    },
    "other_title": "Other things that could move our view",
@@ -1162,9 +1160,9 @@
     "grade": "amber",
     "one": "Inflation is 3.1% and projected to remain around 3% through much of 2027, though core measures remain near 2%.",
     "look": "Consumer prices (CPI, up 3.1%), BoC core measures (CPI-trim 1.8%, CPI-median 2.0%), and inflation forecasts in the October MPR.",
-    "why": "Headline inflation is at the top of the comfort zone, driven by energy costs, prompting the BoC to raise rates in October. However, underlying core inflation remains on target.",
+    "why": "Headline inflation is at the top of the comfort zone, driven by energy costs, prompting the BoC to raise rates in December. However, underlying core inflation remains on target.",
     "change": "Headline inflation declining toward 2% or core measures rising above target.",
-    "matters": "Inflation persistence was the primary driver of the October rate hike and remains key for future decisions."
+    "matters": "Inflation persistence was the primary driver of the December rate hike and remains key for future decisions."
    },
    {
     "area": "Jobs",
@@ -1180,14 +1178,14 @@
     "grade": "amber",
     "one": "A strong spring rebound was followed by summer stagnation and tariff uncertainty.",
     "look": "Real GDP growth (0.5% in Q3), monthly GDP (-0.3% in September), retail sales, and trade balance.",
-    "why": "Economic momentum paused over the summer, and new U.S. tariffs pose ongoing risks to growth heading into late 2026.",
+    "why": "Economic momentum paused over the summer, and new U.S. tariffs pose ongoing risks to growth heading into 2027.",
     "change": "Clear economic reacceleration → green; tariff-driven contraction → red.",
     "matters": "Growth uncertainty makes the BoC cautious about raising rates too aggressively."
    },
    {
     "area": "Money markets",
     "grade": "amber",
-    "one": "Market borrowing costs have adjusted to the October rate hike, and the loonie trades near C$1.4256.",
+    "one": "Market borrowing costs have adjusted to the December rate hike, and the loonie trades near C$1.4288.",
     "look": "Government of Canada bond yields, CORRA overnight lending rate (2.50%), and the exchange rate.",
     "why": "Financial markets have absorbed the BoC's move to 2.50%, and CORRA operates effectively near the target rate while the loonie remains soft.",
     "change": "Significant shifts in bond yields or exchange rates.",
@@ -1343,7 +1341,7 @@
     "now_label": "Raised",
     "now_tone": "bad",
     "what": "the BoC's target interest rate for overnight loans between banks.",
-    "why": "at 2.50% following the October 28 hike, it serves as the benchmark borrowing cost for the economy."
+    "why": "at 2.50% following the December 9 hike, it serves as the benchmark borrowing cost for the economy."
    },
    "corra_overnight_lending_rate": {
     "now_label": "On target",
@@ -1355,25 +1353,25 @@
     "now_label": "Pricing in rates",
     "now_tone": "mixed",
     "what": "government borrowing costs for a two-year term.",
-    "why": "at 3.36%, it reflects investor expectations for monetary policy."
+    "why": "at 3.35%, it reflects investor expectations for monetary policy."
    },
    "5_year_government_of_canada_bond": {
     "now_label": "Higher",
     "now_tone": "mixed",
     "what": "government borrowing costs for a five-year term.",
-    "why": "at 3.51%, it influences fixed mortgage rates for households."
+    "why": "at 3.48%, it influences fixed mortgage rates for households."
    },
    "10_year_government_of_canada_bond": {
     "now_label": "Up over the year",
     "now_tone": "bad",
     "what": "government borrowing costs for a ten-year term.",
-    "why": "at 3.75%, higher long-term yields help cool borrowing independently."
+    "why": "at 3.71%, higher long-term yields help cool borrowing independently."
    },
    "canadian_dollar_us_1_in_c": {
     "now_label": "Weaker loonie",
     "now_tone": "bad",
     "what": "the exchange rate between the Canadian dollar and the U.S. dollar.",
-    "why": "at C$1.4256, a softer loonie makes imported goods dearer, adding slight price pressure."
+    "why": "at C$1.4288, a softer loonie makes imported goods dearer, adding slight price pressure."
    },
    "market_forecasters_expected_boc_rate_p": {
     "now_label": "Stable path",
@@ -1419,6 +1417,23 @@
    }
   },
   "said": [
+   {
+    "n": "December 9 press release",
+    "v": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+    "p": "Dec 2026 decision",
+    "r": "2026-12-09",
+    "pv": "Governor's Challenge Finalists",
+    "s": "Bank of Canada",
+    "u": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+    "now": [
+     "now-info",
+     "Rate hike"
+    ],
+    "w": [
+     "What it said: Bank of Canada raises the policy rate by 25 basis points to 2¾%.",
+     "Why it matters: Explains the central bank's decision to tighten policy further in response to higher-than-anticipated inflation."
+    ]
+   },
    {
     "n": "Governor's Challenge Finalists",
     "v": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
@@ -1522,23 +1537,6 @@
     ]
    },
    {
-    "n": "Press Conference: Monetary Policy Report – October 2026",
-    "v": "MPR and press conference following rate hike",
-    "p": "Oct 2026 meeting",
-    "r": "2026-10-28",
-    "pv": "September press release",
-    "s": "Bank of Canada",
-    "u": "https://www.bankofcanada.ca/multimedia/press-conference-monetary-policy-report-october-2026/",
-    "now": [
-     "now-info",
-     "Rate decision"
-    ],
-    "w": [
-     "What it said: The Bank of Canada raised the policy rate by 25 basis points to 2½% and published its October Monetary Policy Report.",
-     "Why it matters: Sets out the updated official economic forecast showing inflation staying around 3% through much of 2027."
-    ]
-   },
-   {
     "n": "October 28 press release",
     "v": "Raised policy rate to 2½%",
     "p": "Oct 2026 decision",
@@ -1557,7 +1555,7 @@
    }
   ],
   "gaps": [
-   "<strong>Market-implied rate odds.</strong> Official market pricing for December meeting probabilities was not available; we rely on our qualitative assessment. <em>Why it matters:</em> exact market consensus pricing cannot be directly compared against our probability estimates.",
+   "<strong>Market-implied rate odds.</strong> Official market pricing for January meeting probabilities was not available; we rely on our qualitative assessment. <em>Why it matters:</em> exact market consensus pricing cannot be directly compared against our probability estimates.",
    "<strong>Manual snapshots and surveys.</strong> Several indicators (such as business expectations and neutral rate estimates) rely on periodic manual releases rather than daily feeds. <em>Why it matters:</em> these figures represent historical survey intervals rather than real-time data."
   ],
   "group_intros": {
@@ -1680,8 +1678,8 @@
   "bank": "Bank of Canada",
   "abbrev": "BoC",
   "rate": "2.50%",
-  "last_move": "Raised 0.25 points to 2.50% on Oct 28, 2026",
-  "card_why": "The BoC is expected to hold the rate at 2.50% at the December 9 meeting while monitoring inflation persistence and labor market trends.",
+  "last_move": "Raised 0.25 points to 2.50% on Dec 9, 2026",
+  "card_why": "The BoC is expected to hold the rate at 2.50% at the January 27 meeting while assessing inflation persistence and labor market trends.",
   "mini": {
    "prices": [
     "3.1%",
@@ -1692,8 +1690,8 @@
     "Nov"
    ],
    "10-yr": [
-    "3.75%",
-    "Dec 7"
+    "3.71%",
+    "Dec 8"
    ]
   },
   "rate_label": "Current BoC rate",
@@ -1798,6 +1796,38 @@
   "Inflation in Canada has been higher than anticipated and is projected to remain around 3% through much of 2027. It then returns close to 2% by the middle of 2028."
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "date_label": "Dec 10, 2026",
+   "since": "2026-12-08",
+   "since_label": "Dec 8, 2026",
+   "summary": {
+    "headline": "The Bank of Canada raised its policy rate by 25 basis points to 2¾% (2.50%) on December 9, and our verdict now looks ahead to January 27, 2027.",
+    "items": [
+     "<strong>BoC policy rate</strong> moved: raised 25 basis points to 2.50% on December 9, 2026.",
+     "<strong>Merchandise trade balance</strong> moved: now $4.5 billion (October), was $5.7 billion (September)."
+    ]
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+     "date": "2026-12-09",
+     "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+    },
+    {
+     "title": "Monetary Policy Decision Press Conference Opening Statement",
+     "date": "2026-12-09",
+     "url": "https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/"
+    }
+   ],
+   "verdict": {
+    "from_text": "HOLD (hold 75% / raise 20% / cut 5%)",
+    "to_text": "HOLD (hold 70% / raise 25% / cut 5%)"
+   },
+   "ai_written": true
+  },
   {
    "date": "2026-12-08",
    "date_label": "Dec 8, 2026",
@@ -3077,6 +3107,11 @@
   "ai_errors": [],
   "sources_read": [
    {
+    "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+    "date": "2026-12-09",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
     "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
     "date": "2026-12-01",
     "url": "https://www.bankofcanada.ca/2026/12/bank-canada-announces-finalists-twelfth-annual-governors-challenge/"
@@ -3102,6 +3137,11 @@
     "url": "https://www.bankofcanada.ca/multimedia/press-conference-policy-rate-announcement-december-2026/"
    },
    {
+    "title": "Monetary Policy Decision Press Conference Opening Statement",
+    "date": "2026-12-09",
+    "url": "https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/"
+   },
+   {
     "title": "Media Availability: Economic Club of Canada",
     "date": "2026-11-24",
     "url": "https://www.bankofcanada.ca/multimedia/media-availability-economic-club-of-canada/"
@@ -3120,11 +3160,6 @@
     "title": "Keeping inflation low and stable in an uncertain world",
     "date": "2026-11-24",
     "url": "https://www.bankofcanada.ca/2026/11/keeping-inflation-low-and-stable-in-an-uncertain-world/"
-   },
-   {
-    "title": "Speech: Edmonton Chamber of Commerce",
-    "date": "2026-11-18",
-    "url": "https://www.bankofcanada.ca/multimedia/speech-edmonton-chamber-of-commerce-2026-11-18/"
    }
   ],
   "coverage": {
