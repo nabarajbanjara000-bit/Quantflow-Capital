@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "australia",
- "asof_date": "2026-12-10",
- "asof_label": "Dec 10, 2026",
- "generated_at": "2026-12-10T07:46:23.988Z",
- "data_updated_at": "2026-12-10T07:46:23.988Z",
+ "asof_date": "2026-12-11",
+ "asof_label": "Dec 11, 2026",
+ "generated_at": "2026-12-11T09:21:02.609Z",
+ "data_updated_at": "2026-12-11T09:21:02.609Z",
  "narrative_updated_at": "2026-12-10T07:46:23.988Z",
- "narrative_stale": false,
+ "narrative_stale": true,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "australia",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html",
   "calendar_label": "Official RBA meeting schedule",
   "who": "The Reserve Bank of Australia (“the RBA”), Australia’s central bank. Since 2025 its rate decisions are made by a nine-member Monetary Policy Board, chaired by Governor Michele Bullock. Members vote. The RBA publishes how many voted each way, but not who voted which way (an “unattributed” vote).",
-  "days_to_decision": 61
+  "days_to_decision": 60
  },
  "kpis": [
   {
    "label": "RBA cash rate",
    "value": "4.85%",
    "note": "",
-   "period": "Dec 9, 2026",
+   "period": "Dec 10, 2026",
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "4.92%",
+   "value": "4.76%",
    "note": "",
-   "period": "Dec 2, 2026",
+   "period": "Dec 9, 2026",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/australia/government-bond-yield"
   }
@@ -593,12 +593,12 @@
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html",
    "value": "4.85%",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 10, 2026",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 11, 2026",
    "previous": "4.60% (Nov 3, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-10",
    "raw": {
     "v": 4.85
    },
@@ -623,15 +623,15 @@
    "name": "10-year government bond rate",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/australia/government-bond-yield",
-   "value": "4.92%",
-   "period": "Dec 2, 2026",
-   "released": "Detected Dec 4, 2026",
-   "previous": "4.86% (Dec 1, 2026)",
+   "value": "4.76%",
+   "period": "Dec 9, 2026",
+   "released": "Detected Dec 11, 2026",
+   "previous": "4.79% (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-09",
    "raw": {
-    "v": 4.917
+    "v": 4.762
    },
    "estimate": false
   },
@@ -641,15 +641,15 @@
    "name": "2-year government bond rate",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/australia/government-bond-yield",
-   "value": "4.67%",
-   "period": "Dec 2, 2026",
-   "released": "Detected Dec 4, 2026",
-   "previous": "4.63% (Dec 1, 2026)",
+   "value": "4.54%",
+   "period": "Dec 9, 2026",
+   "released": "Detected Dec 11, 2026",
+   "previous": "4.55% (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-09",
    "raw": {
-    "v": 4.668
+    "v": 4.545
    },
    "estimate": false
   },
@@ -695,15 +695,15 @@
    "name": "Australian dollar",
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
-   "value": "US$0.6591",
-   "period": "Dec 10, 2026",
-   "released": "Detected Dec 10, 2026",
-   "previous": "US$0.6593 (Dec 9, 2026)",
+   "value": "US$0.6494",
+   "period": "Dec 11, 2026",
+   "released": "Detected Dec 11, 2026",
+   "previous": "US$0.6591 (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-10",
+   "latest_date": "2026-12-11",
    "raw": {
-    "v": 0.6591
+    "v": 0.6494
    },
    "estimate": false,
    "note": "AUD/USD only (the snapshot also quotes the trade-weighted index)"
@@ -729,7 +729,7 @@
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "value": "$101.36 a barrel",
    "period": "Dec 8, 2026",
-   "released": "Dec 10, 2026",
+   "released": "Dec 9, 2026",
    "previous": "$95.19 (Dec 7, 2026)",
    "tag": "secondary",
    "manual": false,
@@ -760,7 +760,7 @@
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.00%",
    "period": "Dec 9, 2026",
-   "released": "Dec 10, 2026",
+   "released": "Dec 9, 2026",
    "previous": "4.00% (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
@@ -839,8 +839,8 @@
   "what_changed": {
    "headline": "Here is what is new since the last update.",
    "items": [
-    "New official item: <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-35.html\" target=\"_blank\" rel=\"noopener noreferrer\">Appointments to the Payments System Board</a> (2026-12-10).",
-    "Market data: Brent oil price increased from $98.28 a barrel on Dec 1 to $101.36 a barrel on Dec 8."
+    "<strong>10-year government bond rate</strong> moved −0.16 pts: now 4.76%, was 4.92%.",
+    "<strong>2-year government bond rate</strong> moved −0.13 pts: now 4.54%, was 4.67%."
    ]
   },
   "verdict": {
@@ -1664,8 +1664,8 @@
     "Oct"
    ],
    "10-yr": [
-    "4.92%",
-    "Dec 2"
+    "4.76%",
+    "Dec 9"
    ]
   },
   "rate_label": "Current RBA cash rate",
@@ -1786,6 +1786,43 @@
   "At its meeting today, the Board decided to increase the cash rate target by 25 basis points to 4.85 per cent. Inflation remains elevated and recent data indicate that it is broadly based."
  ],
  "changelog": [
+  {
+   "date": "2026-12-11",
+   "date_label": "Dec 11, 2026",
+   "since": "2026-12-10",
+   "since_label": "Dec 10, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "<strong>10-year government bond rate</strong> moved −0.16 pts: now 4.76%, was 4.92%.",
+     "<strong>2-year government bond rate</strong> moved −0.13 pts: now 4.54%, was 4.67%."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "10_year_government_bond_rate",
+     "name": "10-year government bond rate",
+     "from": "4.92%",
+     "from_period": "Dec 2, 2026",
+     "to": "4.76%",
+     "to_period": "Dec 9, 2026",
+     "move": "−0.16 pts"
+    },
+    {
+     "id": "2_year_government_bond_rate",
+     "name": "2-year government bond rate",
+     "from": "4.67%",
+     "from_period": "Dec 2, 2026",
+     "to": "4.54%",
+     "to_period": "Dec 9, 2026",
+     "move": "−0.13 pts"
+    }
+   ],
+   "fed": [],
+   "verdict": null,
+   "ai_written": false
+  },
   {
    "date": "2026-12-10",
    "date_label": "Dec 10, 2026",
@@ -2627,7 +2664,9 @@
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [],
+  "ai_errors": [
+   "Gemini stream error: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
+  ],
   "sources_read": [
    {
     "title": "Appointments to the Payments System Board",
