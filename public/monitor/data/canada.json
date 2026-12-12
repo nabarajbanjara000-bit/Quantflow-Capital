@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "canada",
- "asof_date": "2026-12-11",
- "asof_label": "Dec 11, 2026",
- "generated_at": "2026-12-11T09:18:40.580Z",
- "data_updated_at": "2026-12-11T09:18:40.580Z",
+ "asof_date": "2026-12-12",
+ "asof_label": "Dec 12, 2026",
+ "generated_at": "2026-12-12T09:39:39.009Z",
+ "data_updated_at": "2026-12-12T09:39:39.009Z",
  "narrative_updated_at": "2026-12-10T07:43:13.226Z",
  "narrative_stale": true,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
   "calendar_label": "Official BoC announcement schedule",
   "who": "The Bank of Canada (“the BoC”), Canada’s central bank. Its decisions are made by a small group of senior officials called the Governing Council, led by Governor Tiff Macklem. It aims to agree as a group, so there is no published vote count like in the U.S.",
-  "days_to_decision": 47
+  "days_to_decision": 46
  },
  "kpis": [
   {
    "label": "Bank of Canada rate",
-   "value": "2.50%",
+   "value": "2.75%",
    "note": "",
-   "period": "Dec 9, 2026",
+   "period": "Dec 10, 2026",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "3.62%",
+   "value": "3.59%",
    "note": "",
-   "period": "Dec 9, 2026",
+   "period": "Dec 10, 2026",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28"
   }
@@ -571,18 +571,17 @@
    "name": "Building permits",
    "source": "Statistics Canada",
    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260916/dq260916a-eng.htm",
-   "value": "$12.9 billion",
-   "period": "Sep 2026",
-   "released": "Nov 12, 2026",
-   "previous": "$13.4 billion (Aug 2026)",
-   "tag": "old",
+   "value": "$13.6 billion",
+   "period": "Oct 2026",
+   "released": "Dec 11, 2026",
+   "previous": "$12.5 billion (Sep 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-09-01",
+   "latest_date": "2026-10-01",
    "raw": {
-    "v": 12.876924
+    "v": 13.607077
    },
-   "estimate": false,
-   "note": "Could not refresh today; showing last collected value."
+   "estimate": false
   },
   "boc_growth_forecast_for_2026": {
    "id": "boc_growth_forecast_for_2026",
@@ -603,15 +602,15 @@
    "name": "BoC policy rate (overnight rate target)",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
-   "value": "2.50%",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "2.50% (Dec 8, 2026)",
+   "value": "2.75%",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 12, 2026",
+   "previous": "2.50% (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-10",
    "raw": {
-    "v": 2.5
+    "v": 2.75
    },
    "estimate": false
   },
@@ -621,15 +620,15 @@
    "name": "CORRA (overnight lending rate)",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/AVG.INTWO/json?recent=6",
-   "value": "2.50%",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "2.50% (Dec 8, 2026)",
+   "value": "2.75%",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 12, 2026",
+   "previous": "2.50% (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-10",
    "raw": {
-    "v": 2.5
+    "v": 2.75
    },
    "estimate": false
   },
@@ -639,15 +638,15 @@
    "name": "2-year Government of Canada bond",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
-   "value": "3.23%",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "3.35% (Dec 8, 2026)",
+   "value": "3.19%",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 12, 2026",
+   "previous": "3.23% (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-10",
    "raw": {
-    "v": 3.23
+    "v": 3.19
    },
    "estimate": false
   },
@@ -657,15 +656,15 @@
    "name": "5-year Government of Canada bond",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
-   "value": "3.36%",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "3.48% (Dec 8, 2026)",
+   "value": "3.33%",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 12, 2026",
+   "previous": "3.36% (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-10",
    "raw": {
-    "v": 3.36
+    "v": 3.33
    },
    "estimate": false
   },
@@ -675,15 +674,15 @@
    "name": "10-year Government of Canada bond",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
-   "value": "3.62%",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "3.71% (Dec 8, 2026)",
+   "value": "3.59%",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 12, 2026",
+   "previous": "3.62% (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-10",
    "raw": {
-    "v": 3.62
+    "v": 3.59
    },
    "estimate": false
   },
@@ -693,15 +692,15 @@
    "name": "Canadian dollar (US$1 in C$)",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-08-25",
-   "value": "C$1.4378",
-   "period": "Dec 10, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "C$1.4288 (Dec 9, 2026)",
+   "value": "C$1.4371",
+   "period": "Dec 11, 2026",
+   "released": "Detected Dec 12, 2026",
+   "previous": "C$1.4378 (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-10",
+   "latest_date": "2026-12-11",
    "raw": {
-    "v": 1.4378
+    "v": 1.4371
    },
    "estimate": false
   },
@@ -839,11 +838,9 @@
   "what_changed": {
    "headline": "Here is what is new since the last update.",
    "items": [
-    "<strong>2-year Government of Canada bond</strong> moved −0.12 pts: now 3.23%, was 3.35%.",
-    "<strong>5-year Government of Canada bond</strong> moved −0.12 pts: now 3.36%, was 3.48%.",
-    "<strong>10-year Government of Canada bond</strong> moved −0.09 pts: now 3.62%, was 3.71%.",
-    "New official item: <a href=\"https://www.bankofcanada.ca/multimedia/media-availability-greater-vancouver-board-trade-2026-12-15/\" target=\"_blank\" rel=\"noopener noreferrer\">Media Availability: Greater Vancouver Board of Trade</a> (2026-12-15).",
-    "New official item: <a href=\"https://www.bankofcanada.ca/multimedia/speech-greater-vancouver-board-of-trade-2026-12-15/\" target=\"_blank\" rel=\"noopener noreferrer\">Speech: Greater Vancouver Board of Trade</a> (2026-12-15)."
+    "<strong>Building permits</strong>: now $13.6 billion, for Oct 2026. Before: $12.9 billion, for Sep 2026.",
+    "<strong>BoC policy rate (overnight rate target)</strong> moved +0.25 pts: now 2.75%, was 2.50%.",
+    "<strong>CORRA (overnight lending rate)</strong> moved +0.25 pts: now 2.75%, was 2.50%."
    ]
   },
   "verdict": {
@@ -1681,7 +1678,7 @@
   "country": "Canada",
   "bank": "Bank of Canada",
   "abbrev": "BoC",
-  "rate": "2.50%",
+  "rate": "2.75%",
   "last_move": "Raised 0.25 points to 2.50% on Dec 9, 2026",
   "card_why": "The BoC is expected to hold the rate at 2.50% at the January 27 meeting while assessing inflation persistence and labor market trends.",
   "mini": {
@@ -1694,8 +1691,8 @@
     "Nov"
    ],
    "10-yr": [
-    "3.62%",
-    "Dec 9"
+    "3.59%",
+    "Dec 10"
    ]
   },
   "rate_label": "Current BoC rate",
@@ -1800,6 +1797,53 @@
   "Inflation in Canada has been higher than anticipated and is projected to remain around 3% through much of 2027. It then returns close to 2% by the middle of 2028."
  ],
  "changelog": [
+  {
+   "date": "2026-12-12",
+   "date_label": "Dec 12, 2026",
+   "since": "2026-12-11",
+   "since_label": "Dec 11, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "<strong>Building permits</strong>: now $13.6 billion, for Oct 2026. Before: $12.9 billion, for Sep 2026.",
+     "<strong>BoC policy rate (overnight rate target)</strong> moved +0.25 pts: now 2.75%, was 2.50%.",
+     "<strong>CORRA (overnight lending rate)</strong> moved +0.25 pts: now 2.75%, was 2.50%."
+    ]
+   },
+   "data": [
+    {
+     "id": "building_permits",
+     "name": "Building permits",
+     "from": "$12.9 billion",
+     "from_period": "Sep 2026",
+     "to": "$13.6 billion",
+     "to_period": "Oct 2026"
+    }
+   ],
+   "market": [
+    {
+     "id": "boc_policy_rate_overnight_rate_target",
+     "name": "BoC policy rate (overnight rate target)",
+     "from": "2.50%",
+     "from_period": "Dec 9, 2026",
+     "to": "2.75%",
+     "to_period": "Dec 10, 2026",
+     "move": "+0.25 pts"
+    },
+    {
+     "id": "corra_overnight_lending_rate",
+     "name": "CORRA (overnight lending rate)",
+     "from": "2.50%",
+     "from_period": "Dec 9, 2026",
+     "to": "2.75%",
+     "to_period": "Dec 10, 2026",
+     "move": "+0.25 pts"
+    }
+   ],
+   "fed": [],
+   "verdict": null,
+   "ai_written": false
+  },
   {
    "date": "2026-12-11",
    "date_label": "Dec 11, 2026",
@@ -3167,9 +3211,7 @@
   }
  ],
  "qa": {
-  "data_errors": [
-   "building_permits: StatCan WDS HTTP 409"
-  ],
+  "data_errors": [],
   "ai_errors": [
    "Gemini stream error: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
   ],

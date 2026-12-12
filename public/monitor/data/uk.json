@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "uk",
- "asof_date": "2026-12-11",
- "asof_label": "Dec 11, 2026",
- "generated_at": "2026-12-11T09:22:44.485Z",
- "data_updated_at": "2026-12-11T09:22:44.485Z",
+ "asof_date": "2026-12-12",
+ "asof_label": "Dec 12, 2026",
+ "generated_at": "2026-12-12T09:41:59.690Z",
+ "data_updated_at": "2026-12-12T09:41:59.690Z",
  "narrative_updated_at": "2026-12-11T09:22:44.484Z",
- "narrative_stale": false,
+ "narrative_stale": true,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "uk",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
   "calendar_label": "Official BoE announcement dates",
   "who": "The Bank of England (“the BoE”), the UK’s central bank. Its interest rate is set by the <strong>Monetary Policy Committee (MPC)</strong>: nine people, led by Governor Andrew Bailey. Five work at the Bank and four are “external” experts from outside. Each member votes, and the Bank publishes every vote by name, so we can see exactly who wanted what.",
-  "days_to_decision": 6
+  "days_to_decision": 5
  },
  "kpis": [
   {
    "label": "Bank of England rate",
    "value": "4.00%",
    "note": "",
-   "period": "Dec 9, 2026",
+   "period": "Dec 10, 2026",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
@@ -70,7 +70,7 @@
    "label": "10-year gilt rate",
    "value": "5.09%",
    "note": "",
-   "period": "Dec 8, 2026",
+   "period": "Dec 9, 2026",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y"
   }
@@ -601,12 +601,12 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
    "value": "4.00%",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "4.00% (Dec 8, 2026)",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 12, 2026",
+   "previous": "4.00% (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-10",
    "raw": {
     "v": 4
    },
@@ -619,12 +619,12 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
    "value": "3.986%",
-   "period": "Dec 8, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "3.986% (Dec 7, 2026)",
+   "period": "Dec 9, 2026",
+   "released": "Detected Dec 12, 2026",
+   "previous": "3.986% (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-09",
    "raw": {
     "v": 3.9856
    },
@@ -637,14 +637,14 @@
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
    "value": "5.09%",
-   "period": "Dec 8, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "5.11% (Dec 7, 2026)",
+   "period": "Dec 9, 2026",
+   "released": "Detected Dec 12, 2026",
+   "previous": "5.09% (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-09",
    "raw": {
-    "v": 5.0882
+    "v": 5.092
    },
    "estimate": false
   },
@@ -654,15 +654,15 @@
    "name": "5-year gilt yield",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "4.78%",
-   "period": "Dec 8, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "4.79% (Dec 7, 2026)",
+   "value": "4.77%",
+   "period": "Dec 9, 2026",
+   "released": "Detected Dec 12, 2026",
+   "previous": "4.78% (Dec 8, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-09",
    "raw": {
-    "v": 4.7801
+    "v": 4.7736
    },
    "estimate": false
   },
@@ -685,15 +685,15 @@
    "name": "Pound vs U.S. dollar",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "US$1.3050",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "US$1.3012 (Dec 8, 2026)",
+   "value": "US$1.2932",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 12, 2026",
+   "previous": "US$1.3050 (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-10",
    "raw": {
-    "v": 1.305
+    "v": 1.2932
    },
    "estimate": false
   },
@@ -704,12 +704,12 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
    "value": "€1.1994",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "€1.1965 (Dec 8, 2026)",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 12, 2026",
+   "previous": "€1.1994 (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-10",
    "raw": {
     "v": 1.1994
    },
@@ -797,12 +797,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "2.50% (Dec 10, 2026)",
+   "period": "Dec 12, 2026",
+   "released": "Detected Dec 12, 2026",
+   "previous": "2.50% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-12",
    "raw": {
     "v": 2.5
    },
@@ -812,10 +812,15 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Monthly GDP growth flattened at +0.0% in October, while Brent crude oil prices remained elevated.",
+   "headline": "Here is what is new since the last update.",
    "items": [
-    "<strong>Monthly GDP.</strong> Monthly GDP growth registered +0.0% in October (Office for National Statistics), compared with +0.3% in September (<a href=\"https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026\" target=\"_blank\" rel=\"noopener noreferrer\">ONS</a>), showing economic momentum moderating.",
-    "<strong>Brent crude oil.</strong> Brent crude remained at $101.36 a barrel (U.S. Energy Information Administration via FRED), keeping global energy pressures active."
+    "New official item: <a href=\"https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance\" target=\"_blank\" rel=\"noopener noreferrer\">New rules ensure safeguards for insurers’ use of funded reinsurance</a> (2026-12-11).",
+    "New official item: <a href=\"https://www.bankofengland.co.uk/speech/2026/december/victoria-cleland-cls-fx-market-leaders-shaping-fx-event-london\" target=\"_blank\" rel=\"noopener noreferrer\">Payments: building connections − speech by Victoria Cleland</a> (2026-12-11).",
+    "New official item: <a href=\"https://www.bankofengland.co.uk/working-paper/2026/global-determinacy-according-to-hank\" target=\"_blank\" rel=\"noopener noreferrer\">Global determinacy according to HANK</a> (2026-12-11).",
+    "New official item: <a href=\"https://www.bankofengland.co.uk/working-paper/2026/credit-constraints-on-firms-matter-for-the-transmission-of-household-credit-shocks\" target=\"_blank\" rel=\"noopener noreferrer\">Credit constraints on firms matter for the transmission of household credit shocks</a> (2026-12-11).",
+    "New official item: <a href=\"https://www.bankofengland.co.uk/working-paper/2026/ran-thousands-of-local-projections-what-we-learned-about-monetary-policy\" target=\"_blank\" rel=\"noopener noreferrer\">We just ran thousands of local projections: here is what we learned about monetary policy</a> (2026-12-11).",
+    "New official item: <a href=\"https://www.bankofengland.co.uk/agents-summary/2026/december-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Agents' summary of business conditions - December 2026</a> (2026-12-11).",
+    "New official item: <a href=\"https://www.bankofengland.co.uk/inflation-attitudes-survey/2026/november-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Bank of England/Savanta Inflation Attitudes Survey - November 2026</a> (2026-12-11)."
    ]
   },
   "verdict": {
@@ -1645,7 +1650,7 @@
    ],
    "10-yr": [
     "5.09%",
-    "Dec 8"
+    "Dec 9"
    ]
   },
   "rate_label": "Current Bank Rate",
@@ -1759,6 +1764,65 @@
   "the case for further rate increases is not compelling to me unless energy prices remain high for an extended period"
  ],
  "changelog": [
+  {
+   "date": "2026-12-12",
+   "date_label": "Dec 12, 2026",
+   "since": "2026-12-11",
+   "since_label": "Dec 11, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "New official item: <a href=\"https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance\" target=\"_blank\" rel=\"noopener noreferrer\">New rules ensure safeguards for insurers’ use of funded reinsurance</a> (2026-12-11).",
+     "New official item: <a href=\"https://www.bankofengland.co.uk/speech/2026/december/victoria-cleland-cls-fx-market-leaders-shaping-fx-event-london\" target=\"_blank\" rel=\"noopener noreferrer\">Payments: building connections − speech by Victoria Cleland</a> (2026-12-11).",
+     "New official item: <a href=\"https://www.bankofengland.co.uk/working-paper/2026/global-determinacy-according-to-hank\" target=\"_blank\" rel=\"noopener noreferrer\">Global determinacy according to HANK</a> (2026-12-11).",
+     "New official item: <a href=\"https://www.bankofengland.co.uk/working-paper/2026/credit-constraints-on-firms-matter-for-the-transmission-of-household-credit-shocks\" target=\"_blank\" rel=\"noopener noreferrer\">Credit constraints on firms matter for the transmission of household credit shocks</a> (2026-12-11).",
+     "New official item: <a href=\"https://www.bankofengland.co.uk/working-paper/2026/ran-thousands-of-local-projections-what-we-learned-about-monetary-policy\" target=\"_blank\" rel=\"noopener noreferrer\">We just ran thousands of local projections: here is what we learned about monetary policy</a> (2026-12-11).",
+     "New official item: <a href=\"https://www.bankofengland.co.uk/agents-summary/2026/december-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Agents' summary of business conditions - December 2026</a> (2026-12-11).",
+     "New official item: <a href=\"https://www.bankofengland.co.uk/inflation-attitudes-survey/2026/november-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Bank of England/Savanta Inflation Attitudes Survey - November 2026</a> (2026-12-11)."
+    ]
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+     "date": "2026-12-11",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance"
+    },
+    {
+     "title": "Payments: building connections − speech by Victoria Cleland",
+     "date": "2026-12-11",
+     "url": "https://www.bankofengland.co.uk/speech/2026/december/victoria-cleland-cls-fx-market-leaders-shaping-fx-event-london"
+    },
+    {
+     "title": "Global determinacy according to HANK",
+     "date": "2026-12-11",
+     "url": "https://www.bankofengland.co.uk/working-paper/2026/global-determinacy-according-to-hank"
+    },
+    {
+     "title": "Credit constraints on firms matter for the transmission of household credit shocks",
+     "date": "2026-12-11",
+     "url": "https://www.bankofengland.co.uk/working-paper/2026/credit-constraints-on-firms-matter-for-the-transmission-of-household-credit-shocks"
+    },
+    {
+     "title": "We just ran thousands of local projections: here is what we learned about monetary policy",
+     "date": "2026-12-11",
+     "url": "https://www.bankofengland.co.uk/working-paper/2026/ran-thousands-of-local-projections-what-we-learned-about-monetary-policy"
+    },
+    {
+     "title": "Agents' summary of business conditions - December 2026",
+     "date": "2026-12-11",
+     "url": "https://www.bankofengland.co.uk/agents-summary/2026/december-2026"
+    },
+    {
+     "title": "Bank of England/Savanta Inflation Attitudes Survey - November 2026",
+     "date": "2026-12-11",
+     "url": "https://www.bankofengland.co.uk/inflation-attitudes-survey/2026/november-2026"
+    }
+   ],
+   "verdict": null,
+   "ai_written": false
+  },
   {
    "date": "2026-12-11",
    "date_label": "Dec 11, 2026",
@@ -3051,35 +3115,19 @@
    ],
    "verdict": null,
    "ai_written": true
-  },
-  {
-   "date": "2026-10-26",
-   "date_label": "Oct 26, 2026",
-   "since": "2026-10-25",
-   "since_label": "Oct 25, 2026",
-   "summary": {
-    "headline": "No important new economic data since the last update, as markets await the October 28 Budget and November 5 rate decision.",
-    "items": [
-     "<strong>Artificial intelligence report</strong>: The Bank of England and FCA published their fourth survey on artificial intelligence and machine learning in UK financial services on October 26, 2026."
-    ]
-   },
-   "data": [],
-   "market": [],
-   "fed": [
-    {
-     "title": "Artificial intelligence in UK financial services - 2026",
-     "date": "2026-10-26",
-     "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026"
-    }
-   ],
-   "verdict": null,
-   "ai_written": true
   }
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [],
+  "ai_errors": [
+   "Gemini stream error: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
+  ],
   "sources_read": [
+   {
+    "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+    "date": "2026-12-11",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance"
+   },
    {
     "title": "First meeting of the Systemic Resilience Council",
     "date": "2026-12-09",
@@ -3106,9 +3154,9 @@
     "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc"
    },
    {
-    "title": "Payments systems Memorandum of Understanding",
-    "date": "2026-11-26",
-    "url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding"
+    "title": "Payments: building connections − speech by Victoria Cleland",
+    "date": "2026-12-11",
+    "url": "https://www.bankofengland.co.uk/speech/2026/december/victoria-cleland-cls-fx-market-leaders-shaping-fx-event-london"
    },
    {
     "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
@@ -3136,39 +3184,34 @@
     "url": "https://www.bankofengland.co.uk/speech/2026/november/katharine-braddick-speech-at-the-uk-finance-annual-dinner"
    },
    {
-    "title": "Principals and Agents – speech by Jonathan Hall",
-    "date": "2026-11-11",
-    "url": "https://www.bankofengland.co.uk/speech/2026/november/jon-hall-speech-at-cf-imperial-workshop"
+    "title": "Global determinacy according to HANK",
+    "date": "2026-12-11",
+    "url": "https://www.bankofengland.co.uk/working-paper/2026/global-determinacy-according-to-hank"
+   },
+   {
+    "title": "Credit constraints on firms matter for the transmission of household credit shocks",
+    "date": "2026-12-11",
+    "url": "https://www.bankofengland.co.uk/working-paper/2026/credit-constraints-on-firms-matter-for-the-transmission-of-household-credit-shocks"
+   },
+   {
+    "title": "We just ran thousands of local projections: here is what we learned about monetary policy",
+    "date": "2026-12-11",
+    "url": "https://www.bankofengland.co.uk/working-paper/2026/ran-thousands-of-local-projections-what-we-learned-about-monetary-policy"
+   },
+   {
+    "title": "Agents' summary of business conditions - December 2026",
+    "date": "2026-12-11",
+    "url": "https://www.bankofengland.co.uk/agents-summary/2026/december-2026"
+   },
+   {
+    "title": "Bank of England/Savanta Inflation Attitudes Survey - November 2026",
+    "date": "2026-12-11",
+    "url": "https://www.bankofengland.co.uk/inflation-attitudes-survey/2026/november-2026"
    },
    {
     "title": "Bank of England Weekly Report 9 December 2026",
     "date": "2026-12-10",
     "url": "https://www.bankofengland.co.uk/weekly-report/2026/9-december-2026"
-   },
-   {
-    "title": "The Bank of England’s wholesale cash distribution market oversight regime - Annual Report 2026",
-    "date": "2026-12-10",
-    "url": "https://www.bankofengland.co.uk/banknotes/wholesale-cash-supervision/the-boes-wholesale-cash-distribution-market-oversight-regime-annual-report-2026"
-   },
-   {
-    "title": "A pathway to the UK’s future settlement regime",
-    "date": "2026-12-07",
-    "url": "https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime"
-   },
-   {
-    "title": "Estimating second-round effects in the UK with the Bernanke-Blanchard model",
-    "date": "2026-12-04",
-    "url": "https://www.bankofengland.co.uk/macro-technical-paper/2026/estimating-second-round-effects-in-the-uk-with-the-bernanke-blanchard-model"
-   },
-   {
-    "title": "Dire straits: maritime oil supply shocks and inflation",
-    "date": "2026-12-04",
-    "url": "https://www.bankofengland.co.uk/working-paper/2026/dire-straits-maritime-oil-supply-shocks-and-inflation"
-   },
-   {
-    "title": "Forecasting macroeconomic risks in the UK",
-    "date": "2026-12-04",
-    "url": "https://www.bankofengland.co.uk/macro-technical-paper/2026/forecasting-macroeconomic-risks-in-the-uk"
    }
   ],
   "coverage": {

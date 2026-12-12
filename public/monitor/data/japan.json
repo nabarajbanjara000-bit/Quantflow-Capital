@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "japan",
- "asof_date": "2026-12-11",
- "asof_label": "Dec 11, 2026",
- "generated_at": "2026-12-11T09:17:19.620Z",
- "data_updated_at": "2026-12-11T09:17:19.620Z",
+ "asof_date": "2026-12-12",
+ "asof_label": "Dec 12, 2026",
+ "generated_at": "2026-12-12T09:38:48.387Z",
+ "data_updated_at": "2026-12-12T09:38:48.387Z",
  "narrative_updated_at": "2026-12-11T09:17:19.620Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
   "calendar_label": "Official BoJ meeting schedule",
   "who": "The Bank of Japan (“the BoJ”), Japan's central bank. Its 9-person voting group is called the Policy Board: Governor Ueda Kazuo, two Deputy Governors (Himino Ryozo and Uchida Shinichi) and six other members.",
-  "days_to_decision": 7
+  "days_to_decision": 6
  },
  "kpis": [
   {
@@ -906,12 +906,8 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "The BoJ submitted its semiannual report to the Diet, outlining recent economic and monetary developments.",
-   "items": [
-    "<strong>Semiannual Report on Currency and Monetary Control</strong> was submitted to the Diet in December 2026.",
-    "<strong>Yen per US dollar</strong> moved slightly from ¥160.35 to ¥160.92.",
-    "New official item: Semiannual Report on Currency and Monetary Control (Summary) (2026-12-11)."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -3256,6 +3252,6 @@
    "automatic": 27,
    "manual": 13
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }

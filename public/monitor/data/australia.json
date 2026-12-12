@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "australia",
- "asof_date": "2026-12-11",
- "asof_label": "Dec 11, 2026",
- "generated_at": "2026-12-11T09:21:02.609Z",
- "data_updated_at": "2026-12-11T09:21:02.609Z",
+ "asof_date": "2026-12-12",
+ "asof_label": "Dec 12, 2026",
+ "generated_at": "2026-12-12T09:41:23.319Z",
+ "data_updated_at": "2026-12-12T09:41:23.319Z",
  "narrative_updated_at": "2026-12-10T07:46:23.988Z",
  "narrative_stale": true,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html",
   "calendar_label": "Official RBA meeting schedule",
   "who": "The Reserve Bank of Australia (“the RBA”), Australia’s central bank. Since 2025 its rate decisions are made by a nine-member Monetary Policy Board, chaired by Governor Michele Bullock. Members vote. The RBA publishes how many voted each way, but not who voted which way (an “unattributed” vote).",
-  "days_to_decision": 60
+  "days_to_decision": 59
  },
  "kpis": [
   {
@@ -758,15 +758,15 @@
    "name": "U.S. Federal Reserve rate (top of range)",
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-   "value": "4.00%",
-   "period": "Dec 9, 2026",
-   "released": "Dec 9, 2026",
-   "previous": "4.00% (Dec 8, 2026)",
+   "value": "4.25%",
+   "period": "Dec 11, 2026",
+   "released": "Dec 11, 2026",
+   "previous": "4.25% (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-11",
    "raw": {
-    "v": 4
+    "v": 4.25
    },
    "estimate": false
   },
@@ -839,8 +839,7 @@
   "what_changed": {
    "headline": "Here is what is new since the last update.",
    "items": [
-    "<strong>10-year government bond rate</strong> moved −0.16 pts: now 4.76%, was 4.92%.",
-    "<strong>2-year government bond rate</strong> moved −0.13 pts: now 4.54%, was 4.67%."
+    "<strong>U.S. Federal Reserve rate (top of range)</strong> moved +0.25 pts: now 4.25%, was 4.00%."
    ]
   },
   "verdict": {
@@ -1786,6 +1785,33 @@
   "At its meeting today, the Board decided to increase the cash rate target by 25 basis points to 4.85 per cent. Inflation remains elevated and recent data indicate that it is broadly based."
  ],
  "changelog": [
+  {
+   "date": "2026-12-12",
+   "date_label": "Dec 12, 2026",
+   "since": "2026-12-11",
+   "since_label": "Dec 11, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "<strong>U.S. Federal Reserve rate (top of range)</strong> moved +0.25 pts: now 4.25%, was 4.00%."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "u_s_federal_reserve_rate_top_of_range",
+     "name": "U.S. Federal Reserve rate (top of range)",
+     "from": "4.00%",
+     "from_period": "Dec 9, 2026",
+     "to": "4.25%",
+     "to_period": "Dec 11, 2026",
+     "move": "+0.25 pts"
+    }
+   ],
+   "fed": [],
+   "verdict": null,
+   "ai_written": false
+  },
   {
    "date": "2026-12-11",
    "date_label": "Dec 11, 2026",

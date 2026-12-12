@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "newzealand",
- "asof_date": "2026-12-11",
- "asof_label": "Dec 11, 2026",
- "generated_at": "2026-12-11T09:20:26.328Z",
- "data_updated_at": "2026-12-11T09:20:26.328Z",
+ "asof_date": "2026-12-12",
+ "asof_label": "Dec 12, 2026",
+ "generated_at": "2026-12-12T09:40:43.836Z",
+ "data_updated_at": "2026-12-12T09:40:43.836Z",
  "narrative_updated_at": "2026-12-11T09:20:26.328Z",
- "narrative_stale": false,
+ "narrative_stale": true,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "newzealand",
@@ -577,12 +577,12 @@
    "value": "3.87%",
    "period": "Dec 11, 2026",
    "released": "Detected Dec 11, 2026",
-   "previous": "3.89% (Dec 10, 2026)",
+   "previous": "3.90% (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
    "latest_date": "2026-12-11",
    "raw": {
-    "v": 3.868
+    "v": 3.865
    },
    "estimate": false
   },
@@ -711,15 +711,15 @@
    "name": "US Federal Reserve rate (top of range)",
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-   "value": "4.00%",
-   "period": "Dec 9, 2026",
-   "released": "Dec 9, 2026",
-   "previous": "4.00% (Dec 8, 2026)",
+   "value": "4.25%",
+   "period": "Dec 11, 2026",
+   "released": "Dec 11, 2026",
+   "previous": "4.25% (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-11",
    "raw": {
-    "v": 4
+    "v": 4.25
    },
    "estimate": false
   },
@@ -730,12 +730,12 @@
    "source": "ECB via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "2.50% (Dec 10, 2026)",
+   "period": "Dec 12, 2026",
+   "released": "Detected Dec 12, 2026",
+   "previous": "2.50% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-12",
    "raw": {
     "v": 2.5
    },
@@ -796,10 +796,10 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "Brent crude oil ticked up to $101.36 a barrel following recent market updates, while other core indicators remain unchanged.",
+   "headline": "Here is what is new since the last update.",
    "items": [
-    "<strong>Brent crude oil</strong> remains at $101.36 a barrel as energy markets continue to navigate global supply factors.",
-    "<strong>Market indicators</strong> show stable bond yields, with the 2-year yield at 3.87% and the 10-year yield at 4.63%."
+    "<strong>US Federal Reserve rate (top of range)</strong> moved +0.25 pts: now 4.25%, was 4.00%.",
+    "New official item: <a href=\"https://www.rbnz.govt.nz/news-and-events/news/2026/12/rbnz-encourages-new-zealanders-to-consider-second-banking-relationship-to-strengthen-resilience\" target=\"_blank\" rel=\"noopener noreferrer\">RBNZ encourages New Zealanders to consider second banking relationship to strengthen resilience</a> (2026-12-10)."
    ]
   },
   "verdict": {
@@ -1738,6 +1738,40 @@
  ],
  "changelog": [
   {
+   "date": "2026-12-12",
+   "date_label": "Dec 12, 2026",
+   "since": "2026-12-11",
+   "since_label": "Dec 11, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "<strong>US Federal Reserve rate (top of range)</strong> moved +0.25 pts: now 4.25%, was 4.00%.",
+     "New official item: <a href=\"https://www.rbnz.govt.nz/news-and-events/news/2026/12/rbnz-encourages-new-zealanders-to-consider-second-banking-relationship-to-strengthen-resilience\" target=\"_blank\" rel=\"noopener noreferrer\">RBNZ encourages New Zealanders to consider second banking relationship to strengthen resilience</a> (2026-12-10)."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "us_federal_reserve_rate_top_of_range",
+     "name": "US Federal Reserve rate (top of range)",
+     "from": "4.00%",
+     "from_period": "Dec 9, 2026",
+     "to": "4.25%",
+     "to_period": "Dec 11, 2026",
+     "move": "+0.25 pts"
+    }
+   ],
+   "fed": [
+    {
+     "title": "RBNZ encourages New Zealanders to consider second banking relationship to strengthen resilience",
+     "date": "2026-12-10",
+     "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/rbnz-encourages-new-zealanders-to-consider-second-banking-relationship-to-strengthen-resilience"
+    }
+   ],
+   "verdict": null,
+   "ai_written": false
+  },
+  {
    "date": "2026-12-10",
    "date_label": "Dec 10, 2026",
    "since": "2026-12-08",
@@ -2662,10 +2696,48 @@
  "qa": {
   "data_errors": [
    "nz_dollar_in_us_dollars: HTTP 400 for https://api.stlouisfed.org/fred/series/observations?series_id=DEXNZUS&api_key=***&file_type=json&sort_order=desc&limit=40",
-   "news feed: HTTP 403 for https://www.rbnz.govt.nz/feeds/news"
+   "page https://www.rbnz.govt.nz/news-and-events/news/2026/12/rbnz-encourages-new-zealanders-to-consider-second-banking-relationship-to-strengthen-resilience: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/12/rbnz-encourages-new-zealanders-to-consider-second-banking-relationship-to-strengthen-resilience",
+   "page https://www.rbnz.govt.nz/news-and-events/news/2026/12/reserve-bank-confirms-acting-assistant-governor-appointments: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/12/reserve-bank-confirms-acting-assistant-governor-appointments",
+   "page https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent",
+   "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/payments-system-modernisation-crucial-for-global-connection: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/payments-system-modernisation-crucial-for-global-connection",
+   "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/new-rbnz-research-sheds-light-on-economic-impacts-of-drought: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/new-rbnz-research-sheds-light-on-economic-impacts-of-drought",
+   "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-governor-outlines-inflation-outlook-amid-uneven-recovery: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-governor-outlines-inflation-outlook-amid-uneven-recovery"
   ],
-  "ai_errors": [],
-  "sources_read": [],
+  "ai_errors": [
+   "Gemini stream error: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
+  ],
+  "sources_read": [
+   {
+    "title": "RBNZ encourages New Zealanders to consider second banking relationship to strengthen resilience",
+    "date": "2026-12-10",
+    "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/rbnz-encourages-new-zealanders-to-consider-second-banking-relationship-to-strengthen-resilience"
+   },
+   {
+    "title": "Reserve Bank confirms acting Assistant Governor appointments",
+    "date": "2026-12-09",
+    "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/reserve-bank-confirms-acting-assistant-governor-appointments"
+   },
+   {
+    "title": "OCR increased by 25 basis points to 3%",
+    "date": "2026-12-08",
+    "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+   },
+   {
+    "title": "Payments system modernisation crucial for global connection",
+    "date": "2026-11-24",
+    "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/11/payments-system-modernisation-crucial-for-global-connection"
+   },
+   {
+    "title": "New RBNZ research sheds light on economic impacts of drought",
+    "date": "2026-11-23",
+    "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/11/new-rbnz-research-sheds-light-on-economic-impacts-of-drought"
+   },
+   {
+    "title": "RBNZ Governor outlines inflation outlook amid uneven recovery",
+    "date": "2026-11-18",
+    "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-governor-outlines-inflation-outlook-amid-uneven-recovery"
+   }
+  ],
   "coverage": {
    "automatic": 18,
    "manual": 21
