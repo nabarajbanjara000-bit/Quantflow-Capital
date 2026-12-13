@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "uk",
- "asof_date": "2026-12-12",
- "asof_label": "Dec 12, 2026",
- "generated_at": "2026-12-12T09:41:59.690Z",
- "data_updated_at": "2026-12-12T09:41:59.690Z",
- "narrative_updated_at": "2026-12-11T09:22:44.484Z",
- "narrative_stale": true,
+ "asof_date": "2026-12-13",
+ "asof_label": "Dec 13, 2026",
+ "generated_at": "2026-12-13T07:43:24.504Z",
+ "data_updated_at": "2026-12-13T07:43:24.504Z",
+ "narrative_updated_at": "2026-12-13T07:43:24.504Z",
+ "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "uk",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
   "calendar_label": "Official BoE announcement dates",
   "who": "The Bank of England (“the BoE”), the UK’s central bank. Its interest rate is set by the <strong>Monetary Policy Committee (MPC)</strong>: nine people, led by Governor Andrew Bailey. Five work at the Bank and four are “external” experts from outside. Each member votes, and the Bank publishes every vote by name, so we can see exactly who wanted what.",
-  "days_to_decision": 5
+  "days_to_decision": 4
  },
  "kpis": [
   {
@@ -797,12 +797,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 12, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "2.50% (Dec 11, 2026)",
+   "period": "Dec 13, 2026",
+   "released": "Detected Dec 13, 2026",
+   "previous": "2.50% (Dec 12, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-12",
+   "latest_date": "2026-12-13",
    "raw": {
     "v": 2.5
    },
@@ -812,16 +812,8 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
-   "items": [
-    "New official item: <a href=\"https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance\" target=\"_blank\" rel=\"noopener noreferrer\">New rules ensure safeguards for insurers’ use of funded reinsurance</a> (2026-12-11).",
-    "New official item: <a href=\"https://www.bankofengland.co.uk/speech/2026/december/victoria-cleland-cls-fx-market-leaders-shaping-fx-event-london\" target=\"_blank\" rel=\"noopener noreferrer\">Payments: building connections − speech by Victoria Cleland</a> (2026-12-11).",
-    "New official item: <a href=\"https://www.bankofengland.co.uk/working-paper/2026/global-determinacy-according-to-hank\" target=\"_blank\" rel=\"noopener noreferrer\">Global determinacy according to HANK</a> (2026-12-11).",
-    "New official item: <a href=\"https://www.bankofengland.co.uk/working-paper/2026/credit-constraints-on-firms-matter-for-the-transmission-of-household-credit-shocks\" target=\"_blank\" rel=\"noopener noreferrer\">Credit constraints on firms matter for the transmission of household credit shocks</a> (2026-12-11).",
-    "New official item: <a href=\"https://www.bankofengland.co.uk/working-paper/2026/ran-thousands-of-local-projections-what-we-learned-about-monetary-policy\" target=\"_blank\" rel=\"noopener noreferrer\">We just ran thousands of local projections: here is what we learned about monetary policy</a> (2026-12-11).",
-    "New official item: <a href=\"https://www.bankofengland.co.uk/agents-summary/2026/december-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Agents' summary of business conditions - December 2026</a> (2026-12-11).",
-    "New official item: <a href=\"https://www.bankofengland.co.uk/inflation-attitudes-survey/2026/november-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Bank of England/Savanta Inflation Attitudes Survey - November 2026</a> (2026-12-11)."
-   ]
+   "headline": "No major monetary policy changes since the last update; the Bank of England is maintaining its data-dependent pause ahead of the December 17 meeting.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -1333,7 +1325,7 @@
     "now_label": "Stable",
     "now_tone": "mixed",
     "what": "exchange rate between sterling and the U.S. dollar.",
-    "why": "stands at US$1.3050."
+    "why": "stands at US$1.2932."
    },
    "pound_vs_euro_trade_weighted_index": {
     "now_label": "Stable",
@@ -1519,7 +1511,7 @@
   "gaps": [
    "<strong>Market odds for December.</strong> Official live figures for market-implied rate chances from overnight index swaps were not collected.",
    "<strong>The 2-year gilt rate.</strong> We used the BoE’s 5-year and 10-year yields; a 2-year figure was not collected.",
-   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 11, 2026, fetching official pages directly from the BoE and ONS."
+   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 13, 2026, fetching official pages directly from the BoE and ONS."
   ],
   "group_intros": {
    "prices": "These numbers show how fast prices are rising. The BoE’s target is 2% a year for CPI. With October CPI at 3.6% and the BoE projecting inflation around 5% next year, the BoE watches closely for second-round effects.",
@@ -3119,9 +3111,7 @@
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [
-   "Gemini stream error: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
-  ],
+  "ai_errors": [],
   "sources_read": [
    {
     "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",

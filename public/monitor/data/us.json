@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "us",
- "asof_date": "2026-12-12",
- "asof_label": "Dec 12, 2026",
- "generated_at": "2026-12-12T09:38:16.833Z",
- "data_updated_at": "2026-12-12T09:38:16.833Z",
- "narrative_updated_at": "2026-12-11T09:16:13.861Z",
- "narrative_stale": true,
+ "asof_date": "2026-12-13",
+ "asof_label": "Dec 13, 2026",
+ "generated_at": "2026-12-13T07:36:10.242Z",
+ "data_updated_at": "2026-12-13T07:36:10.242Z",
+ "narrative_updated_at": "2026-12-13T07:36:10.242Z",
+ "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "us",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "calendar_label": "Official Fed meeting calendar",
   "who": "The Federal Reserve (“the Fed”), America's central bank. Its 12-person voting group is called the FOMC (Federal Open Market Committee).",
-  "days_to_decision": 46
+  "days_to_decision": 45
  },
  "kpis": [
   {
    "label": "Fed interest rate",
    "value": "4.00% – 4.25%",
    "note": "",
-   "period": "In effect Dec 11, 2026",
+   "period": "In effect Dec 12, 2026",
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
   },
@@ -329,7 +329,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "−6,000",
    "period": "Nov 2026",
-   "released": "Dec 4, 2026",
+   "released": "Dec 5, 2026",
    "previous": "+144,000 (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -475,7 +475,7 @@
    "url": "https://www.bea.gov/data/gdp/gross-domestic-product",
    "value": "4.3%",
    "period": "Q3 2026",
-   "released": "Nov 25, 2026",
+   "released": "Nov 26, 2026",
    "previous": "2.2% (Q2 2026)",
    "tag": "official",
    "manual": false,
@@ -493,7 +493,7 @@
    "url": "https://www.atlantafed.org/cqer/research/gdpnow",
    "value": "1.5% (estimate)",
    "period": "Q4 2026",
-   "released": "Dec 10, 2026",
+   "released": "Dec 9, 2026",
    "previous": "3.3% (Q3 2026)",
    "tag": "official",
    "manual": false,
@@ -511,7 +511,7 @@
    "url": "https://www.census.gov/retail/sales.html",
    "value": "+0.2% in the month",
    "period": "Oct 2026 (+6.8% vs a year ago)",
-   "released": "Nov 17, 2026",
+   "released": "Nov 18, 2026",
    "previous": "+0.8% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -548,7 +548,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "+0.5% in the month",
    "period": "Oct 2026",
-   "released": "Nov 25, 2026",
+   "released": "Nov 26, 2026",
    "previous": "−0.2% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -566,7 +566,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "4.1%",
    "period": "Oct 2026",
-   "released": "Nov 25, 2026",
+   "released": "Nov 26, 2026",
    "previous": "3.6% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -583,12 +583,12 @@
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
    "value": "4.00% – 4.25%",
-   "period": "In effect Dec 11, 2026",
+   "period": "In effect Dec 12, 2026",
    "released": "Changed Dec 10, 2026",
    "previous": "3.75% – 4.00% (before Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-12",
    "raw": {
     "lo": 4,
     "hi": 4.25,
@@ -714,7 +714,7 @@
    "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
    "value": "Median 3.6%",
    "period": "End of 2029",
-   "released": "Dec 9, 2026",
+   "released": "Dec 10, 2026",
    "previous": "—",
    "tag": "official",
    "manual": false,
@@ -905,18 +905,13 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
-   "items": [
-    "<strong>Fed's target range (federal funds rate)</strong>: now 4.00% – 4.25%, for In effect Dec 11, 2026. Before: 3.75% – 4.00%, for In effect Dec 9, 2026.",
-    "<strong>Effective federal funds rate</strong> moved +0.25 pts: now 4.14%, was 3.89%.",
-    "<strong>High-yield credit spread</strong> moved +0.11 pts: now 3.76%, was 3.65%.",
-    "New official item: <a href=\"https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Cook, Continuous Improvement in Financial Stability Analysis</a> (2026-12-11)."
-   ]
+   "headline": "No major policy changes since the December rate rise; incoming economic reports are under review.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
    "headline": "HOLD",
-   "sub": "<strong>Keep the interest rate where it is, at 3.75% to 4.00%.</strong> Following last week's rate rise to 4.00%–4.25% at the December 8–9 meeting, the Fed is expected to take a pause to assess incoming economic reports.",
+   "sub": "<strong>Keep the interest rate where it is, at 4.00% to 4.25%.</strong> Following the December rate rise, the Fed is expected to pause and evaluate incoming economic reports ahead of the January meeting.",
    "probabilities": {
     "hold": 65,
     "raise": 30,
@@ -948,7 +943,7 @@
    },
    {
     "title": "Reasons the Fed might hold in January 2027",
-    "html": "<ul><li><strong>Assessing recent tightening.</strong> Having just raised rates at the December meeting, officials will want time to evaluate how the higher borrowing costs ripple through the economy.</li><li><strong>Job market cooling signals.</strong> November payrolls fell by 6,000, reminding policymakers that hiring can slow rapidly.</li><li><strong>Natural financial brakes.</strong> The interest rate on 10-year U.S. government bonds stands at 4.93%, making mortgages and business loans more expensive without requiring immediate further Fed action.</li><li><strong>Data-dependent approach.</strong> Leadership has stressed that future policy steps will depend strictly on incoming economic reports.</li></ul>"
+    "html": "<ul><li><strong>Assessing recent tightening.</strong> Having just raised rates at the December meeting, officials will want time to evaluate how the higher borrowing costs ripple through the economy.</li><li><strong>Job market cooling signals.</strong> November payrolls fell by 6,000, reminding policymakers that hiring can slow rapidly.</li><li><strong>Natural financial brakes.</strong> The interest rate on 10-year U.S. government bonds stands at 4.88%, making mortgages and business loans more expensive without requiring immediate further Fed action.</li><li><strong>Data-dependent approach.</strong> Leadership has stressed that future policy steps will depend strictly on incoming economic reports.</li></ul>"
    },
    {
     "title": "Why further rate rises remain possible",
@@ -1124,7 +1119,7 @@
    },
    {
     "because": "our reading is that the Fed will likely hold steady in January 2027 as it evaluates the impact of its December rate hike.",
-    "date_label": "December 11, 2026",
+    "date_label": "December 13, 2026",
     "kind": "now",
     "people": "With the target range at 4.00%–4.25%, consumers and businesses navigate tighter financial conditions.",
     "sources": [
@@ -1148,7 +1143,7 @@
     "for": [
      "<strong>Recent rate hike in December.</strong> The Fed already raised the rate to 4.00%–4.25% and needs time to assess its effect.",
      "<strong>Labor market softening.</strong> November payrolls contracted by 6,000 jobs.",
-     "<strong>Market bond yields.</strong> The 10-year Treasury yield at 4.93% already acts as a restrictive brake."
+     "<strong>Market bond yields.</strong> The 10-year Treasury yield at 4.88% already acts as a restrictive brake."
     ],
     "meaning": "the Fed keeps its foot where it is on the brake, choosing to assess incoming economic reports before making its next move.",
     "option": "hold",
@@ -1264,7 +1259,7 @@
     "look": "U.S. government bond rates (Treasury yields), credit spreads, and market inflation expectations.",
     "matters": "Higher market rates act as a natural economic brake.",
     "one": "Borrowing costs remain elevated, but credit markets are calm.",
-    "why": "The 10-year Treasury yield stands at 4.93%, while credit spreads remain stable at 3.65%."
+    "why": "The 10-year Treasury yield stands at 4.88%, while credit spreads remain stable at 3.76%."
    }
   ],
   "indicators": {
@@ -1314,7 +1309,7 @@
     "now_label": "Calm",
     "now_tone": "good",
     "what": "by comparing two kinds of government bonds, we can work out how much inflation investors expect over the next 10 years.",
-    "why": "at 2.13%, investors expect long-term inflation to remain near the Fed's target."
+    "why": "at 2.09%, investors expect long-term inflation to remain near the Fed's target."
    },
    "new_jobs_nonfarm_payrolls": {
     "now_label": "Hiring contracted",
@@ -1404,43 +1399,43 @@
     "now_label": "Raised",
     "now_tone": "info",
     "what": "the interest rate banks charge each other for overnight loans. The Fed sets a range and keeps the actual rate inside it.",
-    "why": "at 3.75%–4.00% (in effect Dec 9, 2026, following the December change), this is the main policy tool."
+    "why": "at 4.00%–4.25% (in effect Dec 12, 2026, following the December change), this is the main policy tool."
    },
    "effective_federal_funds_rate": {
     "now_label": "Mid-range",
     "now_tone": "info",
     "what": "the actual average rate banks paid each other for overnight loans, published by the New York Fed.",
-    "why": "at 3.89%, it confirms overnight borrowing costs align with the target range."
+    "why": "at 4.14%, it confirms overnight borrowing costs align with the target range."
    },
    "3_month_treasury_bill": {
     "now_label": "Steady",
     "now_tone": "mixed",
     "what": "the interest rate the U.S. government pays to borrow for three months.",
-    "why": "at 4.36%, it reflects current short-term borrowing conditions."
+    "why": "at 4.37%, it reflects current short-term borrowing conditions."
    },
    "2_year_treasury_yield": {
     "now_label": "Elevated",
     "now_tone": "mixed",
     "what": "the interest the government pays to borrow for two years.",
-    "why": "at 4.78%, it reflects market expectations for Fed policy over the medium term."
+    "why": "at 4.74%, it reflects market expectations for Fed policy over the medium term."
    },
    "10_year_treasury_yield": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "the interest the government pays to borrow for ten years.",
-    "why": "at 4.93%, it acts as a benchmark for mortgages and business loans."
+    "why": "at 4.88%, it acts as a benchmark for mortgages and business loans."
    },
    "30_year_treasury_yield": {
     "now_label": "High",
     "now_tone": "info",
     "what": "the interest the government pays to borrow for thirty years.",
-    "why": "at 5.30%, it reflects long-term borrowing costs for the government."
+    "why": "at 5.26%, it reflects long-term borrowing costs for the government."
    },
    "high_yield_credit_spread": {
     "now_label": "Lenders calm",
     "now_tone": "good",
     "what": "the extra interest that riskier companies pay to borrow over government rates.",
-    "why": "at 3.65%, it remains low, showing calm financial conditions."
+    "why": "at 3.76%, it remains low, showing calm financial conditions."
    },
    "fed_officials_end_2026_rate_forecast_d": {
     "now_label": "Projections released",
@@ -1480,6 +1475,23 @@
    }
   },
   "said": [
+   {
+    "n": "Governor Lisa Cook",
+    "now": [
+     "now-info",
+     "Continuous Improvement in Financial Stability Analysis"
+    ],
+    "p": "Speech in New York, NY",
+    "pv": "December 9 FOMC Statement",
+    "r": "2026-12-11",
+    "s": "Federal Reserve",
+    "u": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+    "v": "Continuous Improvement in Financial Stability Analysis",
+    "w": [
+     "What it said: discussed how the Fed's financial stability analysis is evolving through engagement with academia and a more forward-looking, scenario-based approach.",
+     "Why it matters: highlights ongoing efforts to monitor risks and vulnerabilities across the financial system."
+    ]
+   },
    {
     "n": "December 9 FOMC Statement",
     "now": [
@@ -1597,23 +1609,6 @@
     "w": [
      "What it said: discussed how central bankers assess and confront economic shocks, noting that energy price shocks push up inflation while weighing on real incomes, and highlighting complex supply and demand effects.",
      "Why it matters: provides insight into how Fed leadership weighs opposing economic forces when deciding interest rate policy."
-    ]
-   },
-   {
-    "n": "October 27–28 FOMC Minutes",
-    "now": [
-     "now-info",
-     "FOMC meeting minutes released"
-    ],
-    "p": "Oct 2026 meeting",
-    "pv": "October 28 statement",
-    "r": "2026-11-18",
-    "s": "Federal Reserve",
-    "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-    "v": "Minutes of the Federal Open Market Committee, October 27–28, 2026",
-    "w": [
-     "What it said: detailed the economic and financial conditions considered by the Committee during its October 27–28 meeting where it voted 10–2 to hold rates.",
-     "Why it matters: provides deeper insight into the debate among officials regarding persistent inflation and the decision to pause."
     ]
    }
   ],
@@ -3635,9 +3630,7 @@
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [
-   "Gemini stream error: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
-  ],
+  "ai_errors": [],
   "sources_read": [
    {
     "title": "Federal Reserve issues FOMC statement",

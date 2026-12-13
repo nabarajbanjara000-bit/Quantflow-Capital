@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "switzerland",
- "asof_date": "2026-12-12",
- "asof_label": "Dec 12, 2026",
- "generated_at": "2026-12-12T09:41:44.912Z",
- "data_updated_at": "2026-12-12T09:41:44.912Z",
- "narrative_updated_at": "2026-12-11T09:21:54.775Z",
- "narrative_stale": true,
+ "asof_date": "2026-12-13",
+ "asof_label": "Dec 13, 2026",
+ "generated_at": "2026-12-13T07:42:42.041Z",
+ "data_updated_at": "2026-12-13T07:42:42.041Z",
+ "narrative_updated_at": "2026-12-13T07:42:42.041Z",
+ "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "switzerland",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
   "calendar_label": "Official SNB time schedule",
   "who": "The Swiss National Bank (“the SNB”), Switzerland’s central bank. Decisions are taken by its <strong>Governing Board</strong>, just three people: Chairman Martin Schlegel, Vice Chairman Antoine Martin and Petra Tschudin. They decide together and publish no vote count.",
-  "days_to_decision": 96
+  "days_to_decision": 95
  },
  "kpis": [
   {
@@ -682,12 +682,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 12, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "2.50% (Dec 11, 2026)",
+   "period": "Dec 13, 2026",
+   "released": "Detected Dec 13, 2026",
+   "previous": "2.50% (Dec 12, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-12",
+   "latest_date": "2026-12-13",
    "raw": {
     "v": 2.5
    },
@@ -738,8 +738,7 @@
   "what_changed": {
    "headline": "Here is what is new since the last update.",
    "items": [
-    "<strong>10-year Confederation bond yield</strong> moved −0.07 pts: now 0.492%, was 0.565%.",
-    "New official item: <a href=\"https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261211_2\" target=\"_blank\" rel=\"noopener noreferrer\">2026-12-11 - Silvan Wildhaber nominated for election to Bank Council of Swiss National Bank</a> (2026-12-11)."
+    "<strong>10-year Confederation bond yield</strong> moved −0.07 pts: now 0.492%, was 0.565%."
    ]
   },
   "verdict": {
@@ -1040,7 +1039,7 @@
     "area": "Money markets",
     "grade": "green",
     "one": "Money markets function smoothly with SARON aligned near the policy rate.",
-    "look": "SARON (−0.04%), 10-year Confederation bond yield (0.565%), and exchange rates (EUR/CHF 0.9326).",
+    "look": "SARON (−0.04%), 10-year Confederation bond yield (0.492%), and exchange rates (EUR/CHF 0.9279).",
     "why": "The policy rate transmission is working as intended, and the SNB remains ready to intervene in foreign exchange markets if necessary.",
     "change": "Dislocation in money markets or sharp franc appreciation → amber.",
     "matters": "Stable money markets ensure effective implementation of monetary policy.",
@@ -1190,7 +1189,7 @@
     "now_label": "0.00%",
     "now_tone": "info",
     "what": "the SNB's policy interest rate.",
-    "why": "maintained at 0.00% on December 10, 2026."
+    "why": "maintained at 0.00% on December 11, 2026."
    },
    "rate_on_banks_deposits_above_the_thres": {
     "now_label": "−0.25%",
@@ -1205,7 +1204,7 @@
     "why": "trades closely around the policy rate."
    },
    "10_year_confederation_bond_yield": {
-    "now_label": "0.565%",
+    "now_label": "0.492%",
     "now_tone": "info",
     "what": "long-term government borrowing cost.",
     "why": "reflects general market conditions."
@@ -1217,13 +1216,13 @@
     "why": "signals market expectations."
    },
    "euro_in_francs": {
-    "now_label": "CHF 0.9326",
+    "now_label": "CHF 0.9279",
     "now_tone": "info",
     "what": "exchange rate for one euro in Swiss francs.",
     "why": "influences import costs and monetary conditions."
    },
    "u_s_dollar_in_francs": {
-    "now_label": "CHF 0.8583",
+    "now_label": "CHF 0.8565",
     "now_tone": "info",
     "what": "exchange rate for one US dollar in Swiss francs.",
     "why": "affects dollar-denominated commodity prices."
@@ -1384,7 +1383,7 @@
   "gaps": [
    "<strong>Market odds for March 2027.</strong> We found no official source for market-implied rate expectations from overnight swaps for the next meeting. <em>Why it matters:</em> we cannot directly compare our probabilities with market pricing.",
    "<strong>Currency interventions.</strong> Precise figures for recent foreign exchange interventions are published with a delay. <em>Why it matters:</em> interventions are the SNB's second policy tool.",
-   "<strong>How we gathered data:</strong> data was gathered on December 11, 2026 with official SNB press releases and web tools."
+   "<strong>How we gathered data:</strong> data was gathered on December 13, 2026 with official SNB press releases and web tools."
   ],
   "group_intros": {
    "prices": "These numbers tell us how fast things are getting more expensive. The SNB counts prices as stable when consumer prices rise by less than 2% a year and do not fall: a comfort zone of 0% to 2%. Unlike most countries on this site, Swiss inflation is low.",
@@ -2050,9 +2049,7 @@
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [
-   "Gemini stream error: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
-  ],
+  "ai_errors": [],
   "sources_read": [
    {
     "title": "2026-12-11 - Silvan Wildhaber nominated for election to Bank Council of Swiss National Bank",
