@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "japan",
- "asof_date": "2026-12-13",
- "asof_label": "Dec 13, 2026",
- "generated_at": "2026-12-13T07:36:42.230Z",
- "data_updated_at": "2026-12-13T07:36:42.230Z",
+ "asof_date": "2026-12-14",
+ "asof_label": "Dec 14, 2026",
+ "generated_at": "2026-12-14T07:58:31.778Z",
+ "data_updated_at": "2026-12-14T07:58:31.778Z",
  "narrative_updated_at": "2026-12-11T09:17:19.620Z",
- "narrative_stale": false,
+ "narrative_stale": true,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "japan",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
   "calendar_label": "Official BoJ meeting schedule",
   "who": "The Bank of Japan (“the BoJ”), Japan's central bank. Its 9-person voting group is called the Policy Board: Governor Ueda Kazuo, two Deputy Governors (Himino Ryozo and Uchida Shinichi) and six other members.",
-  "days_to_decision": 5
+  "days_to_decision": 4
  },
  "kpis": [
   {
    "label": "BoJ interest rate",
    "value": "1.25%",
    "note": "",
-   "period": "Dec 9, 2026",
+   "period": "Dec 10, 2026",
    "source": "BoJ",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918b.pdf"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "2.68%",
+   "value": "2.59%",
    "note": "",
-   "period": "Dec 10, 2026",
+   "period": "Dec 11, 2026",
    "source": "Ministry of Finance",
    "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
   }
@@ -605,12 +605,12 @@
    "source": "BoJ",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918b.pdf",
    "value": "1.25%",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "1.25% (Dec 8, 2026)",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 14, 2026",
+   "previous": "1.25% (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-10",
    "raw": {
     "v": 1.25
    },
@@ -641,15 +641,15 @@
    "name": "2-year government bond rate",
    "source": "Ministry of Finance",
    "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "value": "1.82%",
-   "period": "Dec 10, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "1.82% (Dec 9, 2026)",
+   "value": "1.80%",
+   "period": "Dec 11, 2026",
+   "released": "Detected Dec 14, 2026",
+   "previous": "1.82% (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-10",
+   "latest_date": "2026-12-11",
    "raw": {
-    "v": 1.823
+    "v": 1.796
    },
    "estimate": false
   },
@@ -659,15 +659,15 @@
    "name": "10-year government bond rate",
    "source": "Ministry of Finance",
    "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "value": "2.68%",
-   "period": "Dec 10, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "2.69% (Dec 9, 2026)",
+   "value": "2.59%",
+   "period": "Dec 11, 2026",
+   "released": "Detected Dec 14, 2026",
+   "previous": "2.68% (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-10",
+   "latest_date": "2026-12-11",
    "raw": {
-    "v": 2.681
+    "v": 2.586
    },
    "estimate": false
   },
@@ -677,15 +677,15 @@
    "name": "30-year government bond rate",
    "source": "Ministry of Finance",
    "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "value": "3.95%",
-   "period": "Dec 10, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "3.95% (Dec 9, 2026)",
+   "value": "3.90%",
+   "period": "Dec 11, 2026",
+   "released": "Detected Dec 14, 2026",
+   "previous": "3.95% (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-10",
+   "latest_date": "2026-12-11",
    "raw": {
-    "v": 3.947
+    "v": 3.895
    },
    "estimate": false
   },
@@ -714,15 +714,15 @@
    "name": "Yen per US dollar",
    "source": "BoJ",
    "url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261009.pdf",
-   "value": "¥160.92",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "¥160.35 (Dec 8, 2026)",
+   "value": "¥161.11",
+   "period": "Dec 10, 2026",
+   "released": "Detected Dec 14, 2026",
+   "previous": "¥160.92 (Dec 9, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-10",
    "raw": {
-    "v": 160.92
+    "v": 161.11
    },
    "estimate": false
   },
@@ -906,8 +906,13 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
-   "items": []
+   "headline": "Here is what is new since the last update.",
+   "items": [
+    "<strong>10-year government bond rate</strong> moved −0.09 pts: now 2.59%, was 2.68%.",
+    "<strong>30-year government bond rate</strong> moved −0.05 pts: now 3.90%, was 3.95%.",
+    "New official item: <a href=\"http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Bank of Japan Accounts (December 10)</a> (2026-12-14).",
+    "New official item: <a href=\"http://www.boj.or.jp/en/statistics/tk/tankan12a.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Tankan (Dec.): Summary and Outline</a> (2026-12-13)."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
@@ -1721,8 +1726,8 @@
     "Aug"
    ],
    "10-yr": [
-    "2.68%",
-    "Dec 10"
+    "2.59%",
+    "Dec 11"
    ]
   },
   "rate_label": "Current BoJ rate",
@@ -1855,6 +1860,56 @@
   "It does not seem to be accelerating at a speed that could lead the Bank to fall behind the curve"
  ],
  "changelog": [
+  {
+   "date": "2026-12-14",
+   "date_label": "Dec 14, 2026",
+   "since": "2026-12-13",
+   "since_label": "Dec 13, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "<strong>10-year government bond rate</strong> moved −0.09 pts: now 2.59%, was 2.68%.",
+     "<strong>30-year government bond rate</strong> moved −0.05 pts: now 3.90%, was 3.95%.",
+     "New official item: <a href=\"http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Bank of Japan Accounts (December 10)</a> (2026-12-14).",
+     "New official item: <a href=\"http://www.boj.or.jp/en/statistics/tk/tankan12a.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Tankan (Dec.): Summary and Outline</a> (2026-12-13)."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "10_year_government_bond_rate",
+     "name": "10-year government bond rate",
+     "from": "2.68%",
+     "from_period": "Dec 10, 2026",
+     "to": "2.59%",
+     "to_period": "Dec 11, 2026",
+     "move": "−0.09 pts"
+    },
+    {
+     "id": "30_year_government_bond_rate",
+     "name": "30-year government bond rate",
+     "from": "3.95%",
+     "from_period": "Dec 10, 2026",
+     "to": "3.90%",
+     "to_period": "Dec 11, 2026",
+     "move": "−0.05 pts"
+    }
+   ],
+   "fed": [
+    {
+     "title": "Bank of Japan Accounts (December 10)",
+     "date": "2026-12-14",
+     "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm"
+    },
+    {
+     "title": "Tankan (Dec.): Summary and Outline",
+     "date": "2026-12-13",
+     "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm"
+    }
+   ],
+   "verdict": null,
+   "ai_written": false
+  },
   {
    "date": "2026-12-11",
    "date_label": "Dec 11, 2026",
@@ -3215,8 +3270,20 @@
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [],
+  "ai_errors": [
+   "Gemini stream error: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
+  ],
   "sources_read": [
+   {
+    "title": "Bank of Japan Accounts (December 10)",
+    "date": "2026-12-14",
+    "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm"
+   },
+   {
+    "title": "Tankan (Dec.): Summary and Outline",
+    "date": "2026-12-13",
+    "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm"
+   },
    {
     "title": "Semiannual Report on Currency and Monetary Control (Summary)",
     "date": "2026-12-11",
@@ -3236,22 +3303,12 @@
     "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
     "date": "2026-12-10",
     "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm"
-   },
-   {
-    "title": "Corporate Goods Price Index (Nov.)",
-    "date": "2026-12-09",
-    "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf"
-   },
-   {
-    "title": "Trends in the Money Market in Japan",
-    "date": "2026-12-09",
-    "url": "http://www.boj.or.jp/en/paym/market/market2612.htm"
    }
   ],
   "coverage": {
    "automatic": 27,
    "manual": 13
   },
-  "ai_ran": false
+  "ai_ran": true
  }
 }

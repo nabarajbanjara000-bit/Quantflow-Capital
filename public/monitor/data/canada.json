@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "canada",
- "asof_date": "2026-12-13",
- "asof_label": "Dec 13, 2026",
- "generated_at": "2026-12-13T07:37:45.669Z",
- "data_updated_at": "2026-12-13T07:37:45.669Z",
+ "asof_date": "2026-12-14",
+ "asof_label": "Dec 14, 2026",
+ "generated_at": "2026-12-14T07:59:05.467Z",
+ "data_updated_at": "2026-12-14T07:59:05.467Z",
  "narrative_updated_at": "2026-12-13T07:37:45.669Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
   "calendar_label": "Official BoC announcement schedule",
   "who": "The Bank of Canada (“the BoC”), Canada’s central bank. Its decisions are made by a small group of senior officials called the Governing Council, led by Governor Tiff Macklem. It aims to agree as a group, so there is no published vote count like in the U.S.",
-  "days_to_decision": 45
+  "days_to_decision": 44
  },
  "kpis": [
   {
@@ -255,14 +255,15 @@
    "period": "Oct 2026 (+0.4% in the month)",
    "released": "Nov 16, 2026",
    "previous": "+2.2% a year; −0.1% in the month (Sep 2026)",
-   "tag": "official",
+   "tag": "old",
    "manual": false,
    "latest_date": "2026-10-01",
    "raw": {
     "yoy": 2.19780219780219,
     "mom": 0.3597122302158251
    },
-   "estimate": false
+   "estimate": false,
+   "note": "Could not refresh today; showing last collected value."
   },
   "gasoline_prices": {
    "id": "gasoline_prices",
@@ -274,14 +275,15 @@
    "period": "Oct 2026 (−2.5% in the month)",
    "released": "Nov 16, 2026",
    "previous": "+27.8% a year; +6.1% in the month (Sep 2026)",
-   "tag": "official",
+   "tag": "old",
    "manual": false,
    "latest_date": "2026-10-01",
    "raw": {
     "yoy": 30.892678034102296,
     "mom": -2.4663677130044914
    },
-   "estimate": false
+   "estimate": false,
+   "note": "Could not refresh today; showing last collected value."
   },
   "rent": {
    "id": "rent",
@@ -293,14 +295,15 @@
    "period": "Oct 2026 (−0.1% in the month)",
    "released": "Nov 16, 2026",
    "previous": "+2.8% a year; +0.5% in the month (Sep 2026)",
-   "tag": "official",
+   "tag": "old",
    "manual": false,
    "latest_date": "2026-10-01",
    "raw": {
     "yoy": 1.7459361830222786,
     "mom": -0.05913660555884048
    },
-   "estimate": false
+   "estimate": false,
+   "note": "Could not refresh today; showing last collected value."
   },
   "food_from_stores": {
    "id": "food_from_stores",
@@ -312,14 +315,15 @@
    "period": "Oct 2026 (−0.3% in the month)",
    "released": "Nov 16, 2026",
    "previous": "+1.7% a year; −0.7% in the month (Sep 2026)",
-   "tag": "official",
+   "tag": "old",
    "manual": false,
    "latest_date": "2026-10-01",
    "raw": {
     "yoy": 2.0123839009287714,
     "mom": -0.3025718608169581
    },
-   "estimate": false
+   "estimate": false,
+   "note": "Could not refresh today; showing last collected value."
   },
   "businesses_inflation_expectations_1_an": {
    "id": "businesses_inflation_expectations_1_an",
@@ -836,12 +840,8 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
-   "items": [
-    "<strong>Building permits</strong>: now $13.6 billion, for Oct 2026. Before: $12.5 billion, for Sep 2026.",
-    "<strong>BoC policy rate (overnight rate target)</strong>: now 2.75%, was 2.50%.",
-    "<strong>CORRA (overnight lending rate)</strong>: now 2.75%, was 2.50%."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -3211,7 +3211,12 @@
   }
  ],
  "qa": {
-  "data_errors": [],
+  "data_errors": [
+   "cpi_without_gasoline: StatCan WDS HTTP 409",
+   "gasoline_prices: StatCan WDS HTTP 409",
+   "rent: StatCan WDS HTTP 409",
+   "food_from_stores: StatCan WDS HTTP 409"
+  ],
   "ai_errors": [],
   "sources_read": [
    {
@@ -3269,6 +3274,6 @@
    "automatic": 27,
    "manual": 10
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }

@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "newzealand",
- "asof_date": "2026-12-13",
- "asof_label": "Dec 13, 2026",
- "generated_at": "2026-12-13T07:40:32.997Z",
- "data_updated_at": "2026-12-13T07:40:32.997Z",
+ "asof_date": "2026-12-14",
+ "asof_label": "Dec 14, 2026",
+ "generated_at": "2026-12-14T08:00:14.784Z",
+ "data_updated_at": "2026-12-14T08:00:14.784Z",
  "narrative_updated_at": "2026-12-13T07:40:32.997Z",
- "narrative_stale": false,
+ "narrative_stale": true,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "newzealand",
@@ -64,7 +64,7 @@
    "label": "10-year bond rate",
    "value": "4.63%",
    "note": "",
-   "period": "Dec 11, 2026",
+   "period": "Dec 14, 2026",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield"
   }
@@ -557,12 +557,12 @@
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/3-month-bill-yield",
    "value": "3.35%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "3.35% (Dec 10, 2026)",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 14, 2026",
+   "previous": "3.35% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
     "v": 3.35
    },
@@ -575,14 +575,14 @@
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/2-year-note-yield",
    "value": "3.87%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "3.90% (Dec 10, 2026)",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 14, 2026",
+   "previous": "3.86% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 3.865
+    "v": 3.873
    },
    "estimate": false
   },
@@ -593,14 +593,14 @@
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield",
    "value": "4.63%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 11, 2026",
-   "previous": "4.67% (Dec 10, 2026)",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 14, 2026",
+   "previous": "4.63% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 4.635
+    "v": 4.632
    },
    "estimate": false
   },
@@ -712,12 +712,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.25%",
-   "period": "Dec 12, 2026",
-   "released": "Dec 12, 2026",
-   "previous": "4.25% (Dec 11, 2026)",
+   "period": "Dec 13, 2026",
+   "released": "Dec 13, 2026",
+   "previous": "4.25% (Dec 12, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-12",
+   "latest_date": "2026-12-13",
    "raw": {
     "v": 4.25
    },
@@ -730,12 +730,12 @@
    "source": "ECB via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 13, 2026",
-   "released": "Detected Dec 13, 2026",
-   "previous": "2.50% (Dec 12, 2026)",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 14, 2026",
+   "previous": "2.50% (Dec 13, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-13",
+   "latest_date": "2026-12-14",
    "raw": {
     "v": 2.5
    },
@@ -796,10 +796,8 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "No major interest rate decisions or data releases occurred since the last update.",
-   "items": [
-    "<strong>US Federal Reserve rate (top of range)</strong> updated to 4.25%."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -1627,7 +1625,7 @@
    ],
    "10-yr": [
     "4.63%",
-    "Dec 11"
+    "Dec 14"
    ]
   },
   "rate_label": "Current OCR",
@@ -2702,7 +2700,9 @@
    "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/new-rbnz-research-sheds-light-on-economic-impacts-of-drought: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/new-rbnz-research-sheds-light-on-economic-impacts-of-drought",
    "page https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-governor-outlines-inflation-outlook-amid-uneven-recovery: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-governor-outlines-inflation-outlook-amid-uneven-recovery"
   ],
-  "ai_errors": [],
+  "ai_errors": [
+   "Gemini stream error: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
+  ],
   "sources_read": [
    {
     "title": "RBNZ encourages New Zealanders to consider second banking relationship to strengthen resilience",
