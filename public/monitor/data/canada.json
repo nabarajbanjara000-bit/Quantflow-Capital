@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "canada",
- "asof_date": "2026-12-14",
- "asof_label": "Dec 14, 2026",
- "generated_at": "2026-12-14T07:59:05.467Z",
- "data_updated_at": "2026-12-14T07:59:05.467Z",
+ "asof_date": "2026-12-15",
+ "asof_label": "Dec 15, 2026",
+ "generated_at": "2026-12-15T14:01:55.886Z",
+ "data_updated_at": "2026-12-15T14:01:55.886Z",
  "narrative_updated_at": "2026-12-13T07:37:45.669Z",
- "narrative_stale": false,
+ "narrative_stale": true,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "canada",
@@ -39,22 +39,22 @@
   "calendar_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
   "calendar_label": "Official BoC announcement schedule",
   "who": "The Bank of Canada (“the BoC”), Canada’s central bank. Its decisions are made by a small group of senior officials called the Governing Council, led by Governor Tiff Macklem. It aims to agree as a group, so there is no published vote count like in the U.S.",
-  "days_to_decision": 44
+  "days_to_decision": 43
  },
  "kpis": [
   {
    "label": "Bank of Canada rate",
    "value": "2.75%",
    "note": "",
-   "period": "Dec 10, 2026",
+   "period": "Dec 11, 2026",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
   },
   {
    "label": "Price rise, past year",
-   "value": "3.1%",
+   "value": "2.4%",
    "note": "",
-   "period": "Oct 2026",
+   "period": "Nov 2026",
    "source": "Statistics Canada",
    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260914/dq260914a-eng.htm"
   },
@@ -70,7 +70,7 @@
    "label": "10-year bond rate",
    "value": "3.59%",
    "note": "",
-   "period": "Dec 10, 2026",
+   "period": "Dec 11, 2026",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28"
   }
@@ -178,16 +178,16 @@
    "name": "Consumer Price Index (CPI), all items",
    "source": "Statistics Canada",
    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260914/dq260914a-eng.htm",
-   "value": "+3.1% vs a year ago",
-   "period": "Oct 2026 (+0.2% in the month)",
-   "released": "Detected Nov 16, 2026",
-   "previous": "+3.1% a year; +0.1% in the month (Sep 2026)",
+   "value": "+2.4% vs a year ago",
+   "period": "Nov 2026 (−0.6% in the month)",
+   "released": "Detected Dec 15, 2026",
+   "previous": "+3.1% a year; +0.2% in the month (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "yoy": 3.085299455535395,
-    "mom": 0.23529411764706687
+    "yoy": 2.3579201934703864,
+    "mom": -0.6455399061032874
    },
    "estimate": false
   },
@@ -197,15 +197,15 @@
    "name": "CPI-trim (BoC core measure)",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/rates/price-indexes/cpi/",
-   "value": "1.8%",
-   "period": "Oct 2026",
-   "released": "Detected Nov 16, 2026",
-   "previous": "1.9% (Sep 2026)",
+   "value": "1.7%",
+   "period": "Nov 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "1.8% (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "v": 1.8
+    "v": 1.7
    },
    "estimate": false
   },
@@ -216,12 +216,12 @@
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/rates/price-indexes/cpi/",
    "value": "2.0%",
-   "period": "Oct 2026",
-   "released": "Detected Nov 16, 2026",
-   "previous": "2.0% (Sep 2026)",
+   "period": "Nov 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "2.0% (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
     "v": 2
    },
@@ -233,15 +233,15 @@
    "name": "CPI without food and energy (CPI-XFET)",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/rates/price-indexes/cpi/",
-   "value": "1.8%",
-   "period": "Oct 2026",
-   "released": "Detected Nov 16, 2026",
-   "previous": "2.1% (Sep 2026)",
+   "value": "1.9%",
+   "period": "Nov 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "1.8% (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "v": 1.8
+    "v": 1.9
    },
    "estimate": false
   },
@@ -251,19 +251,18 @@
    "name": "CPI without gasoline",
    "source": "Statistics Canada",
    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260914/dq260914a-eng.htm",
-   "value": "+2.2% vs a year ago",
-   "period": "Oct 2026 (+0.4% in the month)",
-   "released": "Nov 16, 2026",
-   "previous": "+2.2% a year; −0.1% in the month (Sep 2026)",
-   "tag": "old",
+   "value": "+2.0% vs a year ago",
+   "period": "Nov 2026 (−0.1% in the month)",
+   "released": "Dec 14, 2026",
+   "previous": "+2.2% a year; +0.4% in the month (Oct 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "yoy": 2.19780219780219,
-    "mom": 0.3597122302158251
+    "yoy": 2.0134228187919323,
+    "mom": -0.11947431302270495
    },
-   "estimate": false,
-   "note": "Could not refresh today; showing last collected value."
+   "estimate": false
   },
   "gasoline_prices": {
    "id": "gasoline_prices",
@@ -271,19 +270,18 @@
    "name": "Gasoline prices",
    "source": "Statistics Canada",
    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260914/dq260914a-eng.htm",
-   "value": "+30.9% vs a year ago",
-   "period": "Oct 2026 (−2.5% in the month)",
-   "released": "Nov 16, 2026",
-   "previous": "+27.8% a year; +6.1% in the month (Sep 2026)",
-   "tag": "old",
+   "value": "+11.1% vs a year ago",
+   "period": "Nov 2026 (−13.6% in the month)",
+   "released": "Dec 14, 2026",
+   "previous": "+30.9% a year; −2.5% in the month (Oct 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "yoy": 30.892678034102296,
-    "mom": -2.4663677130044914
+    "yoy": 11.13300492610838,
+    "mom": -13.563218390804598
    },
-   "estimate": false,
-   "note": "Could not refresh today; showing last collected value."
+   "estimate": false
   },
   "rent": {
    "id": "rent",
@@ -291,19 +289,18 @@
    "name": "Rent",
    "source": "Statistics Canada",
    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260914/dq260914a-eng.htm",
-   "value": "+1.7% vs a year ago",
-   "period": "Oct 2026 (−0.1% in the month)",
-   "released": "Nov 16, 2026",
-   "previous": "+2.8% a year; +0.5% in the month (Sep 2026)",
-   "tag": "old",
+   "value": "+1.4% vs a year ago",
+   "period": "Nov 2026 (−0.2% in the month)",
+   "released": "Dec 14, 2026",
+   "previous": "+1.7% a year; −0.1% in the month (Oct 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "yoy": 1.7459361830222786,
-    "mom": -0.05913660555884048
+    "yoy": 1.3822115384615197,
+    "mom": -0.17751479289941363
    },
-   "estimate": false,
-   "note": "Could not refresh today; showing last collected value."
+   "estimate": false
   },
   "food_from_stores": {
    "id": "food_from_stores",
@@ -311,19 +308,18 @@
    "name": "Food from stores",
    "source": "Statistics Canada",
    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260914/dq260914a-eng.htm",
-   "value": "+2.0% vs a year ago",
-   "period": "Oct 2026 (−0.3% in the month)",
-   "released": "Nov 16, 2026",
-   "previous": "+1.7% a year; −0.7% in the month (Sep 2026)",
-   "tag": "old",
+   "value": "+1.5% vs a year ago",
+   "period": "Nov 2026 (+1.3% in the month)",
+   "released": "Dec 14, 2026",
+   "previous": "+2.0% a year; −0.3% in the month (Oct 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "yoy": 2.0123839009287714,
-    "mom": -0.3025718608169581
+    "yoy": 1.4690982776089268,
+    "mom": 1.3151239251391056
    },
-   "estimate": false,
-   "note": "Could not refresh today; showing last collected value."
+   "estimate": false
   },
   "businesses_inflation_expectations_1_an": {
    "id": "businesses_inflation_expectations_1_an",
@@ -607,12 +603,12 @@
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
    "value": "2.75%",
-   "period": "Dec 10, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "2.50% (Dec 9, 2026)",
+   "period": "Dec 11, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "2.75% (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-10",
+   "latest_date": "2026-12-11",
    "raw": {
     "v": 2.75
    },
@@ -625,12 +621,12 @@
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/AVG.INTWO/json?recent=6",
    "value": "2.75%",
-   "period": "Dec 10, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "2.50% (Dec 9, 2026)",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "2.75% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-10",
+   "latest_date": "2026-12-14",
    "raw": {
     "v": 2.75
    },
@@ -642,15 +638,15 @@
    "name": "2-year Government of Canada bond",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
-   "value": "3.19%",
-   "period": "Dec 10, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "3.23% (Dec 9, 2026)",
+   "value": "3.15%",
+   "period": "Dec 11, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "3.19% (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-10",
+   "latest_date": "2026-12-11",
    "raw": {
-    "v": 3.19
+    "v": 3.15
    },
    "estimate": false
   },
@@ -660,15 +656,15 @@
    "name": "5-year Government of Canada bond",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
-   "value": "3.33%",
-   "period": "Dec 10, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "3.36% (Dec 9, 2026)",
+   "value": "3.29%",
+   "period": "Dec 11, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "3.33% (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-10",
+   "latest_date": "2026-12-11",
    "raw": {
-    "v": 3.33
+    "v": 3.29
    },
    "estimate": false
   },
@@ -679,12 +675,12 @@
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
    "value": "3.59%",
-   "period": "Dec 10, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "3.62% (Dec 9, 2026)",
+   "period": "Dec 11, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "3.59% (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-10",
+   "latest_date": "2026-12-11",
    "raw": {
     "v": 3.59
    },
@@ -696,15 +692,15 @@
    "name": "Canadian dollar (US$1 in C$)",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-08-25",
-   "value": "C$1.4371",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "C$1.4378 (Dec 10, 2026)",
+   "value": "C$1.4428",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "C$1.4371 (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 1.4371
+    "v": 1.4428
    },
    "estimate": false
   },
@@ -802,18 +798,6 @@
  },
  "releases": [
   {
-   "id": "consumer_price_index_cpi_dec",
-   "name": "Consumer Price Index (CPI), November",
-   "publisher": "StatCan",
-   "date": "2026-12-14",
-   "date_label": "Mon Dec 14",
-   "time": "8:30 a.m. ET",
-   "url": "https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm",
-   "what": "How much the prices families pay changed in November, plus the BoC’s core measures.",
-   "weekly": false,
-   "timing": "after"
-  },
-  {
    "id": "summary_of_deliberations_dec",
    "name": "Summary of deliberations (Dec 9 meeting)",
    "publisher": "BoC",
@@ -840,8 +824,17 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
-   "items": []
+   "headline": "Here is what is new since the last update.",
+   "items": [
+    "<strong>Consumer Price Index (CPI), all items</strong>: now +2.4% vs a year ago, for Nov 2026 (−0.6% in the month). Before: +3.1% vs a year ago, for Oct 2026 (+0.2% in the month).",
+    "<strong>CPI-trim (BoC core measure)</strong>: now 1.7%, for Nov 2026. Before: 1.8%, for Oct 2026.",
+    "<strong>CPI-median (BoC core measure)</strong>: now 2.0%, for Nov 2026. Before: 2.0%, for Oct 2026.",
+    "<strong>CPI without food and energy (CPI-XFET)</strong>: now 1.9%, for Nov 2026. Before: 1.8%, for Oct 2026.",
+    "<strong>CPI without gasoline</strong>: now +2.0% vs a year ago, for Nov 2026 (−0.1% in the month). Before: +2.2% vs a year ago, for Oct 2026 (+0.4% in the month).",
+    "<strong>Gasoline prices</strong>: now +11.1% vs a year ago, for Nov 2026 (−13.6% in the month). Before: +30.9% vs a year ago, for Oct 2026 (−2.5% in the month).",
+    "<strong>Rent</strong>: now +1.4% vs a year ago, for Nov 2026 (−0.2% in the month). Before: +1.7% vs a year ago, for Oct 2026 (−0.1% in the month).",
+    "<strong>Food from stores</strong>: now +1.5% vs a year ago, for Nov 2026 (+1.3% in the month). Before: +2.0% vs a year ago, for Oct 2026 (−0.3% in the month)."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
@@ -1683,8 +1676,8 @@
   "card_why": "The BoC is expected to hold the rate at 2.75% at the January 27 meeting while assessing inflation persistence and labor market trends.",
   "mini": {
    "prices": [
-    "3.1%",
-    "CPI, Oct"
+    "2.4%",
+    "CPI, Nov"
    ],
    "jobless": [
     "6.4%",
@@ -1692,7 +1685,7 @@
    ],
    "10-yr": [
     "3.59%",
-    "Dec 10"
+    "Dec 11"
    ]
   },
   "rate_label": "Current BoC rate",
@@ -1797,6 +1790,95 @@
   "Inflation in Canada has been higher than anticipated and is projected to remain around 3% through much of 2027. It then returns close to 2% by the middle of 2028."
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "date_label": "Dec 15, 2026",
+   "since": "2026-12-14",
+   "since_label": "Dec 14, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "<strong>Consumer Price Index (CPI), all items</strong>: now +2.4% vs a year ago, for Nov 2026 (−0.6% in the month). Before: +3.1% vs a year ago, for Oct 2026 (+0.2% in the month).",
+     "<strong>CPI-trim (BoC core measure)</strong>: now 1.7%, for Nov 2026. Before: 1.8%, for Oct 2026.",
+     "<strong>CPI-median (BoC core measure)</strong>: now 2.0%, for Nov 2026. Before: 2.0%, for Oct 2026.",
+     "<strong>CPI without food and energy (CPI-XFET)</strong>: now 1.9%, for Nov 2026. Before: 1.8%, for Oct 2026.",
+     "<strong>CPI without gasoline</strong>: now +2.0% vs a year ago, for Nov 2026 (−0.1% in the month). Before: +2.2% vs a year ago, for Oct 2026 (+0.4% in the month).",
+     "<strong>Gasoline prices</strong>: now +11.1% vs a year ago, for Nov 2026 (−13.6% in the month). Before: +30.9% vs a year ago, for Oct 2026 (−2.5% in the month).",
+     "<strong>Rent</strong>: now +1.4% vs a year ago, for Nov 2026 (−0.2% in the month). Before: +1.7% vs a year ago, for Oct 2026 (−0.1% in the month).",
+     "<strong>Food from stores</strong>: now +1.5% vs a year ago, for Nov 2026 (+1.3% in the month). Before: +2.0% vs a year ago, for Oct 2026 (−0.3% in the month)."
+    ]
+   },
+   "data": [
+    {
+     "id": "consumer_price_index_cpi_all_items",
+     "name": "Consumer Price Index (CPI), all items",
+     "from": "+3.1% vs a year ago",
+     "from_period": "Oct 2026 (+0.2% in the month)",
+     "to": "+2.4% vs a year ago",
+     "to_period": "Nov 2026 (−0.6% in the month)"
+    },
+    {
+     "id": "cpi_trim_boc_core_measure",
+     "name": "CPI-trim (BoC core measure)",
+     "from": "1.8%",
+     "from_period": "Oct 2026",
+     "to": "1.7%",
+     "to_period": "Nov 2026"
+    },
+    {
+     "id": "cpi_median_boc_core_measure",
+     "name": "CPI-median (BoC core measure)",
+     "from": "2.0%",
+     "from_period": "Oct 2026",
+     "to": "2.0%",
+     "to_period": "Nov 2026"
+    },
+    {
+     "id": "cpi_without_food_and_energy_cpi_xfet",
+     "name": "CPI without food and energy (CPI-XFET)",
+     "from": "1.8%",
+     "from_period": "Oct 2026",
+     "to": "1.9%",
+     "to_period": "Nov 2026"
+    },
+    {
+     "id": "cpi_without_gasoline",
+     "name": "CPI without gasoline",
+     "from": "+2.2% vs a year ago",
+     "from_period": "Oct 2026 (+0.4% in the month)",
+     "to": "+2.0% vs a year ago",
+     "to_period": "Nov 2026 (−0.1% in the month)"
+    },
+    {
+     "id": "gasoline_prices",
+     "name": "Gasoline prices",
+     "from": "+30.9% vs a year ago",
+     "from_period": "Oct 2026 (−2.5% in the month)",
+     "to": "+11.1% vs a year ago",
+     "to_period": "Nov 2026 (−13.6% in the month)"
+    },
+    {
+     "id": "rent",
+     "name": "Rent",
+     "from": "+1.7% vs a year ago",
+     "from_period": "Oct 2026 (−0.1% in the month)",
+     "to": "+1.4% vs a year ago",
+     "to_period": "Nov 2026 (−0.2% in the month)"
+    },
+    {
+     "id": "food_from_stores",
+     "name": "Food from stores",
+     "from": "+2.0% vs a year ago",
+     "from_period": "Oct 2026 (−0.3% in the month)",
+     "to": "+1.5% vs a year ago",
+     "to_period": "Nov 2026 (+1.3% in the month)"
+    }
+   ],
+   "market": [],
+   "fed": [],
+   "verdict": null,
+   "ai_written": false
+  },
   {
    "date": "2026-12-12",
    "date_label": "Dec 12, 2026",
@@ -3211,13 +3293,10 @@
   }
  ],
  "qa": {
-  "data_errors": [
-   "cpi_without_gasoline: StatCan WDS HTTP 409",
-   "gasoline_prices: StatCan WDS HTTP 409",
-   "rent: StatCan WDS HTTP 409",
-   "food_from_stores: StatCan WDS HTTP 409"
+  "data_errors": [],
+  "ai_errors": [
+   "Gemini unavailable (gemini-3.5-flash-lite: HTTP 503)"
   ],
-  "ai_errors": [],
   "sources_read": [
    {
     "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
@@ -3274,6 +3353,6 @@
    "automatic": 27,
    "manual": 10
   },
-  "ai_ran": false
+  "ai_ran": true
  }
 }

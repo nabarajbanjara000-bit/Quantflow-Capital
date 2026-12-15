@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "uk",
- "asof_date": "2026-12-14",
- "asof_label": "Dec 14, 2026",
- "generated_at": "2026-12-14T08:01:48.615Z",
- "data_updated_at": "2026-12-14T08:01:48.615Z",
+ "asof_date": "2026-12-15",
+ "asof_label": "Dec 15, 2026",
+ "generated_at": "2026-12-15T14:04:29.888Z",
+ "data_updated_at": "2026-12-15T14:04:29.888Z",
  "narrative_updated_at": "2026-12-13T07:43:24.504Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
   "calendar_label": "Official BoE announcement dates",
   "who": "The Bank of England (“the BoE”), the UK’s central bank. Its interest rate is set by the <strong>Monetary Policy Committee (MPC)</strong>: nine people, led by Governor Andrew Bailey. Five work at the Bank and four are “external” experts from outside. Each member votes, and the Bank publishes every vote by name, so we can see exactly who wanted what.",
-  "days_to_decision": 3
+  "days_to_decision": 2
  },
  "kpis": [
   {
    "label": "Bank of England rate",
    "value": "4.00%",
    "note": "",
-   "period": "Dec 10, 2026",
+   "period": "Dec 14, 2026",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
@@ -60,17 +60,17 @@
   },
   {
    "label": "Unemployment",
-   "value": "4.6%",
+   "value": "4.7%",
    "note": "",
-   "period": "Sep 2026",
+   "period": "Oct 2026",
    "source": "Office for National Statistics",
    "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/september2026"
   },
   {
    "label": "10-year gilt rate",
-   "value": "5.09%",
+   "value": "4.99%",
    "note": "",
-   "period": "Dec 9, 2026",
+   "period": "Dec 11, 2026",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y"
   }
@@ -332,15 +332,15 @@
    "name": "Unemployment rate (16+)",
    "source": "Office for National Statistics",
    "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/september2026",
-   "value": "4.6%",
-   "period": "Sep 2026",
-   "released": "Nov 17, 2026",
-   "previous": "4.7% (Aug 2026)",
-   "tag": "old",
+   "value": "4.7%",
+   "period": "Oct 2026",
+   "released": "Dec 15, 2026",
+   "previous": "4.6% (Sep 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-09-01",
+   "latest_date": "2026-10-01",
    "raw": {
-    "v": 4.6
+    "v": 4.7
    },
    "estimate": false
   },
@@ -350,15 +350,15 @@
    "name": "Employment rate (16–64)",
    "source": "Office for National Statistics",
    "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/september2026",
-   "value": "75.4%",
-   "period": "Sep 2026",
-   "released": "Nov 17, 2026",
-   "previous": "75.3% (Aug 2026)",
-   "tag": "old",
+   "value": "75.3%",
+   "period": "Oct 2026",
+   "released": "Dec 15, 2026",
+   "previous": "75.4% (Sep 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-09-01",
+   "latest_date": "2026-10-01",
    "raw": {
-    "v": 75.4
+    "v": 75.3
    },
    "estimate": false
   },
@@ -368,15 +368,15 @@
    "name": "Economic inactivity rate (16–64)",
    "source": "Office for National Statistics",
    "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/september2026",
-   "value": "20.8%",
-   "period": "Sep 2026",
-   "released": "Nov 17, 2026",
-   "previous": "20.9% (Aug 2026)",
-   "tag": "old",
+   "value": "20.9%",
+   "period": "Oct 2026",
+   "released": "Dec 15, 2026",
+   "previous": "20.8% (Sep 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-09-01",
+   "latest_date": "2026-10-01",
    "raw": {
-    "v": 20.8
+    "v": 20.9
    },
    "estimate": false
   },
@@ -399,15 +399,15 @@
    "name": "Job vacancies",
    "source": "Office for National Statistics",
    "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/september2026",
-   "value": "690,000",
-   "period": "Oct 2026",
-   "released": "Nov 17, 2026",
-   "previous": "697,000 (Sep 2026)",
+   "value": "704,000",
+   "period": "Nov 2026",
+   "released": "Dec 15, 2026",
+   "previous": "695,000 (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "v": 690000
+    "v": 704000
    },
    "estimate": false
   },
@@ -417,15 +417,15 @@
    "name": "Regular pay growth (no bonuses)",
    "source": "Office for National Statistics",
    "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/september2026",
-   "value": "3.5%",
-   "period": "Sep 2026",
-   "released": "Nov 17, 2026",
-   "previous": "3.7% (Aug 2026)",
-   "tag": "old",
+   "value": "3.4%",
+   "period": "Oct 2026",
+   "released": "Dec 15, 2026",
+   "previous": "3.6% (Sep 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-09-01",
+   "latest_date": "2026-10-01",
    "raw": {
-    "v": 3.5
+    "v": 3.4
    },
    "estimate": false
   },
@@ -601,12 +601,12 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
    "value": "4.00%",
-   "period": "Dec 10, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "4.00% (Dec 9, 2026)",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "4.00% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-10",
+   "latest_date": "2026-12-14",
    "raw": {
     "v": 4
    },
@@ -619,14 +619,14 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
    "value": "3.986%",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "3.986% (Dec 8, 2026)",
+   "period": "Dec 11, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "3.986% (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-11",
    "raw": {
-    "v": 3.9856
+    "v": 3.9863
    },
    "estimate": false
   },
@@ -636,15 +636,15 @@
    "name": "10-year gilt yield",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "5.09%",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "5.09% (Dec 8, 2026)",
+   "value": "4.99%",
+   "period": "Dec 11, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "5.07% (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-11",
    "raw": {
-    "v": 5.092
+    "v": 4.9878
    },
    "estimate": false
   },
@@ -654,15 +654,15 @@
    "name": "5-year gilt yield",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "4.77%",
-   "period": "Dec 9, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "4.78% (Dec 8, 2026)",
+   "value": "4.67%",
+   "period": "Dec 11, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "4.77% (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-09",
+   "latest_date": "2026-12-11",
    "raw": {
-    "v": 4.7736
+    "v": 4.6686
    },
    "estimate": false
   },
@@ -685,15 +685,15 @@
    "name": "Pound vs U.S. dollar",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "US$1.2932",
-   "period": "Dec 10, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "US$1.3050 (Dec 9, 2026)",
+   "value": "US$1.2859",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "US$1.2926 (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-10",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 1.2932
+    "v": 1.2859
    },
    "estimate": false
   },
@@ -703,15 +703,15 @@
    "name": "Pound vs euro / trade-weighted index",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "€1.1994",
-   "period": "Dec 10, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "€1.1994 (Dec 9, 2026)",
+   "value": "€1.1973",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "€1.1984 (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-10",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 1.1994
+    "v": 1.1973
    },
    "estimate": false
   },
@@ -736,7 +736,7 @@
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "value": "$101.36 a barrel",
    "period": "Dec 8, 2026",
-   "released": "Dec 9, 2026",
+   "released": "Dec 11, 2026",
    "previous": "$95.19 (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
@@ -754,7 +754,7 @@
    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
    "value": "$84.21 a barrel",
    "period": "Dec 8, 2026",
-   "released": "Dec 9, 2026",
+   "released": "Dec 10, 2026",
    "previous": "$83.58 (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
@@ -797,12 +797,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 14, 2026",
-   "released": "Detected Dec 14, 2026",
-   "previous": "2.50% (Dec 13, 2026)",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "2.50% (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
     "v": 2.5
    },
@@ -812,8 +812,19 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
-   "items": []
+   "headline": "Here is what is new since the last update.",
+   "items": [
+    "<strong>Unemployment rate (16+)</strong>: now 4.7%, for Oct 2026. Before: 4.6%, for Sep 2026.",
+    "<strong>Employment rate (16–64)</strong>: now 75.3%, for Oct 2026. Before: 75.4%, for Sep 2026.",
+    "<strong>Economic inactivity rate (16–64)</strong>: now 20.9%, for Oct 2026. Before: 20.8%, for Sep 2026.",
+    "<strong>Job vacancies</strong>: now 704,000, for Nov 2026. Before: 690,000, for Oct 2026.",
+    "<strong>Regular pay growth (no bonuses)</strong>: now 3.4%, for Oct 2026. Before: 3.5%, for Sep 2026.",
+    "<strong>10-year gilt yield</strong> moved −0.10 pts: now 4.99%, was 5.09%.",
+    "<strong>5-year gilt yield</strong> moved −0.10 pts: now 4.67%, was 4.77%.",
+    "New official item: <a href=\"https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis/boes-response-to-the-ieos-evaluation-of-the-banks-approach-to-fmis\" target=\"_blank\" rel=\"noopener noreferrer\">The Bank of England’s response to the Independent Evaluation Office’s evaluation of the Bank’s approach to FMIs</a> (2026-12-15).",
+    "New official item: <a href=\"https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis\" target=\"_blank\" rel=\"noopener noreferrer\">Evaluation of the Bank’s approach to supervising Financial Market Infrastructure</a> (2026-12-15).",
+    "New official item: <a href=\"https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice\" target=\"_blank\" rel=\"noopener noreferrer\">Final sterling-denominated systemic stablecoins policy statement and Code of Practice</a> (2026-12-15)."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
@@ -1637,12 +1648,12 @@
     "CPI, Oct"
    ],
    "jobless": [
-    "4.6%",
-    "Sep"
+    "4.7%",
+    "Oct"
    ],
    "10-yr": [
-    "5.09%",
-    "Dec 9"
+    "4.99%",
+    "Dec 11"
    ]
   },
   "rate_label": "Current Bank Rate",
@@ -1756,6 +1767,108 @@
   "the case for further rate increases is not compelling to me unless energy prices remain high for an extended period"
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "date_label": "Dec 15, 2026",
+   "since": "2026-12-14",
+   "since_label": "Dec 14, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "<strong>Unemployment rate (16+)</strong>: now 4.7%, for Oct 2026. Before: 4.6%, for Sep 2026.",
+     "<strong>Employment rate (16–64)</strong>: now 75.3%, for Oct 2026. Before: 75.4%, for Sep 2026.",
+     "<strong>Economic inactivity rate (16–64)</strong>: now 20.9%, for Oct 2026. Before: 20.8%, for Sep 2026.",
+     "<strong>Job vacancies</strong>: now 704,000, for Nov 2026. Before: 690,000, for Oct 2026.",
+     "<strong>Regular pay growth (no bonuses)</strong>: now 3.4%, for Oct 2026. Before: 3.5%, for Sep 2026.",
+     "<strong>10-year gilt yield</strong> moved −0.10 pts: now 4.99%, was 5.09%.",
+     "<strong>5-year gilt yield</strong> moved −0.10 pts: now 4.67%, was 4.77%.",
+     "New official item: <a href=\"https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis/boes-response-to-the-ieos-evaluation-of-the-banks-approach-to-fmis\" target=\"_blank\" rel=\"noopener noreferrer\">The Bank of England’s response to the Independent Evaluation Office’s evaluation of the Bank’s approach to FMIs</a> (2026-12-15).",
+     "New official item: <a href=\"https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis\" target=\"_blank\" rel=\"noopener noreferrer\">Evaluation of the Bank’s approach to supervising Financial Market Infrastructure</a> (2026-12-15).",
+     "New official item: <a href=\"https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice\" target=\"_blank\" rel=\"noopener noreferrer\">Final sterling-denominated systemic stablecoins policy statement and Code of Practice</a> (2026-12-15)."
+    ]
+   },
+   "data": [
+    {
+     "id": "unemployment_rate_16",
+     "name": "Unemployment rate (16+)",
+     "from": "4.6%",
+     "from_period": "Sep 2026",
+     "to": "4.7%",
+     "to_period": "Oct 2026"
+    },
+    {
+     "id": "employment_rate_16_64",
+     "name": "Employment rate (16–64)",
+     "from": "75.4%",
+     "from_period": "Sep 2026",
+     "to": "75.3%",
+     "to_period": "Oct 2026"
+    },
+    {
+     "id": "economic_inactivity_rate_16_64",
+     "name": "Economic inactivity rate (16–64)",
+     "from": "20.8%",
+     "from_period": "Sep 2026",
+     "to": "20.9%",
+     "to_period": "Oct 2026"
+    },
+    {
+     "id": "job_vacancies",
+     "name": "Job vacancies",
+     "from": "690,000",
+     "from_period": "Oct 2026",
+     "to": "704,000",
+     "to_period": "Nov 2026"
+    },
+    {
+     "id": "regular_pay_growth_no_bonuses",
+     "name": "Regular pay growth (no bonuses)",
+     "from": "3.5%",
+     "from_period": "Sep 2026",
+     "to": "3.4%",
+     "to_period": "Oct 2026"
+    }
+   ],
+   "market": [
+    {
+     "id": "10_year_gilt_yield",
+     "name": "10-year gilt yield",
+     "from": "5.09%",
+     "from_period": "Dec 9, 2026",
+     "to": "4.99%",
+     "to_period": "Dec 11, 2026",
+     "move": "−0.10 pts"
+    },
+    {
+     "id": "5_year_gilt_yield",
+     "name": "5-year gilt yield",
+     "from": "4.77%",
+     "from_period": "Dec 9, 2026",
+     "to": "4.67%",
+     "to_period": "Dec 11, 2026",
+     "move": "−0.10 pts"
+    }
+   ],
+   "fed": [
+    {
+     "title": "The Bank of England’s response to the Independent Evaluation Office’s evaluation of the Bank’s approach to FMIs",
+     "date": "2026-12-15",
+     "url": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis/boes-response-to-the-ieos-evaluation-of-the-banks-approach-to-fmis"
+    },
+    {
+     "title": "Evaluation of the Bank’s approach to supervising Financial Market Infrastructure",
+     "date": "2026-12-15",
+     "url": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis"
+    },
+    {
+     "title": "Final sterling-denominated systemic stablecoins policy statement and Code of Practice",
+     "date": "2026-12-15",
+     "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice"
+    }
+   ],
+   "verdict": null,
+   "ai_written": false
+  },
   {
    "date": "2026-12-12",
    "date_label": "Dec 12, 2026",
@@ -3064,49 +3177,6 @@
    ],
    "verdict": null,
    "ai_written": true
-  },
-  {
-   "date": "2026-10-28",
-   "date_label": "Oct 28, 2026",
-   "since": "2026-10-27",
-   "since_label": "Oct 27, 2026",
-   "summary": {
-    "headline": "Brent crude oil moved from $128.12 to $123.10 a barrel.",
-    "items": [
-     "<strong>Brent crude oil</strong> fell from $128.12 to $123.10 a barrel, easing some near-term energy cost pressures while remaining elevated.",
-     "<strong>WTI crude oil</strong> moved from $105.25 to $103.37 a barrel."
-    ]
-   },
-   "data": [],
-   "market": [
-    {
-     "id": "brent_crude_oil",
-     "name": "Brent crude oil",
-     "from": "$115.22 a barrel",
-     "from_period": "Oct 20, 2026",
-     "to": "$123.10 a barrel",
-     "to_period": "Oct 27, 2026",
-     "move": "6.8%"
-    },
-    {
-     "id": "wti_crude_oil",
-     "name": "WTI crude oil",
-     "from": "$107.89 a barrel",
-     "from_period": "Oct 20, 2026",
-     "to": "$103.37 a barrel",
-     "to_period": "Oct 27, 2026",
-     "move": "-4.2%"
-    }
-   ],
-   "fed": [
-    {
-     "title": "Remit for the Monetary Policy Committee - October 2026",
-     "date": "2026-10-28",
-     "url": "https://www.bankofengland.co.uk/letter/2026/mpc-remit-2026"
-    }
-   ],
-   "verdict": null,
-   "ai_written": true
   }
  ],
  "qa": {
@@ -3174,6 +3244,21 @@
     "url": "https://www.bankofengland.co.uk/speech/2026/november/katharine-braddick-speech-at-the-uk-finance-annual-dinner"
    },
    {
+    "title": "The Bank of England’s response to the Independent Evaluation Office’s evaluation of the Bank’s approach to FMIs",
+    "date": "2026-12-15",
+    "url": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis/boes-response-to-the-ieos-evaluation-of-the-banks-approach-to-fmis"
+   },
+   {
+    "title": "Evaluation of the Bank’s approach to supervising Financial Market Infrastructure",
+    "date": "2026-12-15",
+    "url": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis"
+   },
+   {
+    "title": "Final sterling-denominated systemic stablecoins policy statement and Code of Practice",
+    "date": "2026-12-15",
+    "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice"
+   },
+   {
     "title": "Global determinacy according to HANK",
     "date": "2026-12-11",
     "url": "https://www.bankofengland.co.uk/working-paper/2026/global-determinacy-according-to-hank"
@@ -3187,21 +3272,6 @@
     "title": "We just ran thousands of local projections: here is what we learned about monetary policy",
     "date": "2026-12-11",
     "url": "https://www.bankofengland.co.uk/working-paper/2026/ran-thousands-of-local-projections-what-we-learned-about-monetary-policy"
-   },
-   {
-    "title": "Agents' summary of business conditions - December 2026",
-    "date": "2026-12-11",
-    "url": "https://www.bankofengland.co.uk/agents-summary/2026/december-2026"
-   },
-   {
-    "title": "Bank of England/Savanta Inflation Attitudes Survey - November 2026",
-    "date": "2026-12-11",
-    "url": "https://www.bankofengland.co.uk/inflation-attitudes-survey/2026/november-2026"
-   },
-   {
-    "title": "Bank of England Weekly Report 9 December 2026",
-    "date": "2026-12-10",
-    "url": "https://www.bankofengland.co.uk/weekly-report/2026/9-december-2026"
    }
   ],
   "coverage": {

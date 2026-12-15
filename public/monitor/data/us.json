@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "us",
- "asof_date": "2026-12-14",
- "asof_label": "Dec 14, 2026",
- "generated_at": "2026-12-14T07:57:55.410Z",
- "data_updated_at": "2026-12-14T07:57:55.410Z",
- "narrative_updated_at": "2026-12-13T07:36:10.242Z",
+ "asof_date": "2026-12-15",
+ "asof_label": "Dec 15, 2026",
+ "generated_at": "2026-12-15T13:59:11.620Z",
+ "data_updated_at": "2026-12-15T13:59:11.620Z",
+ "narrative_updated_at": "2026-12-15T13:59:11.619Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "calendar_label": "Official Fed meeting calendar",
   "who": "The Federal Reserve (“the Fed”), America's central bank. Its 12-person voting group is called the FOMC (Federal Open Market Committee).",
-  "days_to_decision": 44
+  "days_to_decision": 43
  },
  "kpis": [
   {
    "label": "Fed interest rate",
    "value": "4.00% – 4.25%",
    "note": "",
-   "period": "In effect Dec 13, 2026",
+   "period": "In effect Dec 15, 2026",
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "4.88%",
+   "value": "4.86%",
    "note": "",
-   "period": "Dec 11, 2026",
+   "period": "Dec 14, 2026",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610"
   }
@@ -254,7 +254,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "+3.8% vs a year ago",
    "period": "Oct 2026 (+0.3% in the month)",
-   "released": "Nov 27, 2026",
+   "released": "Nov 30, 2026",
    "previous": "+3.7% a year; +0.5% in the month (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -292,7 +292,7 @@
    "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
    "value": "+6.5% vs a year ago",
    "period": "Oct 2026 (+0.3% in the month)",
-   "released": "Nov 13, 2026",
+   "released": "Dec 14, 2026",
    "previous": "+6.3% a year; +1.4% in the month (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -309,15 +309,15 @@
    "name": "10-year inflation expectation (from bond markets)",
    "source": "FRED (St. Louis Fed)",
    "url": "https://fred.stlouisfed.org/series/T10YIE",
-   "value": "2.09%",
-   "period": "Dec 11, 2026",
-   "released": "Dec 11, 2026",
-   "previous": "2.13% (Dec 10, 2026)",
+   "value": "2.08%",
+   "period": "Dec 14, 2026",
+   "released": "Dec 14, 2026",
+   "previous": "2.09% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 2.09
+    "v": 2.08
    },
    "estimate": false
   },
@@ -329,7 +329,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "−6,000",
    "period": "Nov 2026",
-   "released": "Dec 4, 2026",
+   "released": "Dec 14, 2026",
    "previous": "+144,000 (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -348,7 +348,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "4.0%",
    "period": "Nov 2026",
-   "released": "Dec 4, 2026",
+   "released": "Dec 7, 2026",
    "previous": "4.1% (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -366,7 +366,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "+3.0% vs a year ago",
    "period": "Nov 2026 (+0.2% in the month)",
-   "released": "Dec 4, 2026",
+   "released": "Dec 10, 2026",
    "previous": "+3.2% a year; +0.4% in the month (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -385,7 +385,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "61.8%",
    "period": "Nov 2026",
-   "released": "Dec 7, 2026",
+   "released": "Dec 4, 2026",
    "previous": "61.9% (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -439,7 +439,7 @@
    "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
    "value": "7.7 million",
    "period": "Oct 2026",
-   "released": "Dec 1, 2026",
+   "released": "Dec 8, 2026",
    "previous": "7.5 million (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -457,7 +457,7 @@
    "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
    "value": "2.1%",
    "period": "Oct 2026",
-   "released": "Dec 1, 2026",
+   "released": "Dec 10, 2026",
    "previous": "2.2% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -493,7 +493,7 @@
    "url": "https://www.atlantafed.org/cqer/research/gdpnow",
    "value": "1.5% (estimate)",
    "period": "Q4 2026",
-   "released": "Dec 10, 2026",
+   "released": "Dec 9, 2026",
    "previous": "3.3% (Q3 2026)",
    "tag": "official",
    "manual": false,
@@ -511,7 +511,7 @@
    "url": "https://www.census.gov/retail/sales.html",
    "value": "+0.2% in the month",
    "period": "Oct 2026 (+6.8% vs a year ago)",
-   "released": "Nov 17, 2026",
+   "released": "Nov 26, 2026",
    "previous": "+0.8% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -548,7 +548,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "+0.5% in the month",
    "period": "Oct 2026",
-   "released": "Nov 25, 2026",
+   "released": "Nov 26, 2026",
    "previous": "−0.2% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -566,7 +566,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "4.1%",
    "period": "Oct 2026",
-   "released": "Nov 25, 2026",
+   "released": "Nov 26, 2026",
    "previous": "3.6% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -583,12 +583,12 @@
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
    "value": "4.00% – 4.25%",
-   "period": "In effect Dec 13, 2026",
+   "period": "In effect Dec 15, 2026",
    "released": "Changed Dec 10, 2026",
    "previous": "3.75% – 4.00% (before Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-13",
+   "latest_date": "2026-12-15",
    "raw": {
     "lo": 4,
     "hi": 4.25,
@@ -605,12 +605,12 @@
    "source": "Federal Reserve Bank of New York",
    "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "value": "4.14%",
-   "period": "Dec 10, 2026",
-   "released": "Dec 11, 2026",
-   "previous": "3.89% (Dec 9, 2026)",
+   "period": "Dec 11, 2026",
+   "released": "Dec 14, 2026",
+   "previous": "4.14% (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-10",
+   "latest_date": "2026-12-11",
    "raw": {
     "v": 4.14
    },
@@ -622,15 +622,15 @@
    "name": "3-month Treasury bill",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "4.37%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "4.36% (Dec 10, 2026)",
+   "value": "4.39%",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "4.37% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 4.37
+    "v": 4.39
    },
    "estimate": false
   },
@@ -640,15 +640,15 @@
    "name": "2-year Treasury yield",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "4.74%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "4.78% (Dec 10, 2026)",
+   "value": "4.72%",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "4.74% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 4.74
+    "v": 4.72
    },
    "estimate": false
   },
@@ -658,15 +658,15 @@
    "name": "10-year Treasury yield",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "4.88%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "4.93% (Dec 10, 2026)",
+   "value": "4.86%",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "4.88% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 4.88
+    "v": 4.86
    },
    "estimate": false
   },
@@ -676,15 +676,15 @@
    "name": "30-year Treasury yield",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "5.26%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "5.30% (Dec 10, 2026)",
+   "value": "5.24%",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "5.26% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 5.26
+    "v": 5.24
    },
    "estimate": false
   },
@@ -694,15 +694,15 @@
    "name": "High-yield credit spread",
    "source": "FRED / ICE BofA",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "value": "3.76%",
-   "period": "Dec 10, 2026",
-   "released": "Dec 11, 2026",
-   "previous": "3.65% (Dec 9, 2026)",
+   "value": "3.80%",
+   "period": "Dec 11, 2026",
+   "released": "Dec 14, 2026",
+   "previous": "3.76% (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-10",
+   "latest_date": "2026-12-11",
    "raw": {
-    "v": 3.76
+    "v": 3.8
    },
    "estimate": false
   },
@@ -714,7 +714,7 @@
    "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
    "value": "Median 3.6%",
    "period": "End of 2029",
-   "released": "Dec 9, 2026",
+   "released": "Dec 10, 2026",
    "previous": "—",
    "tag": "official",
    "manual": false,
@@ -763,7 +763,7 @@
    "url": "https://www.eia.gov/petroleum/gasdiesel/",
    "value": "$3.464 a gallon",
    "period": "Week ending Dec 7, 2026",
-   "released": "Dec 8, 2026",
+   "released": "Dec 10, 2026",
    "previous": "$3.505 (Week ending Nov 30, 2026)",
    "tag": "official",
    "manual": false,
@@ -780,12 +780,12 @@
    "source": "ECB via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 11, 2026",
-   "released": "Dec 11, 2026",
-   "previous": "2.50% (Dec 10, 2026)",
+   "period": "Dec 15, 2026",
+   "released": "Dec 15, 2026",
+   "previous": "2.50% (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-15",
    "raw": {
     "v": 2.5
    },
@@ -905,8 +905,10 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
-   "items": []
+   "headline": "Vice Chair Bowman delivered introductory remarks on modernization at a Financial Stability Board event.",
+   "items": [
+    "<strong>Vice Chair for Supervision Michelle W. Bowman</strong> delivered introductory remarks at the Financial Stability Board's Virtual Outreach Event on regulatory and supervisory modernization (December 15, 2026), emphasizing the importance of focusing on material risks and forward-looking supervision."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
@@ -943,7 +945,7 @@
    },
    {
     "title": "Reasons the Fed might hold in January 2027",
-    "html": "<ul><li><strong>Assessing recent tightening.</strong> Having just raised rates at the December meeting, officials will want time to evaluate how the higher borrowing costs ripple through the economy.</li><li><strong>Job market cooling signals.</strong> November payrolls fell by 6,000, reminding policymakers that hiring can slow rapidly.</li><li><strong>Natural financial brakes.</strong> The interest rate on 10-year U.S. government bonds stands at 4.88%, making mortgages and business loans more expensive without requiring immediate further Fed action.</li><li><strong>Data-dependent approach.</strong> Leadership has stressed that future policy steps will depend strictly on incoming economic reports.</li></ul>"
+    "html": "<ul><li><strong>Assessing recent tightening.</strong> Having just raised rates at the December meeting, officials will want time to evaluate how the higher borrowing costs ripple through the economy.</li><li><strong>Job market cooling signals.</strong> November payrolls fell by 6,000, reminding policymakers that hiring can slow rapidly.</li><li><strong>Natural financial brakes.</strong> The interest rate on 10-year U.S. government bonds stands at 4.86%, making mortgages and business loans more expensive without requiring immediate further Fed action.</li><li><strong>Data-dependent approach.</strong> Leadership has stressed that future policy steps will depend strictly on incoming economic reports.</li></ul>"
    },
    {
     "title": "Why further rate rises remain possible",
@@ -1119,7 +1121,7 @@
    },
    {
     "because": "our reading is that the Fed will likely hold steady in January 2027 as it evaluates the impact of its December rate hike.",
-    "date_label": "December 13, 2026",
+    "date_label": "December 15, 2026",
     "kind": "now",
     "people": "With the target range at 4.00%–4.25%, consumers and businesses navigate tighter financial conditions.",
     "sources": [
@@ -1143,13 +1145,13 @@
     "for": [
      "<strong>Recent rate hike in December.</strong> The Fed already raised the rate to 4.00%–4.25% and needs time to assess its effect.",
      "<strong>Labor market softening.</strong> November payrolls contracted by 6,000 jobs.",
-     "<strong>Market bond yields.</strong> The 10-year Treasury yield at 4.88% already acts as a restrictive brake."
+     "<strong>Market bond yields.</strong> The 10-year Treasury yield at 4.86% already acts as a restrictive brake."
     ],
     "meaning": "the Fed keeps its foot where it is on the brake, choosing to assess incoming economic reports before making its next move.",
     "option": "hold",
+    "prob": 65,
     "rank_label": "Most likely",
-    "title": "Hold: keep the rate at 4.00%–4.25%",
-    "prob": 65
+    "title": "Hold: keep the rate at 4.00%–4.25%"
    },
    {
     "against": [
@@ -1163,9 +1165,9 @@
     ],
     "meaning": "the Fed presses the brake a little harder to show it is serious about bringing prices down.",
     "option": "raise",
+    "prob": 30,
     "rank_label": "Close second",
-    "title": "Raise: up 0.25 points, to 4.25%–4.50%",
-    "prob": 30
+    "title": "Raise: up 0.25 points, to 4.25%–4.50%"
    },
    {
     "against": [
@@ -1178,9 +1180,9 @@
     ],
     "meaning": "the Fed would switch from the brake to the gas, reversing its recent policy stance.",
     "option": "cut",
+    "prob": 5,
     "rank_label": "Unlikely",
-    "title": "Cut: lower the rate",
-    "prob": 5
+    "title": "Cut: lower the rate"
    }
   ],
   "change": {
@@ -1259,7 +1261,7 @@
     "look": "U.S. government bond rates (Treasury yields), credit spreads, and market inflation expectations.",
     "matters": "Higher market rates act as a natural economic brake.",
     "one": "Borrowing costs remain elevated, but credit markets are calm.",
-    "why": "The 10-year Treasury yield stands at 4.88%, while credit spreads remain stable at 3.76%."
+    "why": "The 10-year Treasury yield stands at 4.86%, while credit spreads remain stable at 3.80%."
    }
   ],
   "indicators": {
@@ -1309,7 +1311,7 @@
     "now_label": "Calm",
     "now_tone": "good",
     "what": "by comparing two kinds of government bonds, we can work out how much inflation investors expect over the next 10 years.",
-    "why": "at 2.09%, investors expect long-term inflation to remain near the Fed's target."
+    "why": "at 2.08%, investors expect long-term inflation to remain near the Fed's target."
    },
    "new_jobs_nonfarm_payrolls": {
     "now_label": "Hiring contracted",
@@ -1399,7 +1401,7 @@
     "now_label": "Raised",
     "now_tone": "info",
     "what": "the interest rate banks charge each other for overnight loans. The Fed sets a range and keeps the actual rate inside it.",
-    "why": "at 4.00%–4.25% (in effect Dec 12, 2026, following the December change), this is the main policy tool."
+    "why": "at 4.00%–4.25% (in effect Dec 15, 2026, following the December change), this is the main policy tool."
    },
    "effective_federal_funds_rate": {
     "now_label": "Mid-range",
@@ -1411,31 +1413,31 @@
     "now_label": "Steady",
     "now_tone": "mixed",
     "what": "the interest rate the U.S. government pays to borrow for three months.",
-    "why": "at 4.37%, it reflects current short-term borrowing conditions."
+    "why": "at 4.39%, it reflects current short-term borrowing conditions."
    },
    "2_year_treasury_yield": {
     "now_label": "Elevated",
     "now_tone": "mixed",
     "what": "the interest the government pays to borrow for two years.",
-    "why": "at 4.74%, it reflects market expectations for Fed policy over the medium term."
+    "why": "at 4.72%, it reflects market expectations for Fed policy over the medium term."
    },
    "10_year_treasury_yield": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "the interest the government pays to borrow for ten years.",
-    "why": "at 4.88%, it acts as a benchmark for mortgages and business loans."
+    "why": "at 4.86%, it acts as a benchmark for mortgages and business loans."
    },
    "30_year_treasury_yield": {
     "now_label": "High",
     "now_tone": "info",
     "what": "the interest the government pays to borrow for thirty years.",
-    "why": "at 5.26%, it reflects long-term borrowing costs for the government."
+    "why": "at 5.24%, it reflects long-term borrowing costs for the government."
    },
    "high_yield_credit_spread": {
     "now_label": "Lenders calm",
     "now_tone": "good",
     "what": "the extra interest that riskier companies pay to borrow over government rates.",
-    "why": "at 3.76%, it remains low, showing calm financial conditions."
+    "why": "at 3.80%, it remains low, showing calm financial conditions."
    },
    "fed_officials_end_2026_rate_forecast_d": {
     "now_label": "Projections released",
@@ -1475,6 +1477,23 @@
    }
   },
   "said": [
+   {
+    "n": "Vice Chair Michelle Bowman",
+    "now": [
+     "now-info",
+     "Introductory Remarks on Regulatory and Supervisory Modernization"
+    ],
+    "p": "Financial Stability Board Virtual Outreach Event",
+    "pv": "Governor Lisa Cook speech",
+    "r": "2026-12-15",
+    "s": "Federal Reserve",
+    "u": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+    "v": "Introductory Remarks",
+    "w": [
+     "What it said: discussed regulatory and supervisory modernization, emphasizing a focus on material risks, tailoring and proportionality, and forward-looking frameworks.",
+     "Why it matters: highlights ongoing efforts by Fed leadership to ensure supervision results in timely identification and mitigation of material risks."
+    ]
+   },
    {
     "n": "Governor Lisa Cook",
     "now": [
@@ -1749,8 +1768,8 @@
     "Nov"
    ],
    "10-yr": [
-    "4.88%",
-    "Dec 11"
+    "4.86%",
+    "Dec 14"
    ]
   },
   "rate_label": "Current Fed rate",
@@ -1879,6 +1898,29 @@
   "some flexibility about when those hikes will occur."
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "date_label": "Dec 15, 2026",
+   "since": "2026-12-14",
+   "since_label": "Dec 14, 2026",
+   "summary": {
+    "headline": "Vice Chair Bowman delivered introductory remarks on modernization at a Financial Stability Board event.",
+    "items": [
+     "<strong>Vice Chair for Supervision Michelle W. Bowman</strong> delivered introductory remarks at the Financial Stability Board's Virtual Outreach Event on regulatory and supervisory modernization (December 15, 2026), emphasizing the importance of focusing on material risks and forward-looking supervision."
+    ]
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "Bowman, Introductory Remarks",
+     "date": "2026-12-15",
+     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-12",
    "date_label": "Dec 12, 2026",
@@ -3551,81 +3593,6 @@
     "to_text": "HOLD (hold 75% / raise 23% / cut 2%)"
    },
    "ai_written": true
-  },
-  {
-   "date": "2026-10-28",
-   "date_label": "Oct 28, 2026",
-   "since": "2026-10-27",
-   "since_label": "Oct 27, 2026",
-   "summary": {
-    "headline": "The Fed held its rate at 3.75%–4.00% on October 28, with two voters preferring a rise.",
-    "items": [
-     "<strong>Federal Reserve rate decision</strong> on Oct 28, 2026: maintained the target range at 3.75%–4.00% by a 10–2 vote.",
-     "<strong>Dissenting votes</strong>: Lisa D. Cook and Beth M. Hammack voted to raise the target range by 1/4 percentage point.",
-     "<strong>GDPNow model estimate</strong> for Q3 2026 ticked down from 3.4% to 3.3% on Oct 28, 2026.",
-     "<strong>Oil price (WTI crude)</strong> fell from $105.25 to $103.37 a barrel by Oct 27, 2026."
-    ]
-   },
-   "data": [
-    {
-     "id": "gdpnow_model_estimate_summer",
-     "name": "GDPNow model estimate (current quarter)",
-     "from": "3.4% (estimate)",
-     "from_period": "Q3 2026",
-     "to": "3.3% (estimate)",
-     "to_period": "Q3 2026"
-    }
-   ],
-   "market": [
-    {
-     "id": "10_year_treasury_yield",
-     "name": "10-year Treasury yield",
-     "from": "4.99%",
-     "from_period": "Oct 27, 2026",
-     "to": "5.05%",
-     "to_period": "Oct 28, 2026",
-     "move": "+0.06 pts"
-    },
-    {
-     "id": "30_year_treasury_yield",
-     "name": "30-year Treasury yield",
-     "from": "5.30%",
-     "from_period": "Oct 27, 2026",
-     "to": "5.37%",
-     "to_period": "Oct 28, 2026",
-     "move": "+0.07 pts"
-    },
-    {
-     "id": "high_yield_credit_spread",
-     "name": "High-yield credit spread",
-     "from": "3.30%",
-     "from_period": "Oct 26, 2026",
-     "to": "3.18%",
-     "to_period": "Oct 27, 2026",
-     "move": "−0.12 pts"
-    },
-    {
-     "id": "oil_price_wti_crude",
-     "name": "Oil price (WTI crude)",
-     "from": "$107.89 a barrel",
-     "from_period": "Oct 20, 2026",
-     "to": "$103.37 a barrel",
-     "to_period": "Oct 27, 2026",
-     "move": "-4.2%"
-    }
-   ],
-   "fed": [
-    {
-     "title": "Federal Reserve issues FOMC statement",
-     "date": "2026-10-28",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
-    }
-   ],
-   "verdict": {
-    "from_text": "HOLD (hold 55% / raise 40% / cut 5%)",
-    "to_text": "HOLD (hold 80% / raise 18% / cut 2%)"
-   },
-   "ai_written": true
   }
  ],
  "qa": {
@@ -3658,6 +3625,11 @@
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
    },
    {
+    "title": "Bowman, Introductory Remarks",
+    "date": "2026-12-15",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm"
+   },
+   {
     "title": "Cook, Continuous Improvement in Financial Stability Analysis",
     "date": "2026-12-11",
     "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm"
@@ -3681,17 +3653,12 @@
     "title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks",
     "date": "2026-11-19",
     "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm"
-   },
-   {
-    "title": "Barr, Investing in America’s Underserved Communities",
-    "date": "2026-11-18",
-    "url": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm"
    }
   ],
   "coverage": {
    "automatic": 33,
    "manual": 2
   },
-  "ai_ran": false
+  "ai_ran": true
  }
 }

@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "newzealand",
- "asof_date": "2026-12-14",
- "asof_label": "Dec 14, 2026",
- "generated_at": "2026-12-14T08:00:14.784Z",
- "data_updated_at": "2026-12-14T08:00:14.784Z",
+ "asof_date": "2026-12-15",
+ "asof_label": "Dec 15, 2026",
+ "generated_at": "2026-12-15T14:02:43.171Z",
+ "data_updated_at": "2026-12-15T14:02:43.171Z",
  "narrative_updated_at": "2026-12-13T07:40:32.997Z",
  "narrative_stale": true,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -62,9 +62,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "4.63%",
+   "value": "4.61%",
    "note": "",
-   "period": "Dec 14, 2026",
+   "period": "Dec 15, 2026",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield"
   }
@@ -557,12 +557,12 @@
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/3-month-bill-yield",
    "value": "3.35%",
-   "period": "Dec 14, 2026",
-   "released": "Detected Dec 14, 2026",
-   "previous": "3.35% (Dec 11, 2026)",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "3.35% (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
     "v": 3.35
    },
@@ -574,15 +574,15 @@
    "name": "2-year government bond yield",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/2-year-note-yield",
-   "value": "3.87%",
-   "period": "Dec 14, 2026",
-   "released": "Detected Dec 14, 2026",
-   "previous": "3.86% (Dec 11, 2026)",
+   "value": "3.86%",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "3.87% (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 3.873
+    "v": 3.86
    },
    "estimate": false
   },
@@ -592,15 +592,15 @@
    "name": "10-year government bond yield",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield",
-   "value": "4.63%",
-   "period": "Dec 14, 2026",
-   "released": "Detected Dec 14, 2026",
-   "previous": "4.63% (Dec 11, 2026)",
+   "value": "4.61%",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "4.63% (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 4.632
+    "v": 4.61
    },
    "estimate": false
   },
@@ -664,7 +664,7 @@
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "value": "$101.36 a barrel",
    "period": "Dec 8, 2026",
-   "released": "Dec 9, 2026",
+   "released": "Dec 14, 2026",
    "previous": "$95.19 (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
@@ -712,12 +712,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.25%",
-   "period": "Dec 13, 2026",
-   "released": "Dec 13, 2026",
-   "previous": "4.25% (Dec 12, 2026)",
+   "period": "Dec 15, 2026",
+   "released": "Dec 15, 2026",
+   "previous": "4.25% (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-13",
+   "latest_date": "2026-12-15",
    "raw": {
     "v": 4.25
    },
@@ -730,12 +730,12 @@
    "source": "ECB via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 14, 2026",
-   "released": "Detected Dec 14, 2026",
-   "previous": "2.50% (Dec 13, 2026)",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "2.50% (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
     "v": 2.5
    },
@@ -1624,8 +1624,8 @@
     "Q3"
    ],
    "10-yr": [
-    "4.63%",
-    "Dec 14"
+    "4.61%",
+    "Dec 15"
    ]
   },
   "rate_label": "Current OCR",

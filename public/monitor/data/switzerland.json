@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "switzerland",
- "asof_date": "2026-12-14",
- "asof_label": "Dec 14, 2026",
- "generated_at": "2026-12-14T08:01:37.109Z",
- "data_updated_at": "2026-12-14T08:01:37.109Z",
+ "asof_date": "2026-12-15",
+ "asof_label": "Dec 15, 2026",
+ "generated_at": "2026-12-15T14:04:19.193Z",
+ "data_updated_at": "2026-12-15T14:04:19.193Z",
  "narrative_updated_at": "2026-12-13T07:42:42.041Z",
- "narrative_stale": false,
+ "narrative_stale": true,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "switzerland",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
   "calendar_label": "Official SNB time schedule",
   "who": "The Swiss National Bank (“the SNB”), Switzerland’s central bank. Decisions are taken by its <strong>Governing Board</strong>, just three people: Chairman Martin Schlegel, Vice Chairman Antoine Martin and Petra Tschudin. They decide together and publish no vote count.",
-  "days_to_decision": 94
+  "days_to_decision": 93
  },
  "kpis": [
   {
    "label": "SNB policy rate",
    "value": "0.00%",
    "note": "",
-   "period": "Dec 11, 2026",
+   "period": "Dec 15, 2026",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "0.492%",
+   "value": "0.456%",
    "note": "",
-   "period": "Dec 11, 2026",
+   "period": "Dec 15, 2026",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates"
   }
@@ -491,12 +491,12 @@
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
    "value": "0.00%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "0.00% (Dec 10, 2026)",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "0.00% (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-15",
    "raw": {
     "v": 0
    },
@@ -509,12 +509,12 @@
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
    "value": "-0.25%",
-   "period": "Dec 4, 2026",
-   "released": "Detected Dec 8, 2026",
-   "previous": "-0.25% (Dec 3, 2026)",
+   "period": "Dec 11, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "-0.25% (Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-04",
+   "latest_date": "2026-12-11",
    "raw": {
     "v": -0.25
    },
@@ -527,12 +527,12 @@
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
    "value": "-0.04%",
-   "period": "Dec 10, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "-0.04% (Dec 9, 2026)",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "-0.04% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-10",
+   "latest_date": "2026-12-14",
    "raw": {
     "v": -0.04
    },
@@ -544,15 +544,15 @@
    "name": "10-year Confederation bond yield",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "0.492%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "0.565% (Dec 10, 2026)",
+   "value": "0.456%",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "0.485% (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 0.492
+    "v": 0.456
    },
    "estimate": false
   },
@@ -562,15 +562,15 @@
    "name": "2-year Confederation bond yield",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/switzerland/2-year-note-yield",
-   "value": "0.22%",
-   "period": "Dec 14, 2026",
-   "released": "Detected Dec 14, 2026",
-   "previous": "0.23% (Dec 11, 2026)",
+   "value": "0.19%",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "0.19% (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 0.223
+    "v": 0.186
    },
    "estimate": false
   },
@@ -580,15 +580,15 @@
    "name": "Euro in francs",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "CHF 0.9279",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "CHF 0.9326 (Dec 10, 2026)",
+   "value": "CHF 0.9317",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "CHF 0.9306 (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 0.9279
+    "v": 0.9317
    },
    "estimate": false
   },
@@ -598,15 +598,15 @@
    "name": "U.S. dollar in francs",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "CHF 0.8565",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 12, 2026",
-   "previous": "CHF 0.8583 (Dec 10, 2026)",
+   "value": "CHF 0.8674",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "CHF 0.8646 (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 0.8565
+    "v": 0.8674
    },
    "estimate": false
   },
@@ -682,12 +682,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 14, 2026",
-   "released": "Detected Dec 14, 2026",
-   "previous": "2.50% (Dec 13, 2026)",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 15, 2026",
+   "previous": "2.50% (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
     "v": 2.5
    },
@@ -736,8 +736,11 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
-   "items": []
+   "headline": "Here is what is new since the last update.",
+   "items": [
+    "New official item: <a href=\"https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261215\" target=\"_blank\" rel=\"noopener noreferrer\">2026-12-15 - Management takeover of Landqart AG</a> (2026-12-15).",
+    "New official item: <a href=\"https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261214\" target=\"_blank\" rel=\"noopener noreferrer\">2026-12-14 - SNB adjusts remuneration of sight deposits</a> (2026-12-14)."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
@@ -1512,8 +1515,8 @@
     "Sep"
    ],
    "10-yr": [
-    "0.492%",
-    "Dec 11"
+    "0.456%",
+    "Dec 15"
    ]
   },
   "rate_label": "Current SNB policy rate",
@@ -1610,6 +1613,35 @@
   "Inflation has risen further in recent months. On the one hand, this is attributable to higher energy prices. On the other hand, we are seeing initial signs of broader inflation dynamics."
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "date_label": "Dec 15, 2026",
+   "since": "2026-12-14",
+   "since_label": "Dec 14, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "New official item: <a href=\"https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261215\" target=\"_blank\" rel=\"noopener noreferrer\">2026-12-15 - Management takeover of Landqart AG</a> (2026-12-15).",
+     "New official item: <a href=\"https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261214\" target=\"_blank\" rel=\"noopener noreferrer\">2026-12-14 - SNB adjusts remuneration of sight deposits</a> (2026-12-14)."
+    ]
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "2026-12-15 - Management takeover of Landqart AG",
+     "date": "2026-12-15",
+     "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261215"
+    },
+    {
+     "title": "2026-12-14 - SNB adjusts remuneration of sight deposits",
+     "date": "2026-12-14",
+     "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261214"
+    }
+   ],
+   "verdict": null,
+   "ai_written": false
+  },
   {
    "date": "2026-12-12",
    "date_label": "Dec 12, 2026",
@@ -2047,8 +2079,20 @@
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [],
+  "ai_errors": [
+   "Gemini unavailable (gemini-3.5-flash-lite: HTTP 503)"
+  ],
   "sources_read": [
+   {
+    "title": "2026-12-15 - Management takeover of Landqart AG",
+    "date": "2026-12-15",
+    "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261215"
+   },
+   {
+    "title": "2026-12-14 - SNB adjusts remuneration of sight deposits",
+    "date": "2026-12-14",
+    "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261214"
+   },
    {
     "title": "2026-12-11 - Silvan Wildhaber nominated for election to Bank Council of Swiss National Bank",
     "date": "2026-12-11",
@@ -2070,11 +2114,6 @@
     "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261124_2"
    },
    {
-    "title": "2026-11-24 - Issuance calendar for Confederation bonds and money market debt register claims in 2027",
-    "date": "2026-11-24",
-    "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261124_1"
-   },
-   {
     "title": "2026-12-10 - Monetary policy assessment of 10 December 2026",
     "date": "2026-12-10",
     "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
@@ -2089,6 +2128,6 @@
    "automatic": 10,
    "manual": 28
   },
-  "ai_ran": false
+  "ai_ran": true
  }
 }
