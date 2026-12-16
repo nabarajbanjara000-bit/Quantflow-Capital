@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "canada",
- "asof_date": "2026-12-15",
- "asof_label": "Dec 15, 2026",
- "generated_at": "2026-12-15T14:01:55.886Z",
- "data_updated_at": "2026-12-15T14:01:55.886Z",
- "narrative_updated_at": "2026-12-13T07:37:45.669Z",
- "narrative_stale": true,
+ "asof_date": "2026-12-16",
+ "asof_label": "Dec 16, 2026",
+ "generated_at": "2026-12-16T08:40:06.084Z",
+ "data_updated_at": "2026-12-16T08:40:06.084Z",
+ "narrative_updated_at": "2026-12-16T08:40:06.084Z",
+ "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "canada",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
   "calendar_label": "Official BoC announcement schedule",
   "who": "The Bank of Canada (“the BoC”), Canada’s central bank. Its decisions are made by a small group of senior officials called the Governing Council, led by Governor Tiff Macklem. It aims to agree as a group, so there is no published vote count like in the U.S.",
-  "days_to_decision": 43
+  "days_to_decision": 42
  },
  "kpis": [
   {
    "label": "Bank of Canada rate",
    "value": "2.75%",
    "note": "",
-   "period": "Dec 11, 2026",
+   "period": "Dec 14, 2026",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "3.59%",
+   "value": "3.55%",
    "note": "",
-   "period": "Dec 11, 2026",
+   "period": "Dec 14, 2026",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28"
   }
@@ -603,12 +603,12 @@
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
    "value": "2.75%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "2.75% (Dec 10, 2026)",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "2.75% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
     "v": 2.75
    },
@@ -638,15 +638,15 @@
    "name": "2-year Government of Canada bond",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
-   "value": "3.15%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "3.19% (Dec 10, 2026)",
+   "value": "3.14%",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "3.15% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 3.15
+    "v": 3.14
    },
    "estimate": false
   },
@@ -656,15 +656,15 @@
    "name": "5-year Government of Canada bond",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
-   "value": "3.29%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "3.33% (Dec 10, 2026)",
+   "value": "3.26%",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "3.29% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 3.29
+    "v": 3.26
    },
    "estimate": false
   },
@@ -674,15 +674,15 @@
    "name": "10-year Government of Canada bond",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/group/bond_yields_benchmark/json?start_date=2026-09-28",
-   "value": "3.59%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "3.59% (Dec 10, 2026)",
+   "value": "3.55%",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "3.59% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 3.59
+    "v": 3.55
    },
    "estimate": false
   },
@@ -692,15 +692,15 @@
    "name": "Canadian dollar (US$1 in C$)",
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-08-25",
-   "value": "C$1.4428",
-   "period": "Dec 14, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "C$1.4371 (Dec 11, 2026)",
+   "value": "C$1.4412",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "C$1.4428 (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 1.4428
+    "v": 1.4412
    },
    "estimate": false
   },
@@ -824,16 +824,9 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
+   "headline": "No major economic data releases today; new speeches discuss AI and financial stability.",
    "items": [
-    "<strong>Consumer Price Index (CPI), all items</strong>: now +2.4% vs a year ago, for Nov 2026 (−0.6% in the month). Before: +3.1% vs a year ago, for Oct 2026 (+0.2% in the month).",
-    "<strong>CPI-trim (BoC core measure)</strong>: now 1.7%, for Nov 2026. Before: 1.8%, for Oct 2026.",
-    "<strong>CPI-median (BoC core measure)</strong>: now 2.0%, for Nov 2026. Before: 2.0%, for Oct 2026.",
-    "<strong>CPI without food and energy (CPI-XFET)</strong>: now 1.9%, for Nov 2026. Before: 1.8%, for Oct 2026.",
-    "<strong>CPI without gasoline</strong>: now +2.0% vs a year ago, for Nov 2026 (−0.1% in the month). Before: +2.2% vs a year ago, for Oct 2026 (+0.4% in the month).",
-    "<strong>Gasoline prices</strong>: now +11.1% vs a year ago, for Nov 2026 (−13.6% in the month). Before: +30.9% vs a year ago, for Oct 2026 (−2.5% in the month).",
-    "<strong>Rent</strong>: now +1.4% vs a year ago, for Nov 2026 (−0.2% in the month). Before: +1.7% vs a year ago, for Oct 2026 (−0.1% in the month).",
-    "<strong>Food from stores</strong>: now +1.5% vs a year ago, for Nov 2026 (+1.3% in the month). Before: +2.0% vs a year ago, for Oct 2026 (−0.3% in the month)."
+    "<strong>AI brings new risks to financial stability</strong>: The Bank of Canada published new material addressing technology and stability risks on December 15, 2026."
    ]
   },
   "verdict": {
@@ -863,11 +856,11 @@
    },
    {
     "title": "Prices look high, but it is mostly gasoline",
-    "html": "Consumer prices (the <strong>CPI</strong>, or Consumer Price Index from Statistics Canada) were <strong>3.1% higher</strong> in October than a year earlier (<a href=\"https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.htm\" target=\"_blank\" rel=\"noopener noreferrer\">StatCan</a>). In simple terms: a basket of everyday things that cost $100 a year ago now costs about <strong>$103</strong>. The goal would be about $102. That puts Canada right at the top edge of the BoC’s 1%–3% comfort zone.\n\nIn its October Monetary Policy Report, the BoC noted that inflation has been higher than anticipated and is projected to remain around 3% through much of 2027 before returning close to 2% by the middle of 2028 (<a href=\"https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>). Gasoline is up <strong>30.9%</strong> in a year because of global energy shocks. Take gasoline out and prices are up only <strong>2.2%</strong>. The BoC’s two favourite “core” measures, which strip out the most jumpy prices, are at <strong>1.8% (CPI-trim)</strong> and <strong>2.0% (CPI-median)</strong>, right on target (<a href=\"https://www.bankofcanada.ca/rates/price-indexes/cpi/\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>)."
+    "html": "Consumer prices (the <strong>CPI</strong>, or Consumer Price Index from Statistics Canada) were <strong>+2.4% higher</strong> in November than a year earlier (−0.6% in the month) (<a href=\"https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.htm\" target=\"_blank\" rel=\"noopener noreferrer\">StatCan</a>). In simple terms: a basket of everyday things that cost $100 a year ago now costs about <strong>$102.40</strong>. The goal would be about $102. That puts Canada inside the BoC’s 1%–3% comfort zone.\n\nIn its October Monetary Policy Report, the BoC noted that inflation has been higher than anticipated and is projected to remain around 3% through much of 2027 before returning close to 2% by the middle of 2028 (<a href=\"https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>). Gasoline is up <strong>+11.1%</strong> in a year because of global energy shocks. Take gasoline out and prices are up only <strong>+2.0%</strong>. The BoC’s two favourite “core” measures, which strip out the most jumpy prices, are at <strong>1.7% (CPI-trim)</strong> and <strong>2.0% (CPI-median)</strong>, right on target (<a href=\"https://www.bankofcanada.ca/rates/price-indexes/cpi/\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>)."
    },
    {
     "title": "Expensive oil cuts both ways for Canada",
-    "html": "This is where Canada is different from the U.S. or Europe. Canada is a big <strong>oil producer and exporter</strong>. When oil is expensive, two things happen at once:\n\n<ul><li><strong>It hurts as a shopper.</strong> Families pay more at the pump and for heating, and trucking and flying cost more. That pushes the CPI up and leaves less money for other things.</li><li><strong>It helps as a seller.</strong> Oil companies, workers and governments in producing provinces earn more.</li><li><strong>An unusual twist: the loonie.</strong> Normally expensive oil lifts the Canadian dollar. This time one U.S. dollar went to about C$1.4371 (<a href=\"https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-12-01\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>), partly due to interest rate differences with the U.S. A weaker loonie makes imported goods dearer, adding to inflation risk.</li></ul>"
+    "html": "This is where Canada is different from the U.S. or Europe. Canada is a big <strong>oil producer and exporter</strong>. When oil is expensive, two things happen at once:\n\n<ul><li><strong>It hurts as a shopper.</strong> Families pay more at the pump and for heating, and trucking and flying cost more. That pushes the CPI up and leaves less money for other things.</li><li><strong>It helps as a seller.</strong> Oil companies, workers and governments in producing provinces earn more.</li><li><strong>An unusual twist: the loonie.</strong> Normally expensive oil lifts the Canadian dollar. This time one U.S. dollar went to about C$1.4412 (<a href=\"https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-12-01\" target=\"_blank\" rel=\"noopener noreferrer\">BoC</a>), partly due to interest rate differences with the U.S. A weaker loonie makes imported goods dearer, adding to inflation risk.</li></ul>"
    },
    {
     "title": "Jobs rebound and framework renewal anchor policy",
@@ -878,7 +871,7 @@
     "scale": {
      "left_title": "Pulls toward Raise now",
      "left": [
-      "Headline inflation 3.1%, staying around 3% through 2027 (BoC forecast)",
+      "Headline inflation 2.4%, staying around 3% through 2027 (BoC forecast)",
       "BoC raised rates in December to address upside risks",
       "Firms expect 3%–3.5% inflation (BoC survey)",
       "Weaker loonie and global rate differences"
@@ -994,7 +987,7 @@
     "date_label": "August 28, 2026",
     "title": "A strong spring, then new U.S. tariffs",
     "kind": "neutral",
-    "what": "The economy grew <strong>0.8%</strong> in April–June. Trade talks with the U.S. broke down, resulting in new U.S. tariffs covering about 5% of Canadian goods exports.",
+    "what": "The economy grew <strong>0.5%</strong> in Q3. Trade talks with the U.S. broke down, resulting in new U.S. tariffs covering about 5% of Canadian goods exports.",
     "sources": [
      {
       "label": "GDP (StatCan)",
@@ -1077,7 +1070,7 @@
     "meaning": "the BoC pauses after its December hike to assess economic conditions and the impact of higher borrowing costs.",
     "for": [
      "<strong>Recent rate hike:</strong> The BoC already raised rates to 2.75% in December to address persistent inflation risks.",
-     "<strong>Core inflation on target:</strong> Core measures (CPI-trim 1.8%, CPI-median 2.0%) remain near the 2% goal.",
+     "<strong>Core inflation on target:</strong> Core measures (CPI-trim 1.7%, CPI-median 2.0%) remain near the 2% goal.",
      "<strong>New U.S. tariffs:</strong> Trade pressures create growth uncertainty that counsels caution.",
      "<strong>Steady policy approach:</strong> The central bank prefers to evaluate the full impact of its December adjustment."
     ],
@@ -1128,10 +1121,6 @@
    "intro_title": "Why upcoming data matters for January",
    "intro": "Now that the December rate decision is complete, all eyes turn to incoming reports on November CPI, trade, and employment to see how the economy is responding to the 2.75% rate.",
    "reports": {
-    "consumer_price_index_cpi_dec": {
-     "why": "Provides the next crucial reading on whether headline inflation remains elevated near 3% or shows signs of easing.",
-     "trigger": "An unexpected jump or drop in November CPI figures would directly challenge the current hold expectation."
-    },
     "summary_of_deliberations_dec": {
      "why": "Reveals the debates and voting context behind the December 9 rate increase.",
      "trigger": "Hawkish or dovish surprises in the minutes could shift expectations for the January meeting."
@@ -1152,9 +1141,9 @@
    {
     "area": "Prices",
     "grade": "amber",
-    "one": "Inflation is 3.1% and projected to remain around 3% through much of 2027, though core measures remain near 2%.",
-    "look": "Consumer prices (CPI, up 3.1%), BoC core measures (CPI-trim 1.8%, CPI-median 2.0%), and inflation forecasts in the October MPR.",
-    "why": "Headline inflation is at the top of the comfort zone, driven by energy costs, prompting the BoC to raise rates in December. However, underlying core inflation remains on target.",
+    "one": "Inflation is +2.4% and projected to remain around 3% through much of 2027, though core measures remain near 2%.",
+    "look": "Consumer prices (CPI, up 2.4%), BoC core measures (CPI-trim 1.7%, CPI-median 2.0%), and inflation forecasts in the October MPR.",
+    "why": "Headline inflation is inside the comfort zone, driven by energy costs, prompting the BoC to raise rates in December. However, underlying core inflation remains on target.",
     "change": "Headline inflation declining toward 2% or core measures rising above target.",
     "matters": "Inflation persistence was the primary driver of the December rate hike and remains key for future decisions."
    },
@@ -1179,7 +1168,7 @@
    {
     "area": "Money markets",
     "grade": "amber",
-    "one": "Market borrowing costs have adjusted to the December rate hike, and the loonie trades near C$1.4371.",
+    "one": "Market borrowing costs have adjusted to the December rate hike, and the loonie trades near C$1.4412.",
     "look": "Government of Canada bond yields, CORRA overnight lending rate (2.75%), and the exchange rate.",
     "why": "Financial markets have absorbed the BoC's move to 2.75%, and CORRA operates effectively near the target rate while the loonie remains soft.",
     "change": "Significant shifts in bond yields or exchange rates.",
@@ -1188,16 +1177,16 @@
   ],
   "indicators": {
    "consumer_price_index_cpi_all_items": {
-    "now_label": "Top of the zone",
-    "now_tone": "bad",
-    "what": "Statistics Canada checks the prices of everyday goods and services compared with a year ago. A 3.1% rise means a $100 shopping basket now costs about $103.10.",
-    "why": "this is the benchmark metric for the BoC's 2% target, currently sitting at the top of the 1%–3% comfort zone."
+    "now_label": "Inside zone",
+    "now_tone": "good",
+    "what": "Statistics Canada checks the prices of everyday goods and services compared with a year ago. A 2.4% rise means a $100 shopping basket now costs about $102.40.",
+    "why": "this is the benchmark metric for the BoC's 2% target, currently sitting inside the 1%–3% comfort zone."
    },
    "cpi_trim_boc_core_measure": {
     "now_label": "On target",
     "now_tone": "good",
     "what": "the BoC removes extreme price swings (the top and bottom 20% of price changes) to measure underlying inflation trends.",
-    "why": "at 1.8%, it shows core price pressures remain contained despite high headline inflation."
+    "why": "at 1.7%, it shows core price pressures remain contained despite high headline inflation."
    },
    "cpi_median_boc_core_measure": {
     "now_label": "On target",
@@ -1209,19 +1198,19 @@
     "now_label": "On target",
     "now_tone": "good",
     "what": "core consumer prices excluding food and energy.",
-    "why": "at 1.8%, it demonstrates that broader price pressures remain stable."
+    "why": "at 1.9%, it demonstrates that broader price pressures remain stable."
    },
    "cpi_without_gasoline": {
     "now_label": "Steady",
     "now_tone": "mixed",
     "what": "all consumer prices excluding gasoline.",
-    "why": "at +2.2% vs a year ago, it illustrates how heavily headline inflation depends on energy costs."
+    "why": "at +2.0% vs a year ago, it illustrates how heavily headline inflation depends on energy costs."
    },
    "gasoline_prices": {
     "now_label": "Main cause",
     "now_tone": "bad",
     "what": "what drivers pay at the pump.",
-    "why": "at +30.9% vs a year ago, energy costs remain the primary driver of high headline inflation."
+    "why": "at +11.1% vs a year ago, energy costs remain a key driver of headline inflation."
    },
    "rent": {
     "now_label": "Steady",
@@ -1233,7 +1222,7 @@
     "now_label": "Easing",
     "now_tone": "good",
     "what": "grocery store price inflation.",
-    "why": "at +2.0% vs a year ago, grocery price growth remains relatively modest."
+    "why": "at +1.5% vs a year ago, grocery price growth remains relatively modest."
    },
    "businesses_inflation_expectations_1_an": {
     "now_label": "Above goal",
@@ -1347,25 +1336,25 @@
     "now_label": "Pricing in rates",
     "now_tone": "mixed",
     "what": "government borrowing costs for a two-year term.",
-    "why": "at 3.19%, it reflects investor expectations for monetary policy."
+    "why": "at 3.14%, it reflects investor expectations for monetary policy."
    },
    "5_year_government_of_canada_bond": {
     "now_label": "Higher",
     "now_tone": "mixed",
     "what": "government borrowing costs for a five-year term.",
-    "why": "at 3.33%, it influences fixed mortgage rates for households."
+    "why": "at 3.26%, it influences fixed mortgage rates for households."
    },
    "10_year_government_of_canada_bond": {
     "now_label": "Up over the year",
     "now_tone": "bad",
     "what": "government borrowing costs for a ten-year term.",
-    "why": "at 3.59%, higher long-term yields help cool borrowing independently."
+    "why": "at 3.55%, higher long-term yields help cool borrowing independently."
    },
    "canadian_dollar_us_1_in_c": {
     "now_label": "Weaker loonie",
     "now_tone": "bad",
     "what": "the exchange rate between the Canadian dollar and the U.S. dollar.",
-    "why": "at C$1.4371, a softer loonie makes imported goods dearer, adding slight price pressure."
+    "why": "at C$1.4412, a softer loonie makes imported goods dearer, adding slight price pressure."
    },
    "market_forecasters_expected_boc_rate_p": {
     "now_label": "Stable path",
@@ -1411,6 +1400,23 @@
    }
   },
   "said": [
+   {
+    "n": "Financial stability in the age of AI",
+    "v": "Financial stability in the age of AI",
+    "p": "Dec 2026 statement",
+    "r": "2026-12-15",
+    "pv": "December 9 press release",
+    "s": "Bank of Canada",
+    "u": "https://www.bankofcanada.ca/2026/12/financial-stability-in-the-age-of-ai/",
+    "now": [
+     "now-info",
+     "AI and stability"
+    ],
+    "w": [
+     "What it said: Explores financial stability in the age of artificial intelligence.",
+     "Why it matters: Highlights emerging technological risks monitored by the central bank."
+    ]
+   },
    {
     "n": "December 9 press release",
     "v": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
@@ -1511,40 +1517,6 @@
     "w": [
      "What it said: Details the Governing Council's debate surrounding the October 28 rate hike.",
      "Why it matters: Provides transparency on why officials decided to raise rates to address persistent inflation risks."
-    ]
-   },
-   {
-    "n": "Opening Statement before the House of Commons Standing Committee on Finance",
-    "v": "Opening Statement to Parliament",
-    "p": "Nov 2026 testimony",
-    "r": "2026-11-03",
-    "pv": "John Kuszczak Memorial Lecture",
-    "s": "Bank of Canada",
-    "u": "https://www.bankofcanada.ca/2026/11/opening-statement-house-commons-standing-committee-finance-2026-11-03/",
-    "now": [
-     "now-info",
-     "Parliamentary testimony"
-    ],
-    "w": [
-     "What it said: Opening Statement before the House of Commons Standing Committee on Finance delivered by Bank of Canada leadership.",
-     "Why it matters: Outlines the central bank's ongoing accountability and economic assessments directly to elected representatives."
-    ]
-   },
-   {
-    "n": "October 28 press release",
-    "v": "Raised policy rate to 2½%",
-    "p": "Oct 2026 decision",
-    "r": "2026-10-28",
-    "pv": "September press release",
-    "s": "Bank of Canada",
-    "u": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
-    "now": [
-     "now-info",
-     "Rate hike"
-    ],
-    "w": [
-     "What it said: “Inflation in Canada has been higher than anticipated and is projected to remain around 3% through much of 2027. It then returns close to 2% by the middle of 2028.”",
-     "Why it matters: Explains the rationale behind the October rate increase to 2.50% to address persistent inflation risks."
     ]
    }
   ],
@@ -1684,8 +1656,8 @@
     "Nov"
    ],
    "10-yr": [
-    "3.59%",
-    "Dec 11"
+    "3.55%",
+    "Dec 14"
    ]
   },
   "rate_label": "Current BoC rate",
@@ -1790,6 +1762,34 @@
   "Inflation in Canada has been higher than anticipated and is projected to remain around 3% through much of 2027. It then returns close to 2% by the middle of 2028."
  ],
  "changelog": [
+  {
+   "date": "2026-12-16",
+   "date_label": "Dec 16, 2026",
+   "since": "2026-12-15",
+   "since_label": "Dec 15, 2026",
+   "summary": {
+    "headline": "No major economic data releases today; new speeches discuss AI and financial stability.",
+    "items": [
+     "<strong>AI brings new risks to financial stability</strong>: The Bank of Canada published new material addressing technology and stability risks on December 15, 2026."
+    ]
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "AI brings new risks to financial stability",
+     "date": "2026-12-15",
+     "url": "https://www.bankofcanada.ca/2026/12/ai-brings-new-risks-to-financial-stability/"
+    },
+    {
+     "title": "Financial stability in the age of AI",
+     "date": "2026-12-15",
+     "url": "https://www.bankofcanada.ca/2026/12/financial-stability-in-the-age-of-ai/"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-15",
    "date_label": "Dec 15, 2026",
@@ -3201,102 +3201,11 @@
    "fed": [],
    "verdict": null,
    "ai_written": true
-  },
-  {
-   "date": "2026-10-19",
-   "date_label": "Oct 19, 2026",
-   "since": "2026-10-18",
-   "since_label": "Oct 18, 2026",
-   "summary": {
-    "headline": "Here is what is new since the last update.",
-    "items": [
-     "<strong>Consumer Price Index (CPI), all items</strong>: now +3.1% vs a year ago, for Sep 2026 (+0.1% in the month). Before: +3.0% vs a year ago, for Aug 2026 (−0.1% in the month).",
-     "<strong>CPI-trim (BoC core measure)</strong>: now 1.8%, for Sep 2026. Before: 1.9%, for Aug 2026.",
-     "<strong>CPI-median (BoC core measure)</strong>: now 1.9%, for Sep 2026. Before: 2.0%, for Aug 2026.",
-     "<strong>CPI without food and energy (CPI-XFET)</strong>: now 2.1%, for Sep 2026. Before: 2.1%, for Aug 2026.",
-     "<strong>CPI without gasoline</strong>: now +2.2% vs a year ago, for Sep 2026 (−0.1% in the month). Before: +2.4% vs a year ago, for Aug 2026 (+0.0% in the month).",
-     "<strong>Gasoline prices</strong>: now +27.8% vs a year ago, for Sep 2026 (+6.1% in the month). Before: +22.8% vs a year ago, for Aug 2026 (−0.9% in the month).",
-     "<strong>Rent</strong>: now +2.8% vs a year ago, for Sep 2026 (+0.5% in the month). Before: +2.8% vs a year ago, for Aug 2026 (+0.8% in the month).",
-     "<strong>Food from stores</strong>: now +1.7% vs a year ago, for Sep 2026 (−0.7% in the month). Before: +2.8% vs a year ago, for Aug 2026 (−0.4% in the month)."
-    ]
-   },
-   "data": [
-    {
-     "id": "consumer_price_index_cpi_all_items",
-     "name": "Consumer Price Index (CPI), all items",
-     "from": "+3.0% vs a year ago",
-     "from_period": "Aug 2026 (−0.1% in the month)",
-     "to": "+3.1% vs a year ago",
-     "to_period": "Sep 2026 (+0.1% in the month)"
-    },
-    {
-     "id": "cpi_trim_boc_core_measure",
-     "name": "CPI-trim (BoC core measure)",
-     "from": "1.9%",
-     "from_period": "Aug 2026",
-     "to": "1.8%",
-     "to_period": "Sep 2026"
-    },
-    {
-     "id": "cpi_median_boc_core_measure",
-     "name": "CPI-median (BoC core measure)",
-     "from": "2.0%",
-     "from_period": "Aug 2026",
-     "to": "1.9%",
-     "to_period": "Sep 2026"
-    },
-    {
-     "id": "cpi_without_food_and_energy_cpi_xfet",
-     "name": "CPI without food and energy (CPI-XFET)",
-     "from": "2.1%",
-     "from_period": "Aug 2026",
-     "to": "2.1%",
-     "to_period": "Sep 2026"
-    },
-    {
-     "id": "cpi_without_gasoline",
-     "name": "CPI without gasoline",
-     "from": "+2.4% vs a year ago",
-     "from_period": "Aug 2026 (+0.0% in the month)",
-     "to": "+2.2% vs a year ago",
-     "to_period": "Sep 2026 (−0.1% in the month)"
-    },
-    {
-     "id": "gasoline_prices",
-     "name": "Gasoline prices",
-     "from": "+22.8% vs a year ago",
-     "from_period": "Aug 2026 (−0.9% in the month)",
-     "to": "+27.8% vs a year ago",
-     "to_period": "Sep 2026 (+6.1% in the month)"
-    },
-    {
-     "id": "rent",
-     "name": "Rent",
-     "from": "+2.8% vs a year ago",
-     "from_period": "Aug 2026 (+0.8% in the month)",
-     "to": "+2.8% vs a year ago",
-     "to_period": "Sep 2026 (+0.5% in the month)"
-    },
-    {
-     "id": "food_from_stores",
-     "name": "Food from stores",
-     "from": "+2.8% vs a year ago",
-     "from_period": "Aug 2026 (−0.4% in the month)",
-     "to": "+1.7% vs a year ago",
-     "to_period": "Sep 2026 (−0.7% in the month)"
-    }
-   ],
-   "market": [],
-   "fed": [],
-   "verdict": null,
-   "ai_written": false
   }
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [
-   "Gemini unavailable (gemini-3.5-flash-lite: HTTP 503)"
-  ],
+  "ai_errors": [],
   "sources_read": [
    {
     "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
@@ -3314,11 +3223,6 @@
     "url": "https://www.bankofcanada.ca/2026/11/bank-of-canada-governor-tiff-macklem-to-step-down-in-june-2027/"
    },
    {
-    "title": "Summary of Governing Council deliberations: Fixed announcement date of October&nbsp;28, 2026",
-    "date": "2026-11-10",
-    "url": "https://www.bankofcanada.ca/2026/11/summary-of-governing-council-deliberations-fixed-announcement-date-of-october-28-2026/"
-   },
-   {
     "title": "Media Availability: Greater Vancouver Board of Trade",
     "date": "2026-12-15",
     "url": "https://www.bankofcanada.ca/multimedia/media-availability-greater-vancouver-board-trade-2026-12-15/"
@@ -3329,6 +3233,16 @@
     "url": "https://www.bankofcanada.ca/multimedia/speech-greater-vancouver-board-of-trade-2026-12-15/"
    },
    {
+    "title": "AI brings new risks to financial stability",
+    "date": "2026-12-15",
+    "url": "https://www.bankofcanada.ca/2026/12/ai-brings-new-risks-to-financial-stability/"
+   },
+   {
+    "title": "Financial stability in the age of AI",
+    "date": "2026-12-15",
+    "url": "https://www.bankofcanada.ca/2026/12/financial-stability-in-the-age-of-ai/"
+   },
+   {
     "title": "Press Conference: Policy Rate Announcement — December 2026",
     "date": "2026-12-09",
     "url": "https://www.bankofcanada.ca/multimedia/press-conference-policy-rate-announcement-december-2026/"
@@ -3337,16 +3251,6 @@
     "title": "Monetary Policy Decision Press Conference Opening Statement",
     "date": "2026-12-09",
     "url": "https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/"
-   },
-   {
-    "title": "Media Availability: Economic Club of Canada",
-    "date": "2026-11-24",
-    "url": "https://www.bankofcanada.ca/multimedia/media-availability-economic-club-of-canada/"
-   },
-   {
-    "title": "Speech: Economic Club of Canada",
-    "date": "2026-11-24",
-    "url": "https://www.bankofcanada.ca/multimedia/speech-economic-club-of-canada-2026-11-24/"
    }
   ],
   "coverage": {

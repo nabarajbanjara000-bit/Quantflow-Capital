@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "australia",
- "asof_date": "2026-12-15",
- "asof_label": "Dec 15, 2026",
- "generated_at": "2026-12-15T14:03:42.219Z",
- "data_updated_at": "2026-12-15T14:03:42.219Z",
- "narrative_updated_at": "2026-12-13T07:41:53.737Z",
- "narrative_stale": true,
+ "asof_date": "2026-12-16",
+ "asof_label": "Dec 16, 2026",
+ "generated_at": "2026-12-16T08:43:18.707Z",
+ "data_updated_at": "2026-12-16T08:43:18.707Z",
+ "narrative_updated_at": "2026-12-16T08:43:18.707Z",
+ "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "australia",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html",
   "calendar_label": "Official RBA meeting schedule",
   "who": "The Reserve Bank of Australia (“the RBA”), Australia’s central bank. Since 2025 its rate decisions are made by a nine-member Monetary Policy Board, chaired by Governor Michele Bullock. Members vote. The RBA publishes how many voted each way, but not who voted which way (an “unattributed” vote).",
-  "days_to_decision": 56
+  "days_to_decision": 55
  },
  "kpis": [
   {
    "label": "RBA cash rate",
    "value": "4.85%",
    "note": "",
-   "period": "Dec 14, 2026",
+   "period": "Dec 15, 2026",
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html"
   },
@@ -593,12 +593,12 @@
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html",
    "value": "4.85%",
-   "period": "Dec 14, 2026",
-   "released": "Detected Dec 15, 2026",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 16, 2026",
    "previous": "4.60% (Nov 3, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
     "v": 4.85
    },
@@ -695,15 +695,15 @@
    "name": "Australian dollar",
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
-   "value": "US$0.6445",
-   "period": "Dec 15, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "US$0.6515 (Dec 14, 2026)",
+   "value": "US$0.6425",
+   "period": "Dec 16, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "US$0.6445 (Dec 15, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-15",
+   "latest_date": "2026-12-16",
    "raw": {
-    "v": 0.6445
+    "v": 0.6425
    },
    "estimate": false,
    "note": "AUD/USD only (the snapshot also quotes the trade-weighted index)"
@@ -729,7 +729,7 @@
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "value": "$101.36 a barrel",
    "period": "Dec 8, 2026",
-   "released": "Dec 11, 2026",
+   "released": "Dec 9, 2026",
    "previous": "$95.19 (Dec 7, 2026)",
    "tag": "secondary",
    "manual": false,
@@ -837,10 +837,8 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
-   "items": [
-    "New official item: <a href=\"https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html\" target=\"_blank\" rel=\"noopener noreferrer\">Speech: Managing Australia’s Official Reserve Assets</a> (2026-12-14)."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -1054,7 +1052,7 @@
     "because": "incoming October data showed inflation accelerating further to 4.9%, testing the RBA's resolve."
    },
    {
-    "date_label": "December 13, 2026",
+    "date_label": "December 16, 2026",
     "title": "Where we are now",
     "kind": "now",
     "what": "The cash rate target stands at <strong>4.85%</strong> following the November increase. October headline CPI stands at 4.9% and trimmed mean at 3.8%.",
@@ -1179,7 +1177,7 @@
     "area": "Money markets",
     "grade": "amber",
     "one": "Borrowing costs remain elevated following the November rate hike and firm bond yields.",
-    "look": "10-year government bond rate (4.76%), 2-year government bond rate (4.54%), and the Australian dollar (US$0.6494).",
+    "look": "10-year government bond rate (4.76%), 2-year government bond rate (4.54%), and the Australian dollar (US$0.6425).",
     "why": "Financial conditions are restrictive, helping to cool demand even without immediate additional central bank action.",
     "change": "A disorderly surge in yields or sharp currency depreciation moving conditions to red.",
     "matters": "Higher market rates reinforce monetary policy tightening."
@@ -1376,7 +1374,7 @@
     "now_label": "Steady",
     "now_tone": "mixed",
     "what": "exchange rate of the Australian dollar against the U.S. dollar.",
-    "why": "stands at US$0.6494 on Dec 11, helping moderate import price pressures."
+    "why": "stands at US$0.6425 on Dec 16, helping moderate import price pressures."
    },
    "mortgage_payments_vs_income": {
     "now_label": "Squeezing",
@@ -2713,9 +2711,7 @@
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [
-   "Gemini unavailable (gemini-3.5-flash-lite: HTTP 503)"
-  ],
+  "ai_errors": [],
   "sources_read": [
    {
     "title": "Appointments to the Payments System Board",

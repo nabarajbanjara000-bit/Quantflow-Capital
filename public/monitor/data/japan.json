@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "japan",
- "asof_date": "2026-12-15",
- "asof_label": "Dec 15, 2026",
- "generated_at": "2026-12-15T14:00:15.300Z",
- "data_updated_at": "2026-12-15T14:00:15.300Z",
+ "asof_date": "2026-12-16",
+ "asof_label": "Dec 16, 2026",
+ "generated_at": "2026-12-16T08:37:50.856Z",
+ "data_updated_at": "2026-12-16T08:37:50.856Z",
  "narrative_updated_at": "2026-12-15T14:00:15.300Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
   "calendar_label": "Official BoJ meeting schedule",
   "who": "The Bank of Japan (“the BoJ”), Japan's central bank. Its 9-person voting group is called the Policy Board: Governor Ueda Kazuo, two Deputy Governors (Himino Ryozo and Uchida Shinichi) and six other members.",
-  "days_to_decision": 3
+  "days_to_decision": 2
  },
  "kpis": [
   {
    "label": "BoJ interest rate",
    "value": "1.25%",
    "note": "",
-   "period": "Dec 13, 2026",
+   "period": "Dec 14, 2026",
    "source": "BoJ",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918b.pdf"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "2.59%",
+   "value": "2.62%",
    "note": "",
-   "period": "Dec 14, 2026",
+   "period": "Dec 15, 2026",
    "source": "Ministry of Finance",
    "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
   }
@@ -605,12 +605,12 @@
    "source": "BoJ",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918b.pdf",
    "value": "1.25%",
-   "period": "Dec 13, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "1.25% (Dec 12, 2026)",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "1.25% (Dec 13, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-13",
+   "latest_date": "2026-12-14",
    "raw": {
     "v": 1.25
    },
@@ -641,15 +641,15 @@
    "name": "2-year government bond rate",
    "source": "Ministry of Finance",
    "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "value": "1.79%",
-   "period": "Dec 14, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "1.80% (Dec 11, 2026)",
+   "value": "1.82%",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "1.79% (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 1.791
+    "v": 1.817
    },
    "estimate": false
   },
@@ -659,15 +659,15 @@
    "name": "10-year government bond rate",
    "source": "Ministry of Finance",
    "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "value": "2.59%",
-   "period": "Dec 14, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "2.59% (Dec 11, 2026)",
+   "value": "2.62%",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "2.59% (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 2.591
+    "v": 2.621
    },
    "estimate": false
   },
@@ -678,14 +678,14 @@
    "source": "Ministry of Finance",
    "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
    "value": "3.88%",
-   "period": "Dec 14, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "3.90% (Dec 11, 2026)",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "3.88% (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 3.883
+    "v": 3.879
    },
    "estimate": false
   },
@@ -714,15 +714,15 @@
    "name": "Yen per US dollar",
    "source": "BoJ",
    "url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261009.pdf",
-   "value": "¥161.50",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "¥161.11 (Dec 10, 2026)",
+   "value": "¥161.58",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "¥161.50 (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 161.5
+    "v": 161.58
    },
    "estimate": false
   },
@@ -747,7 +747,7 @@
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "value": "$101.36  a barrel",
    "period": "Dec 8, 2026",
-   "released": "Dec 11, 2026",
+   "released": "Dec 9, 2026",
    "previous": "$95.19 (Dec 7, 2026)",
    "tag": "secondary",
    "manual": false,
@@ -766,7 +766,7 @@
    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
    "value": "$84.21  a barrel",
    "period": "Dec 8, 2026",
-   "released": "Dec 10, 2026",
+   "released": "Dec 9, 2026",
    "previous": "$83.58 (Dec 7, 2026)",
    "tag": "secondary",
    "manual": false,
@@ -906,15 +906,8 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
-   "items": [
-    "<strong>BoJ policy rate</strong> stood at 1.25% (Dec 13).",
-    "<strong>2-year government bond rate</strong> moved −0.01 pts: now 1.79%, was 1.80%.",
-    "<strong>30-year government bond rate</strong> moved −0.02 pts: now 3.88%, was 3.90%.",
-    "<strong>Yen per US dollar</strong> moved +¥0.39: now ¥161.50, was ¥161.11.",
-    "<strong>Brent crude oil</strong> moved +$6.17: now $101.36 a barrel, was $95.19.",
-    "New official item: Tankan (Dec.): Comprehensive Data Set (2026-12-14)."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -1728,8 +1721,8 @@
     "Aug"
    ],
    "10-yr": [
-    "2.59%",
-    "Dec 14"
+    "2.62%",
+    "Dec 15"
    ]
   },
   "rate_label": "Current BoJ rate",
@@ -3333,6 +3326,11 @@
   "ai_errors": [],
   "sources_read": [
    {
+    "title": "BOJ Current Account Balances by Sector (Nov.)",
+    "date": "2026-12-16",
+    "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx"
+   },
+   {
     "title": "Tankan (Dec.): Comprehensive Data Set",
     "date": "2026-12-14",
     "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm"
@@ -3356,17 +3354,12 @@
     "title": "Semiannual Report on Currency and Monetary Control (Summary)",
     "date": "2026-12-11",
     "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm"
-   },
-   {
-    "title": "Basic Figures on Fails (Nov.)",
-    "date": "2026-12-10",
-    "url": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf"
    }
   ],
   "coverage": {
    "automatic": 27,
    "manual": 13
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }

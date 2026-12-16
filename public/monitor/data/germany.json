@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "germany",
- "asof_date": "2026-12-15",
- "asof_label": "Dec 15, 2026",
- "generated_at": "2026-12-15T14:00:37.812Z",
- "data_updated_at": "2026-12-15T14:00:37.812Z",
- "narrative_updated_at": "2026-12-11T09:18:23.770Z",
- "narrative_stale": true,
+ "asof_date": "2026-12-16",
+ "asof_label": "Dec 16, 2026",
+ "generated_at": "2026-12-16T08:39:15.438Z",
+ "data_updated_at": "2026-12-16T08:39:15.438Z",
+ "narrative_updated_at": "2026-12-16T08:39:15.438Z",
+ "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "germany",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
   "calendar_label": "Official ECB meeting calendar",
   "who": "The European Central Bank (“the ECB”) in Frankfurt, which sets one interest rate for every country that uses the euro, including Germany. Its decision-making group is the Governing Council: the 6 members of the ECB's Executive Board (led by President Christine Lagarde) plus the heads of the 21 national central banks. Germany's voice is Joachim Nagel, President of the Deutsche Bundesbank.",
-  "days_to_decision": 2
+  "days_to_decision": 1
  },
  "kpis": [
   {
    "label": "ECB interest rate",
    "value": "2.50%",
    "note": "Deposit rate",
-   "period": "Dec 15, 2026",
+   "period": "Dec 16, 2026",
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
   },
@@ -557,12 +557,12 @@
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
    "value": "2.50%",
-   "period": "Dec 15, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "2.50% (Dec 14, 2026)",
+   "period": "Dec 16, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "2.50% (Dec 15, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-15",
+   "latest_date": "2026-12-16",
    "raw": {
     "v": 2.5
    },
@@ -575,12 +575,12 @@
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
    "value": "2.65%",
-   "period": "Dec 15, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "2.65% (Dec 14, 2026)",
+   "period": "Dec 16, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "2.65% (Dec 15, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-15",
+   "latest_date": "2026-12-16",
    "raw": {
     "v": 2.65
    },
@@ -672,15 +672,15 @@
    "name": "Euro vs U.S. dollar",
    "source": "ECB reference rate",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
-   "value": "$1.0754 per euro",
-   "period": "Dec 14, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "$1.0820 per euro (Dec 11, 2026)",
+   "value": "$1.0733 per euro",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "$1.0754 per euro (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 1.0754
+    "v": 1.0733
    },
    "estimate": false
   },
@@ -692,7 +692,7 @@
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "value": "$101.36 a barrel",
    "period": "Dec 8, 2026",
-   "released": "Dec 11, 2026",
+   "released": "Dec 9, 2026",
    "previous": "$95.19 (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
@@ -710,7 +710,7 @@
    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
    "value": "$84.21 a barrel",
    "period": "Dec 8, 2026",
-   "released": "Dec 10, 2026",
+   "released": "Dec 9, 2026",
    "previous": "$83.58 (Dec 7, 2026)",
    "tag": "official",
    "manual": false,
@@ -768,11 +768,8 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
-   "items": [
-    "New official item: <a href=\"https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">ECB selects design for new euro banknotes</a> (2026-12-14).",
-    "New official item: <a href=\"https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">ECB adopts opinions on appointment of its future President and two Executive Board members</a> (2026-12-14)."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -2891,9 +2888,7 @@
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [
-   "Gemini stream error: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
-  ],
+  "ai_errors": [],
   "sources_read": [
    {
     "title": "ECB selects design for new euro banknotes",
