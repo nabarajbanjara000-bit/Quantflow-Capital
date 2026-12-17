@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "australia",
- "asof_date": "2026-12-16",
- "asof_label": "Dec 16, 2026",
- "generated_at": "2026-12-17T00:13:21.286Z",
- "data_updated_at": "2026-12-17T00:13:21.286Z",
- "narrative_updated_at": "2026-12-16T08:43:18.707Z",
- "narrative_stale": true,
+ "asof_date": "2026-12-17",
+ "asof_label": "Dec 17, 2026",
+ "generated_at": "2026-12-17T22:12:29.509Z",
+ "data_updated_at": "2026-12-17T22:12:29.509Z",
+ "narrative_updated_at": "2026-12-17T22:12:29.509Z",
+ "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "australia",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html",
   "calendar_label": "Official RBA meeting schedule",
   "who": "The Reserve Bank of Australia (“the RBA”), Australia’s central bank. Since 2025 its rate decisions are made by a nine-member Monetary Policy Board, chaired by Governor Michele Bullock. Members vote. The RBA publishes how many voted each way, but not who voted which way (an “unattributed” vote).",
-  "days_to_decision": 55
+  "days_to_decision": 54
  },
  "kpis": [
   {
@@ -60,9 +60,9 @@
   },
   {
    "label": "Unemployment",
-   "value": "4.9%",
+   "value": "4.8%",
    "note": "",
-   "period": "Oct 2026",
+   "period": "Nov 2026",
    "source": "Australian Bureau of Statistics",
    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release"
   },
@@ -326,15 +326,15 @@
    "name": "Unemployment rate",
    "source": "Australian Bureau of Statistics",
    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release",
-   "value": "4.9%",
-   "period": "Oct 2026",
-   "released": "Detected Nov 19, 2026",
-   "previous": "4.7% (Sep 2026)",
+   "value": "4.8%",
+   "period": "Nov 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "4.9% (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "v": 4.86483265
+    "v": 4.83083193
    },
    "estimate": false
   },
@@ -344,16 +344,16 @@
    "name": "Employment change",
    "source": "Australian Bureau of Statistics",
    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release",
-   "value": "−43,531",
-   "period": "Oct 2026",
-   "released": "Detected Nov 19, 2026",
-   "previous": "−36,400 (Sep 2026)",
+   "value": "+17,896",
+   "period": "Nov 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "−43,914 (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "chg": -43530.74434000155,
-    "avg3": -16572.499523333438
+    "chg": 17895.793479998247,
+    "avg3": -23300.014809999993
    },
    "estimate": false
   },
@@ -363,15 +363,15 @@
    "name": "Participation rate",
    "source": "Australian Bureau of Statistics",
    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release",
-   "value": "66.6%",
-   "period": "Oct 2026",
-   "released": "Detected Nov 19, 2026",
-   "previous": "66.8% (Sep 2026)",
+   "value": "66.5%",
+   "period": "Nov 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "66.5% (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "v": 66.5853826
+    "v": 66.53008286
    },
    "estimate": false
   },
@@ -382,14 +382,14 @@
    "source": "Australian Bureau of Statistics",
    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release",
    "value": "63.3%",
-   "period": "Oct 2026",
-   "released": "Detected Nov 19, 2026",
-   "previous": "63.6% (Sep 2026)",
+   "period": "Nov 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "63.3% (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "v": 63.34611517
+    "v": 63.31612637
    },
    "estimate": false
   },
@@ -399,15 +399,15 @@
    "name": "Underemployment rate",
    "source": "Australian Bureau of Statistics",
    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release",
-   "value": "6.2%",
-   "period": "Oct 2026",
-   "released": "Detected Nov 19, 2026",
-   "previous": "6.3% (Sep 2026)",
+   "value": "6.3%",
+   "period": "Nov 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "6.2% (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "v": 6.2098317
+    "v": 6.2818708
    },
    "estimate": false
   },
@@ -695,15 +695,15 @@
    "name": "Australian dollar",
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
-   "value": "US$0.6425",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 16, 2026",
-   "previous": "US$0.6445 (Dec 15, 2026)",
+   "value": "US$0.6403",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "US$0.6425 (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
-    "v": 0.6425
+    "v": 0.6403
    },
    "estimate": false,
    "note": "AUD/USD only (the snapshot also quotes the trade-weighted index)"
@@ -759,12 +759,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.25%",
-   "period": "Dec 16, 2026",
-   "released": "Dec 16, 2026",
-   "previous": "4.25% (Dec 15, 2026)",
+   "period": "Dec 17, 2026",
+   "released": "Dec 17, 2026",
+   "previous": "4.25% (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
     "v": 4.25
    },
@@ -837,9 +837,11 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
+   "headline": "Unemployment ticked down to 4.8% in November, while employment added 17,896 jobs and oil prices eased to $83.33 a barrel.",
    "items": [
-    "<strong>Oil price (Brent)</strong> moved -17.8%: now $83.33 a barrel, was $101.36 a barrel."
+    "<strong>Unemployment rate</strong> moved from 4.9% (October) to 4.8% (November).",
+    "<strong>Employment change</strong> moved from -43,531 (October) to +17,896 (November).",
+    "<strong>Oil price (Brent)</strong> moved from $101.36 to $83.33 a barrel."
    ]
   },
   "verdict": {
@@ -877,7 +879,7 @@
    },
    {
     "title": "Reasons the RBA will likely pause",
-    "html": "<ul><li><strong>It just moved.</strong> The RBA delivered a 25-basis-point rate rise on November 3, taking the cash rate to 4.85%. The brake takes months to fully work through household mortgages and business borrowing.</li><li><strong>New forecasts are in place.</strong> The RBA published its updated Statement on Monetary Policy on November 3, giving the board a comprehensive view of upgraded inflation paths and slowing economic growth.</li><li><strong>Jobs are softening.</strong> Unemployment stood at <strong>4.9%</strong> in October (<a href=\"https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release\" target=\"_blank\" rel=\"noopener noreferrer\">ABS</a>), and employment fell by 43,531 during the month.</li><li><strong>Households are feeling the squeeze.</strong> Monthly household spending indicators and cooling housing markets show monetary policy is biting.</li></ul>"
+    "html": "<ul><li><strong>It just moved.</strong> The RBA delivered a 25-basis-point rate rise on November 3, taking the cash rate to 4.85%. The brake takes months to fully work through household mortgages and business borrowing.</li><li><strong>New forecasts are in place.</strong> The RBA published its updated Statement on Monetary Policy on November 3, giving the board a comprehensive view of upgraded inflation paths and slowing economic growth.</li><li><strong>Jobs are softening.</strong> Unemployment stood at <strong>4.8%</strong> in November (<a href=\"https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release\" target=\"_blank\" rel=\"noopener noreferrer\">ABS</a>), showing mild fluctuation after October's softer month.</li><li><strong>Households are feeling the squeeze.</strong> Monthly household spending indicators and cooling housing markets show monetary policy is biting.</li></ul>"
    },
    {
     "title": "Reasons some members wanted to hold in November",
@@ -896,7 +898,7 @@
      "right_title": "Pulls toward Hold now",
      "right": [
       "RBA just raised rates to 4.85% on November 3",
-      "Unemployment at 4.9% with employment falling in October",
+      "Unemployment at 4.8% with stable participation",
       "Cooling household spending and housing market",
       "Three board members voted to hold at 4.60% in November"
      ]
@@ -1054,10 +1056,10 @@
     "because": "incoming October data showed inflation accelerating further to 4.9%, testing the RBA's resolve."
    },
    {
-    "date_label": "December 16, 2026",
+    "date_label": "December 17, 2026",
     "title": "Where we are now",
     "kind": "now",
-    "what": "The cash rate target stands at <strong>4.85%</strong> following the November increase. October headline CPI stands at 4.9% and trimmed mean at 3.8%.",
+    "what": "The cash rate target stands at <strong>4.85%</strong> following the November increase. October headline CPI stands at 4.9% and November unemployment at 4.8%.",
     "why": "The RBA is assessing incoming data and maintaining a restrictive policy stance to bring inflation back to target over time.",
     "people": "Borrowers face high monthly repayments, while savers continue to earn higher returns on term deposits and savings accounts.",
     "sources": [
@@ -1077,7 +1079,7 @@
     "meaning": "the RBA keeps its foot where it is on the brake while assessing the impact of November's rate rise and reviewing incoming economic data.",
     "for": [
      "<strong>The November rise needs time.</strong> It has only just been delivered, taking the cash rate to 4.85%.",
-     "<strong>Unemployment is rising.</strong> 4.9% in October, with employment falling by 43,531.",
+     "<strong>Unemployment is stable.</strong> 4.8% in November, with steady labor force participation.",
      "<strong>Households are slowing down.</strong> Spending indicators and cooling housing markets show monetary policy is biting.",
      "<strong>Divided board.</strong> Three members voted to hold at 4.60% in November, showing support for caution."
     ],
@@ -1129,7 +1131,7 @@
    "reports": {
     "labour_force_3": {
      "why": "Tracks the latest unemployment rate and job creation.",
-     "trigger": "A rising unemployment rate supports holding rates steady."
+     "trigger": "A stable unemployment rate at 4.8% supports holding rates steady."
     },
     "minutes_of_the_dec_7_8_meeting": {
      "why": "Reveals the discussion and voting split behind the December decision.",
@@ -1142,7 +1144,7 @@
    },
    "other_title": "Other factors influencing our view",
    "other": [
-    "<strong>Oil and energy markets.</strong> Brent oil at $101.36 a barrel keeps pressure on transport and production costs.",
+    "<strong>Oil and energy markets.</strong> Brent oil at $83.33 a barrel eases some production and transport cost pressures.",
     "<strong>Global central banks.</strong> The U.S. Federal Reserve rate at 4.25% and ECB deposit rate at 2.50% show global monetary policy remains restrictive.",
     "<strong>RBA board split.</strong> The 6–3 vote on November 3 shows differing views on how much further tightening may be needed."
    ]
@@ -1160,11 +1162,11 @@
    {
     "area": "Jobs",
     "grade": "amber",
-    "one": "Unemployment is at 4.9% and employment fell in October, showing signs of a cooling labour market.",
-    "look": "Unemployment rate (4.9%), employment change (−43,531), and participation rate (66.6%).",
-    "why": "While employment dropped in October, the RBA notes that capacity pressures and underlying labour market tightness persist.",
+    "one": "Unemployment is at 4.8% and employment rose by 17,896 in November, showing a resilient labour market.",
+    "look": "Unemployment rate (4.8%), employment change (+17,896), and participation rate (66.5%).",
+    "why": "While employment increased, capacity pressures and underlying labour market tightness persist.",
     "change": "Unemployment rising toward 5% (red) or falling back solidly with strong job creation (green).",
-    "matters": "The softening job market provides the main reason for the RBA to consider pausing."
+    "matters": "The steady job market provides reason for the RBA to keep policy restrictive."
    },
    {
     "area": "Growth",
@@ -1179,7 +1181,7 @@
     "area": "Money markets",
     "grade": "amber",
     "one": "Borrowing costs remain elevated following the November rate hike and firm bond yields.",
-    "look": "10-year government bond rate (4.76%), 2-year government bond rate (4.54%), and the Australian dollar (US$0.6425).",
+    "look": "10-year government bond rate (4.76%), 2-year government bond rate (4.54%), and the Australian dollar (US$0.6403).",
     "why": "Financial conditions are restrictive, helping to cool demand even without immediate additional central bank action.",
     "change": "A disorderly surge in yields or sharp currency depreciation moving conditions to red.",
     "matters": "Higher market rates reinforce monetary policy tightening."
@@ -1241,34 +1243,34 @@
     "why": "November forecasts project inflation returning to the top of the 2–3% target range by late 2027."
    },
    "unemployment_rate": {
-    "now_label": "Rising slowly",
+    "now_label": "Stable",
     "now_tone": "mixed",
     "what": "the share of people who want a job and are looking, but do not have one.",
-    "why": "stands at 4.9% in October, in line with expectations of a gradual labour market easing."
+    "why": "stands at 4.8% in November, reflecting steady labour market conditions."
    },
    "employment_change": {
-    "now_label": "Jobs fell",
-    "now_tone": "bad",
+    "now_label": "Jobs added",
+    "now_tone": "good",
     "what": "how many more people had a job than the month before.",
-    "why": "employment fell by 43,531 in October, pointing to a softer hiring month."
+    "why": "employment rose by 17,896 in November, pointing to solid hiring."
    },
    "participation_rate": {
     "now_label": "High",
     "now_tone": "good",
     "what": "the share of adults who are working or looking for work.",
-    "why": "stands at 66.6% in October, showing robust labor force attachment."
+    "why": "stands at 66.5% in November, showing robust labor force attachment."
    },
    "employment_to_population_ratio": {
     "now_label": "Near highs",
     "now_tone": "good",
     "what": "the share of all adults who have a job.",
-    "why": "stands at 63.3% in October, indicating solid overall employment levels."
+    "why": "stands at 63.3% in November, indicating solid overall employment levels."
    },
    "underemployment_rate": {
     "now_label": "Steady",
     "now_tone": "mixed",
     "what": "people who have a job but want more hours.",
-    "why": "stands at 6.2% in October, showing mild slack in the labour market."
+    "why": "stands at 6.3% in November, showing mild slack in the labour market."
    },
    "wage_price_index": {
     "now_label": "Ticking up",
@@ -1376,7 +1378,7 @@
     "now_label": "Steady",
     "now_tone": "mixed",
     "what": "exchange rate of the Australian dollar against the U.S. dollar.",
-    "why": "stands at US$0.6425 on Dec 16, helping moderate import price pressures."
+    "why": "stands at US$0.6403 on Dec 17, helping moderate import price pressures."
    },
    "mortgage_payments_vs_income": {
     "now_label": "Squeezing",
@@ -1385,16 +1387,16 @@
     "why": "stands at about 10%, reflecting the financial burden of higher interest rates."
    },
    "oil_price_brent": {
-    "now_label": "Very high",
-    "now_tone": "bad",
+    "now_label": "Lower",
+    "now_tone": "mixed",
     "what": "world benchmark price of crude oil.",
-    "why": "stands at $101.36 a barrel on Dec 8, significantly above RBA forecast assumptions."
+    "why": "stands at $83.33 a barrel on Dec 15, moving closer to RBA forecast assumptions."
    },
    "rba_oil_assumption_august": {
-    "now_label": "Far too low",
-    "now_tone": "bad",
+    "now_label": "Close",
+    "now_tone": "info",
     "what": "oil price assumption built into RBA August forecasts.",
-    "why": "assumed Brent near US$81 by December, creating a wide gap with current market prices."
+    "why": "assumed Brent near US$81 by December, aligning more closely with recent market levels."
    },
    "u_s_federal_reserve_rate_top_of_range": {
     "now_label": "Raised",
@@ -1416,6 +1418,23 @@
    }
   },
   "said": [
+   {
+    "n": "Speech: Managing Australia’s Official Reserve Assets",
+    "v": "RBA adjusts gold reserve benchmark",
+    "p": "Dec 2026 speech",
+    "r": "2026-12-14",
+    "pv": "Payments System Board release",
+    "s": "Reserve Bank of Australia",
+    "u": "https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html",
+    "now": [
+     "now-info",
+     "Operational update"
+    ],
+    "w": [
+     "What it said: The RBA has sold around 36 tonnes of gold and kept the proceeds as foreign currency, setting a new benchmark allocation of 10 per cent of its unhedged portfolio to gold.",
+     "Why it matters: ensures foreign reserves remain safe, liquid, and diversified against price volatility."
+    ]
+   },
    {
     "n": "Appointments to the Payments System Board",
     "v": "New appointments announced",
@@ -1659,8 +1678,8 @@
     "CPI, Oct"
    ],
    "jobless": [
-    "4.9%",
-    "Oct"
+    "4.8%",
+    "Nov"
    ],
    "10-yr": [
     "4.76%",
@@ -1785,6 +1804,66 @@
   "At its meeting today, the Board decided to increase the cash rate target by 25 basis points to 4.85 per cent. Inflation remains elevated and recent data indicate that it is broadly based."
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "date_label": "Dec 17, 2026",
+   "since": "2026-12-16",
+   "since_label": "Dec 16, 2026",
+   "summary": {
+    "headline": "Unemployment ticked down to 4.8% in November, while employment added 17,896 jobs and oil prices eased to $83.33 a barrel.",
+    "items": [
+     "<strong>Unemployment rate</strong> moved from 4.9% (October) to 4.8% (November).",
+     "<strong>Employment change</strong> moved from -43,531 (October) to +17,896 (November).",
+     "<strong>Oil price (Brent)</strong> moved from $101.36 to $83.33 a barrel."
+    ]
+   },
+   "data": [
+    {
+     "id": "unemployment_rate",
+     "name": "Unemployment rate",
+     "from": "4.9%",
+     "from_period": "Oct 2026",
+     "to": "4.8%",
+     "to_period": "Nov 2026"
+    },
+    {
+     "id": "employment_change",
+     "name": "Employment change",
+     "from": "−43,531",
+     "from_period": "Oct 2026",
+     "to": "+17,896",
+     "to_period": "Nov 2026"
+    },
+    {
+     "id": "participation_rate",
+     "name": "Participation rate",
+     "from": "66.6%",
+     "from_period": "Oct 2026",
+     "to": "66.5%",
+     "to_period": "Nov 2026"
+    },
+    {
+     "id": "employment_to_population_ratio",
+     "name": "Employment-to-population ratio",
+     "from": "63.3%",
+     "from_period": "Oct 2026",
+     "to": "63.3%",
+     "to_period": "Nov 2026"
+    },
+    {
+     "id": "underemployment_rate",
+     "name": "Underemployment rate",
+     "from": "6.2%",
+     "from_period": "Oct 2026",
+     "to": "6.3%",
+     "to_period": "Nov 2026"
+    }
+   ],
+   "market": [],
+   "fed": [],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-16",
    "date_label": "Dec 16, 2026",
@@ -2740,9 +2819,7 @@
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [
-   "Expected ',' or '}' after property value in JSON at position 35164 (line 581 column 3)"
-  ],
+  "ai_errors": [],
   "sources_read": [
    {
     "title": "Appointments to the Payments System Board",

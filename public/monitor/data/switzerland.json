@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "switzerland",
- "asof_date": "2026-12-16",
- "asof_label": "Dec 16, 2026",
- "generated_at": "2026-12-17T00:15:05.526Z",
- "data_updated_at": "2026-12-17T00:15:05.526Z",
- "narrative_updated_at": "2026-12-17T00:15:05.526Z",
+ "asof_date": "2026-12-17",
+ "asof_label": "Dec 17, 2026",
+ "generated_at": "2026-12-17T22:13:13.234Z",
+ "data_updated_at": "2026-12-17T22:13:13.234Z",
+ "narrative_updated_at": "2026-12-17T22:13:13.234Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
   "calendar_label": "Official SNB time schedule",
   "who": "The Swiss National Bank (“the SNB”), Switzerland’s central bank. Decisions are taken by its <strong>Governing Board</strong>, just three people: Chairman Martin Schlegel, Vice Chairman Antoine Martin and Petra Tschudin. They decide together and publish no vote count.",
-  "days_to_decision": 92
+  "days_to_decision": 91
  },
  "kpis": [
   {
    "label": "SNB policy rate",
    "value": "0.00%",
    "note": "",
-   "period": "Dec 16, 2026",
+   "period": "Dec 17, 2026",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "0.448%",
+   "value": "0.510%",
    "note": "",
-   "period": "Dec 16, 2026",
+   "period": "Dec 17, 2026",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates"
   }
@@ -491,12 +491,12 @@
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
    "value": "0.00%",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 16, 2026",
-   "previous": "0.00% (Dec 15, 2026)",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "0.00% (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
     "v": 0
    },
@@ -527,12 +527,12 @@
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
    "value": "-0.04%",
-   "period": "Dec 15, 2026",
-   "released": "Detected Dec 16, 2026",
-   "previous": "-0.04% (Dec 14, 2026)",
+   "period": "Dec 16, 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "-0.04% (Dec 15, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-15",
+   "latest_date": "2026-12-16",
    "raw": {
     "v": -0.04
    },
@@ -544,15 +544,15 @@
    "name": "10-year Confederation bond yield",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "0.448%",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 16, 2026",
-   "previous": "0.456% (Dec 15, 2026)",
+   "value": "0.510%",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "0.448% (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
-    "v": 0.448
+    "v": 0.51
    },
    "estimate": false
   },
@@ -562,15 +562,15 @@
    "name": "2-year Confederation bond yield",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/switzerland/2-year-note-yield",
-   "value": "0.15%",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 16, 2026",
-   "previous": "0.17% (Dec 15, 2026)",
+   "value": "0.24%",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "0.15% (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
-    "v": 0.154
+    "v": 0.239
    },
    "estimate": false
   },
@@ -580,15 +580,15 @@
    "name": "Euro in francs",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "CHF 0.9338",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 16, 2026",
-   "previous": "CHF 0.9317 (Dec 15, 2026)",
+   "value": "CHF 0.9306",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "CHF 0.9338 (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
-    "v": 0.9338
+    "v": 0.9306
    },
    "estimate": false
   },
@@ -598,15 +598,15 @@
    "name": "U.S. dollar in francs",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "CHF 0.8710",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 16, 2026",
-   "previous": "CHF 0.8674 (Dec 15, 2026)",
+   "value": "CHF 0.8697",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "CHF 0.8710 (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
-    "v": 0.871
+    "v": 0.8697
    },
    "estimate": false
   },
@@ -682,12 +682,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 16, 2026",
-   "previous": "2.50% (Dec 15, 2026)",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "2.50% (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
     "v": 2.5
    },
@@ -720,25 +720,12 @@
    "manual": true
   }
  },
- "releases": [
-  {
-   "id": "snb_quarterly_bulletin",
-   "name": "Quarterly Bulletin 4/2026",
-   "publisher": "SNB",
-   "date": "2026-12-16",
-   "date_label": "Wed Dec 16",
-   "time": "3:00 p.m.",
-   "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
-   "what": "The SNB’s quarterly report on the economy and its data.",
-   "weekly": false,
-   "timing": "after"
-  }
- ],
+ "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
+   "headline": "Bond yields edged higher as markets adjusted to year-end positioning.",
    "items": [
-    "<strong>Quarterly Bulletin 4/2026</strong> was published by the SNB on December 16, 2026, confirming that the underlying economic momentum remains solid and company talks point to robust turnover and moderate wage growth of about 1.5% for the coming year."
+    "<strong>10-year Confederation bond yield</strong> rose from 0.448% to 0.510% (December 17), and the <strong>2-year bond yield</strong> increased from 0.15% to 0.24%. <em>Why it matters:</em> Reflects slight adjustments in government borrowing costs at the end of the year."
    ]
   },
   "verdict": {
@@ -1012,8 +999,7 @@
     "look": "Consumer Price Index (CPI at +1.5%), core inflation, and the SNB conditional inflation forecast (0.7% for 2026, 0.9% for 2027 and 2028).",
     "why": "Inflation remains comfortably within the comfort zone, and the conditional forecast confirms price stability over the entire forecast horizon.",
     "change": "Headline moving above 2% → amber. Falling below zero → amber.",
-    "matters": "Price stability within the comfort zone justifies keeping the policy rate at 0%.",
-    "change_label": "What would change it"
+    "matters": "Price stability within the comfort zone justifies keeping the policy rate at 0%."
    },
    {
     "area": "Jobs",
@@ -1022,8 +1008,7 @@
     "look": "Registered unemployment rate (3.0%), seasonally adjusted rate (3.1%), and vacancies (44,199).",
     "why": "Unemployment has changed little in recent months after stabilizing, and registered vacancies remain robust.",
     "change": "Unemployment rising significantly → amber.",
-    "matters": "A stable labor market supports moderate wage growth without generating excessive inflationary pressure.",
-    "change_label": "What would change it"
+    "matters": "A stable labor market supports moderate wage growth without generating excessive inflationary pressure."
    },
    {
     "area": "Growth",
@@ -1032,18 +1017,16 @@
     "look": "Sport-adjusted GDP growth, retail sales, and KOF Economic Barometer (106.1).",
     "why": "Economic activity is solid, supported by company talks and capacity utilisation, despite third-quarter moderation in specific sectors.",
     "change": "A sharp economic slowdown or major trade shocks → amber.",
-    "matters": "Solid growth underpins the SNB's current policy stance.",
-    "change_label": "What would change it"
+    "matters": "Solid growth underpins the SNB's current policy stance."
    },
    {
     "area": "Money markets",
     "grade": "green",
     "one": "Money markets function smoothly with SARON aligned near the policy rate.",
-    "look": "SARON (−0.04%), 10-year Confederation bond yield (0.448%), and exchange rates (EUR/CHF 0.9338).",
+    "look": "SARON (−0.04%), 10-year Confederation bond yield (0.510%), and exchange rates (EUR/CHF 0.9306).",
     "why": "The policy rate transmission is working as intended, and the SNB remains ready to intervene in foreign exchange markets if necessary.",
     "change": "Dislocation in money markets or sharp franc appreciation → amber.",
-    "matters": "Stable money markets ensure effective implementation of monetary policy.",
-    "change_label": "What would change it"
+    "matters": "Stable money markets ensure effective implementation of monetary policy."
    }
   ],
   "indicators": {
@@ -1189,7 +1172,7 @@
     "now_label": "0.00%",
     "now_tone": "info",
     "what": "the SNB's policy interest rate.",
-    "why": "maintained at 0.00% on December 16, 2026."
+    "why": "maintained at 0.00% on December 17, 2026."
    },
    "rate_on_banks_deposits_above_the_thres": {
     "now_label": "−0.25%",
@@ -1204,25 +1187,25 @@
     "why": "trades closely around the policy rate."
    },
    "10_year_confederation_bond_yield": {
-    "now_label": "0.448%",
+    "now_label": "0.510%",
     "now_tone": "info",
     "what": "long-term government borrowing cost.",
     "why": "reflects general market conditions."
    },
    "2_year_confederation_bond_yield": {
-    "now_label": "0.15%",
+    "now_label": "0.24%",
     "now_tone": "info",
     "what": "short-term government borrowing cost.",
     "why": "signals market expectations."
    },
    "euro_in_francs": {
-    "now_label": "CHF 0.9338",
+    "now_label": "CHF 0.9306",
     "now_tone": "info",
     "what": "exchange rate for one euro in Swiss francs.",
     "why": "influences import costs and monetary conditions."
    },
    "u_s_dollar_in_francs": {
-    "now_label": "CHF 0.8710",
+    "now_label": "CHF 0.8697",
     "now_tone": "info",
     "what": "exchange rate for one US dollar in Swiss francs.",
     "why": "affects dollar-denominated commodity prices."
@@ -1383,7 +1366,7 @@
   "gaps": [
    "<strong>Market odds for March 2027.</strong> We found no official source for market-implied rate expectations from overnight swaps for the next meeting. <em>Why it matters:</em> we cannot directly compare our probabilities with market pricing.",
    "<strong>Currency interventions.</strong> Precise figures for recent foreign exchange interventions are published with a delay. <em>Why it matters:</em> interventions are the SNB's second policy tool.",
-   "<strong>How we gathered data:</strong> data was gathered on December 16, 2026 with official SNB press releases and web tools."
+   "<strong>How we gathered data:</strong> data was gathered on December 17, 2026 with official SNB press releases and web tools."
   ],
   "group_intros": {
    "prices": "These numbers tell us how fast things are getting more expensive. The SNB counts prices as stable when consumer prices rise by less than 2% a year and do not fall: a comfort zone of 0% to 2%. Unlike most countries on this site, Swiss inflation is low.",
@@ -1514,8 +1497,8 @@
     "Sep"
    ],
    "10-yr": [
-    "0.448%",
-    "Dec 16"
+    "0.510%",
+    "Dec 17"
    ]
   },
   "rate_label": "Current SNB policy rate",
@@ -1612,6 +1595,42 @@
   "Inflation has risen further in recent months. On the one hand, this is attributable to higher energy prices. On the other hand, we are seeing initial signs of broader inflation dynamics."
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "date_label": "Dec 17, 2026",
+   "since": "2026-12-16",
+   "since_label": "Dec 16, 2026",
+   "summary": {
+    "headline": "Bond yields edged higher as markets adjusted to year-end positioning.",
+    "items": [
+     "<strong>10-year Confederation bond yield</strong> rose from 0.448% to 0.510% (December 17), and the <strong>2-year bond yield</strong> increased from 0.15% to 0.24%. <em>Why it matters:</em> Reflects slight adjustments in government borrowing costs at the end of the year."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "10_year_confederation_bond_yield",
+     "name": "10-year Confederation bond yield",
+     "from": "0.448%",
+     "from_period": "Dec 16, 2026",
+     "to": "0.510%",
+     "to_period": "Dec 17, 2026",
+     "move": "+0.06 pts"
+    },
+    {
+     "id": "2_year_confederation_bond_yield",
+     "name": "2-year Confederation bond yield",
+     "from": "0.15%",
+     "from_period": "Dec 16, 2026",
+     "to": "0.24%",
+     "to_period": "Dec 17, 2026",
+     "move": "+0.09 pts"
+    }
+   ],
+   "fed": [],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-16",
    "date_label": "Dec 16, 2026",

@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "newzealand",
- "asof_date": "2026-12-16",
- "asof_label": "Dec 16, 2026",
- "generated_at": "2026-12-17T00:12:15.620Z",
- "data_updated_at": "2026-12-17T00:12:15.620Z",
- "narrative_updated_at": "2026-12-17T00:12:15.620Z",
+ "asof_date": "2026-12-17",
+ "asof_label": "Dec 17, 2026",
+ "generated_at": "2026-12-17T22:11:33.452Z",
+ "data_updated_at": "2026-12-17T22:11:33.452Z",
+ "narrative_updated_at": "2026-12-17T22:11:33.452Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -62,9 +62,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "4.62%",
+   "value": "4.72%",
    "note": "",
-   "period": "Dec 16, 2026",
+   "period": "Dec 17, 2026",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield"
   }
@@ -267,16 +267,16 @@
    "name": "Food prices (Selected price indexes)",
    "source": "Stats NZ",
    "url": "https://www.stats.govt.nz/information-releases/selected-price-indexes-august-2026/",
-   "value": "+2.3% vs a year ago",
-   "period": "Oct 2026 (−0.4% in the month)",
-   "released": "Detected Nov 16, 2026",
-   "previous": "+2.4% a year; +0.0% in the month (Sep 2026)",
+   "value": "+3.2% vs a year ago",
+   "period": "Nov 2026 (+0.5% in the month)",
+   "released": "Detected Dec 17, 2026",
+   "previous": "+2.3% a year; −0.4% in the month (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "yoy": 2.2962962962963074,
-    "mom": -0.3607503607503615
+    "yoy": 3.1970260223048275,
+    "mom": 0.5068790731354023
    },
    "estimate": false
   },
@@ -467,16 +467,16 @@
    "name": "Goods exports",
    "source": "Stats NZ",
    "url": "https://www.stats.govt.nz/information-releases/overseas-merchandise-trade-august-2026/",
-   "value": "+7.9% vs a year ago",
-   "period": "Oct 2026 (+10.4% in the month)",
-   "released": "Detected Nov 18, 2026",
-   "previous": "+9.3% a year; −2.9% in the month (Sep 2026)",
+   "value": "+8.4% vs a year ago",
+   "period": "Nov 2026 (+7.2% in the month)",
+   "released": "Detected Dec 17, 2026",
+   "previous": "+6.6% a year; +8.8% in the month (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "yoy": 7.90097312937923,
-    "mom": 10.449598995991515
+    "yoy": 8.39800772965047,
+    "mom": 7.150506148092051
    },
    "estimate": false
   },
@@ -556,15 +556,15 @@
    "name": "90-day bank bill rate",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/3-month-bill-yield",
-   "value": "3.35%",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 16, 2026",
-   "previous": "3.35% (Dec 15, 2026)",
+   "value": "3.37%",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "3.35% (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
-    "v": 3.35
+    "v": 3.37
    },
    "estimate": false
   },
@@ -574,15 +574,15 @@
    "name": "2-year government bond yield",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/2-year-note-yield",
-   "value": "3.83%",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 16, 2026",
-   "previous": "3.87% (Dec 15, 2026)",
+   "value": "3.86%",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "3.86% (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
-    "v": 3.835
+    "v": 3.858
    },
    "estimate": false
   },
@@ -592,15 +592,15 @@
    "name": "10-year government bond yield",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield",
-   "value": "4.62%",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 16, 2026",
-   "previous": "4.61% (Dec 15, 2026)",
+   "value": "4.72%",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "4.67% (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
-    "v": 4.62
+    "v": 4.725
    },
    "estimate": false
   },
@@ -712,12 +712,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.25%",
-   "period": "Dec 16, 2026",
-   "released": "Dec 16, 2026",
-   "previous": "4.25% (Dec 15, 2026)",
+   "period": "Dec 17, 2026",
+   "released": "Dec 17, 2026",
+   "previous": "4.25% (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
     "v": 4.25
    },
@@ -730,12 +730,12 @@
    "source": "ECB via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 16, 2026",
-   "previous": "2.50% (Dec 15, 2026)",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 17, 2026",
+   "previous": "2.50% (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
     "v": 2.5
    },
@@ -770,18 +770,6 @@
  },
  "releases": [
   {
-   "id": "balance_of_payments",
-   "name": "Balance of payments, September quarter",
-   "publisher": "Stats NZ",
-   "date": "2026-12-16",
-   "date_label": "Wed Dec 16",
-   "time": "10:45 a.m. NZDT",
-   "url": "https://www.stats.govt.nz/release-calendar/",
-   "what": "The current account: trade and income with the rest of the world.",
-   "weekly": false,
-   "timing": "after"
-  },
-  {
    "id": "gross_domestic_product",
    "name": "Gross domestic product, September quarter",
    "publisher": "Stats NZ",
@@ -796,10 +784,10 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "GDP growth came in at 0.3% for Q3, while global oil prices dropped sharply.",
+   "headline": "Food prices rose 3.2% annually in November, and goods exports increased 8.4%.",
    "items": [
-    "<strong>Gross domestic product (GDP)</strong> rose to <strong>0.3%</strong> in Q3 2026 (from 0.2% in Q2), showing slight growth acceleration.",
-    "<strong>Brent crude oil</strong> fell from $101.36 to <strong>$83.33 a barrel</strong>, and WTI crude fell from $84.21 to <strong>$77.73 a barrel</strong>."
+    "<strong>Food prices</strong> rose <strong>+3.2%</strong> vs a year ago in November 2026 (+0.5% in the month), picking up from +2.3% in October.",
+    "<strong>Goods exports</strong> increased <strong>+8.4%</strong> vs a year ago in November 2026 (+7.2% in the month), following +6.6% in October."
    ]
   },
   "verdict": {
@@ -837,11 +825,11 @@
    },
    {
     "title": "Reasons the RBNZ raised in December",
-    "html": "<ul><li><strong>Inflation is still above target.</strong> Q3 CPI came in at 3.7%, remaining above the 1%–3% target band.</li><li><strong>Import and energy cost pressures.</strong> Oil prices were elevated during the decision window and the trade-weighted index is 63.94, pushing up import costs.</li><li><strong>Global tightening.</strong> Other central banks are maintaining restrictive policy rates, with the U.S. Fed rate top at 4.25%.</li><li><strong>Economic resilience in parts.</strong> Goods exports rose 7.9% in October from a year earlier, and retail sales volumes rose 2.2% in Q3.</li></ul>"
+    "html": "<ul><li><strong>Inflation is still above target.</strong> Q3 CPI came in at 3.7%, remaining above the 1%–3% target band.</li><li><strong>Import and energy cost pressures.</strong> Oil prices were elevated during the decision window and the trade-weighted index is 63.94, pushing up import costs.</li><li><strong>Global tightening.</strong> Other central banks are maintaining restrictive policy rates, with the U.S. Fed rate top at 4.25%.</li><li><strong>Economic resilience in parts.</strong> Goods exports rose 8.4% in November from a year earlier, and retail sales volumes rose 2.2% in Q3.</li></ul>"
    },
    {
     "title": "Reasons the RBNZ might hold or pause next",
-    "html": "<ul><li><strong>Growth is sluggish.</strong> GDP grew only <strong>0.3%</strong> in the September quarter and household spending was flat (<a href=\"https://www.stats.govt.nz/information-releases/gross-domestic-product-september-2026-quarter\" target=\"_blank\" rel=\"noopener noreferrer\">Stats NZ</a>).</li><li><strong>Unemployment has risen.</strong> Unemployment is at <strong>5.7%</strong>, showing spare capacity in the labor market.</li><li><strong>Bond markets are already tight.</strong> The 10-year government bond rate is 4.62%, which raises fixed mortgage and lending costs independently.</li><li><strong>The RBNZ has already tightened.</strong> Bringing the OCR to 3.00% provides a stronger brake against price pressures.</li></ul>"
+    "html": "<ul><li><strong>Growth is sluggish.</strong> GDP grew only <strong>0.3%</strong> in the September quarter and household spending was flat (<a href=\"https://www.stats.govt.nz/information-releases/gross-domestic-product-september-2026-quarter\" target=\"_blank\" rel=\"noopener noreferrer\">Stats NZ</a>).</li><li><strong>Unemployment has risen.</strong> Unemployment is at <strong>5.7%</strong>, showing spare capacity in the labor market.</li><li><strong>Bond markets are already tight.</strong> The 10-year government bond rate is 4.72%, which raises fixed mortgage and lending costs independently.</li><li><strong>The RBNZ has already tightened.</strong> Bringing the OCR to 3.00% provides a stronger brake against price pressures.</li></ul>"
    },
    {
     "title": "Weighing both sides",
@@ -1016,7 +1004,7 @@
     "for": [
      "<strong>Recent tightening.</strong> The OCR was just raised to 3.00% in December.",
      "<strong>Weak growth and high unemployment.</strong> GDP grew only 0.3% and unemployment is 5.7%.",
-     "<strong>Bond markets did some of the work.</strong> The 10-year rate is 4.62%.",
+     "<strong>Bond markets did some of the work.</strong> The 10-year rate is 4.72%.",
      "<strong>Inflation is cooling from earlier peaks.</strong> Q3 CPI fell to 3.7%."
     ],
     "against": [
@@ -1063,10 +1051,6 @@
    "intro_title": "Why upcoming data matters",
    "intro": "As economic reports are released, upcoming data will shape whether the RBNZ maintains its rate or adjusts further.",
    "reports": {
-    "balance_of_payments": {
-     "why": "Current account and external borrowing update.",
-     "trigger": "December 16."
-    },
     "gross_domestic_product": {
      "why": "Quarterly GDP growth update for Q3.",
      "trigger": "December 17."
@@ -1106,7 +1090,7 @@
     "grade": "amber",
     "one": "Exporters are doing well, but households are holding back.",
     "look": "GDP, household spending, retail sales, exports, business confidence and house prices.",
-    "why": "GDP rose 0.3% in Q3 and household spending was flat. Retail volumes rose 2.2% in Q3. Conversely, goods exports were up 7.9% in October from a year earlier.",
+    "why": "GDP rose 0.3% in Q3 and household spending was flat. Retail volumes rose 2.2% in Q3. Conversely, goods exports were up 8.4% in November from a year earlier.",
     "change": "Clear signs of a household spending pick-up → green.",
     "matters": "A weak economy makes each rate rise more painful.",
     "change_label": "What would change it"
@@ -1116,7 +1100,7 @@
     "grade": "amber",
     "one": "Borrowing costs have jumped, and the Kiwi dollar is weak.",
     "look": "Wholesale interest rates and the NZ dollar.",
-    "why": "The 10-year government bond rate is 4.62%. The NZ dollar sits at US$0.5621, and the trade-weighted index is 63.94.",
+    "why": "The 10-year government bond rate is 4.72%. The NZ dollar sits at US$0.5621, and the trade-weighted index is 63.94.",
     "change": "A calmer currency and lower long rates → green.",
     "matters": "Higher market rates cool borrowing, supporting the RBNZ's tightening stance.",
     "change_label": "What would change it"
@@ -1163,7 +1147,7 @@
     "now_label": "Cooling",
     "now_tone": "good",
     "what": "monthly change in supermarket and takeaway prices.",
-    "why": "+2.3% vs a year ago shows food price pressures remain moderate."
+    "why": "+3.2% vs a year ago shows food price pressures remain moderate."
    },
    "producers_price_index_outputs": {
     "now_label": "Cost pressure",
@@ -1241,7 +1225,7 @@
     "now_label": "Strong",
     "now_tone": "good",
     "what": "value of goods sold overseas.",
-    "why": "up 7.9% vs a year ago in October."
+    "why": "up 8.4% vs a year ago in November."
    },
    "anz_business_confidence": {
     "now_label": "Upbeat",
@@ -1277,19 +1261,19 @@
     "now_label": "Priced for stability",
     "now_tone": "mixed",
     "what": "three-month bank borrowing rate.",
-    "why": "at 3.35%."
+    "why": "at 3.37%."
    },
    "2_year_government_bond_yield": {
     "now_label": "Above OCR",
     "now_tone": "bad",
     "what": "government two-year borrowing cost.",
-    "why": "at 3.83%."
+    "why": "at 3.86%."
    },
    "10_year_government_bond_yield": {
     "now_label": "Near 5%",
     "now_tone": "bad",
     "what": "government ten-year borrowing cost.",
-    "why": "at 4.62%."
+    "why": "at 4.72%."
    },
    "market_odds_of_an_october_rise": {
     "now_label": "Balanced",
@@ -1499,7 +1483,7 @@
   "gaps": [
    "<strong>Full Stats NZ releases.</strong> For the Q3 CPI and other releases we could read only headline summaries; further details come from RBNZ and Treasury summaries. <em>Why it matters:</em> small details could differ from full official tables.",
    "<strong>Individual core inflation measures and household inflation expectations</strong> were not collected; we have only the RBNZ’s average and description.",
-   "<strong>How we gathered data:</strong> data were gathered via web search and direct page reads on December 16, 2026."
+   "<strong>How we gathered data:</strong> data were gathered via web search and direct page reads on December 17, 2026."
   ],
   "group_intros": {
    "prices": "These numbers tell us how fast things are getting more expensive in New Zealand. The RBNZ’s job is to keep yearly inflation between 1% and 3%, aiming for the 2% midpoint over the medium term. New Zealand measures consumer prices quarterly.",
@@ -1627,8 +1611,8 @@
     "Q3"
    ],
    "10-yr": [
-    "4.62%",
-    "Dec 16"
+    "4.72%",
+    "Dec 17"
    ]
   },
   "rate_label": "Current OCR",
@@ -1737,6 +1721,51 @@
   "New Zealand needs to establish a pathway to deliver the retail payments capabilities required by a modern economy."
  ],
  "changelog": [
+  {
+   "date": "2026-12-17",
+   "date_label": "Dec 17, 2026",
+   "since": "2026-12-16",
+   "since_label": "Dec 16, 2026",
+   "summary": {
+    "headline": "Food prices rose 3.2% annually in November, and goods exports increased 8.4%.",
+    "items": [
+     "<strong>Food prices</strong> rose <strong>+3.2%</strong> vs a year ago in November 2026 (+0.5% in the month), picking up from +2.3% in October.",
+     "<strong>Goods exports</strong> increased <strong>+8.4%</strong> vs a year ago in November 2026 (+7.2% in the month), following +6.6% in October."
+    ]
+   },
+   "data": [
+    {
+     "id": "food_prices_selected_price_indexes",
+     "name": "Food prices (Selected price indexes)",
+     "from": "+2.3% vs a year ago",
+     "from_period": "Oct 2026 (−0.4% in the month)",
+     "to": "+3.2% vs a year ago",
+     "to_period": "Nov 2026 (+0.5% in the month)"
+    },
+    {
+     "id": "goods_exports",
+     "name": "Goods exports",
+     "from": "+7.9% vs a year ago",
+     "from_period": "Oct 2026 (+10.4% in the month)",
+     "to": "+8.4% vs a year ago",
+     "to_period": "Nov 2026 (+7.2% in the month)"
+    }
+   ],
+   "market": [
+    {
+     "id": "10_year_government_bond_yield",
+     "name": "10-year government bond yield",
+     "from": "4.62%",
+     "from_period": "Dec 16, 2026",
+     "to": "4.72%",
+     "to_period": "Dec 17, 2026",
+     "move": "+0.10 pts"
+    }
+   ],
+   "fed": [],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-16",
    "date_label": "Dec 16, 2026",
