@@ -3,10 +3,10 @@
  "code": "uk",
  "asof_date": "2026-12-16",
  "asof_label": "Dec 16, 2026",
- "generated_at": "2026-12-16T08:45:04.268Z",
- "data_updated_at": "2026-12-16T08:45:04.268Z",
+ "generated_at": "2026-12-17T00:16:11.646Z",
+ "data_updated_at": "2026-12-17T00:16:11.646Z",
  "narrative_updated_at": "2026-12-16T08:45:04.268Z",
- "narrative_stale": false,
+ "narrative_stale": true,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "uk",
@@ -46,7 +46,7 @@
    "label": "Bank of England rate",
    "value": "4.00%",
    "note": "",
-   "period": "Dec 14, 2026",
+   "period": "Dec 15, 2026",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year gilt rate",
-   "value": "4.99%",
+   "value": "4.98%",
    "note": "",
-   "period": "Dec 11, 2026",
+   "period": "Dec 14, 2026",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y"
   }
@@ -601,12 +601,12 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
    "value": "4.00%",
-   "period": "Dec 14, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "4.00% (Dec 11, 2026)",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "4.00% (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
     "v": 4
    },
@@ -619,14 +619,14 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
    "value": "3.986%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "3.986% (Dec 10, 2026)",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "3.986% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 3.9863
+    "v": 3.9862
    },
    "estimate": false
   },
@@ -636,15 +636,15 @@
    "name": "10-year gilt yield",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "4.99%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "5.07% (Dec 10, 2026)",
+   "value": "4.98%",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "4.99% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 4.9878
+    "v": 4.9753
    },
    "estimate": false
   },
@@ -654,15 +654,15 @@
    "name": "5-year gilt yield",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "4.67%",
-   "period": "Dec 11, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "4.77% (Dec 10, 2026)",
+   "value": "4.66%",
+   "period": "Dec 14, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "4.67% (Dec 11, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-14",
    "raw": {
-    "v": 4.6686
+    "v": 4.6565
    },
    "estimate": false
   },
@@ -685,15 +685,15 @@
    "name": "Pound vs U.S. dollar",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "US$1.2859",
-   "period": "Dec 14, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "US$1.2926 (Dec 11, 2026)",
+   "value": "US$1.2841",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "US$1.2859 (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 1.2859
+    "v": 1.2841
    },
    "estimate": false
   },
@@ -703,15 +703,15 @@
    "name": "Pound vs euro / trade-weighted index",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "€1.1973",
-   "period": "Dec 14, 2026",
-   "released": "Detected Dec 15, 2026",
-   "previous": "€1.1984 (Dec 11, 2026)",
+   "value": "€1.1947",
+   "period": "Dec 15, 2026",
+   "released": "Detected Dec 16, 2026",
+   "previous": "€1.1973 (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 1.1973
+    "v": 1.1947
    },
    "estimate": false
   },
@@ -734,15 +734,15 @@
    "name": "Brent crude oil",
    "source": "U.S. Energy Information Administration via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "value": "$101.36 a barrel",
-   "period": "Dec 8, 2026",
-   "released": "Dec 9, 2026",
-   "previous": "$95.19 (Dec 7, 2026)",
+   "value": "$83.33 a barrel",
+   "period": "Dec 15, 2026",
+   "released": "Dec 16, 2026",
+   "previous": "$84.28 (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 101.36
+    "v": 83.33
    },
    "estimate": false
   },
@@ -752,15 +752,15 @@
    "name": "WTI crude oil",
    "source": "U.S. Energy Information Administration via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-   "value": "$84.21 a barrel",
-   "period": "Dec 8, 2026",
-   "released": "Dec 14, 2026",
-   "previous": "$83.58 (Dec 7, 2026)",
+   "value": "$77.73 a barrel",
+   "period": "Dec 15, 2026",
+   "released": "Dec 16, 2026",
+   "previous": "$79.19 (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 84.21
+    "v": 77.73
    },
    "estimate": false
   },
@@ -814,13 +814,10 @@
   "what_changed": {
    "headline": "Here is what is new since the last update.",
    "items": [
-    "<strong>Consumer Price Index (CPI), all items</strong>: now 3.6%, for Nov 2026. Before: 3.6%, for Oct 2026.",
-    "<strong>CPIH (CPI plus owner-occupiers’ housing costs)</strong>: now 3.6%, for Nov 2026. Before: 3.7%, for Oct 2026.",
-    "<strong>Core CPI (no energy, food, alcohol or tobacco)</strong>: now 2.8%, for Nov 2026. Before: 2.8%, for Oct 2026.",
-    "<strong>Services inflation</strong>: now 3.7%, for Nov 2026. Before: 3.7%, for Oct 2026.",
-    "<strong>Goods inflation</strong>: now 3.4%, for Nov 2026. Before: 3.5%, for Oct 2026.",
-    "<strong>Motor fuels</strong>: now 27.8%, for Nov 2026. Before: 33.2%, for Oct 2026.",
-    "<strong>Food and non-alcoholic drinks</strong>: now 1.5%, for Nov 2026. Before: 0.9%, for Oct 2026."
+    "<strong>Brent crude oil</strong> moved -17.8%: now $83.33 a barrel, was $101.36 a barrel.",
+    "<strong>WTI crude oil</strong> moved -7.7%: now $77.73 a barrel, was $84.21 a barrel.",
+    "New official item: <a href=\"https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Index-linked Treasury Stock</a> (2026-12-16).",
+    "New official item: <a href=\"https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview\" target=\"_blank\" rel=\"noopener noreferrer\">Announcement of the publication of the Governor's interview transcript</a> (2026-12-16)."
    ]
   },
   "verdict": {
@@ -1649,8 +1646,8 @@
     "Oct"
    ],
    "10-yr": [
-    "4.99%",
-    "Dec 11"
+    "4.98%",
+    "Dec 14"
    ]
   },
   "rate_label": "Current Bank Rate",
@@ -1767,82 +1764,52 @@
   {
    "date": "2026-12-16",
    "date_label": "Dec 16, 2026",
-   "since": "2026-12-15",
-   "since_label": "Dec 15, 2026",
+   "since": "2026-12-16",
+   "since_label": "Dec 16, 2026",
    "summary": {
     "headline": "Here is what is new since the last update.",
     "items": [
-     "<strong>Consumer Price Index (CPI), all items</strong>: now 3.6%, for Nov 2026. Before: 3.6%, for Oct 2026.",
-     "<strong>CPIH (CPI plus owner-occupiers’ housing costs)</strong>: now 3.6%, for Nov 2026. Before: 3.7%, for Oct 2026.",
-     "<strong>Core CPI (no energy, food, alcohol or tobacco)</strong>: now 2.8%, for Nov 2026. Before: 2.8%, for Oct 2026.",
-     "<strong>Services inflation</strong>: now 3.7%, for Nov 2026. Before: 3.7%, for Oct 2026.",
-     "<strong>Goods inflation</strong>: now 3.4%, for Nov 2026. Before: 3.5%, for Oct 2026.",
-     "<strong>Motor fuels</strong>: now 27.8%, for Nov 2026. Before: 33.2%, for Oct 2026.",
-     "<strong>Food and non-alcoholic drinks</strong>: now 1.5%, for Nov 2026. Before: 0.9%, for Oct 2026."
+     "<strong>Brent crude oil</strong> moved -17.8%: now $83.33 a barrel, was $101.36 a barrel.",
+     "<strong>WTI crude oil</strong> moved -7.7%: now $77.73 a barrel, was $84.21 a barrel.",
+     "New official item: <a href=\"https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Index-linked Treasury Stock</a> (2026-12-16).",
+     "New official item: <a href=\"https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview\" target=\"_blank\" rel=\"noopener noreferrer\">Announcement of the publication of the Governor's interview transcript</a> (2026-12-16)."
     ]
    },
-   "data": [
+   "data": [],
+   "market": [
     {
-     "id": "consumer_price_index_cpi_all_items",
-     "name": "Consumer Price Index (CPI), all items",
-     "from": "3.6%",
-     "from_period": "Oct 2026",
-     "to": "3.6%",
-     "to_period": "Nov 2026"
+     "id": "brent_crude_oil",
+     "name": "Brent crude oil",
+     "from": "$101.36 a barrel",
+     "from_period": "Dec 8, 2026",
+     "to": "$83.33 a barrel",
+     "to_period": "Dec 15, 2026",
+     "move": "-17.8%"
     },
     {
-     "id": "cpih_cpi_plus_owner_occupiers_housing",
-     "name": "CPIH (CPI plus owner-occupiers’ housing costs)",
-     "from": "3.7%",
-     "from_period": "Oct 2026",
-     "to": "3.6%",
-     "to_period": "Nov 2026"
-    },
-    {
-     "id": "core_cpi_no_energy_food_alcohol_or_tob",
-     "name": "Core CPI (no energy, food, alcohol or tobacco)",
-     "from": "2.8%",
-     "from_period": "Oct 2026",
-     "to": "2.8%",
-     "to_period": "Nov 2026"
-    },
-    {
-     "id": "services_inflation",
-     "name": "Services inflation",
-     "from": "3.7%",
-     "from_period": "Oct 2026",
-     "to": "3.7%",
-     "to_period": "Nov 2026"
-    },
-    {
-     "id": "goods_inflation",
-     "name": "Goods inflation",
-     "from": "3.5%",
-     "from_period": "Oct 2026",
-     "to": "3.4%",
-     "to_period": "Nov 2026"
-    },
-    {
-     "id": "motor_fuels",
-     "name": "Motor fuels",
-     "from": "33.2%",
-     "from_period": "Oct 2026",
-     "to": "27.8%",
-     "to_period": "Nov 2026"
-    },
-    {
-     "id": "food_and_non_alcoholic_drinks",
-     "name": "Food and non-alcoholic drinks",
-     "from": "0.9%",
-     "from_period": "Oct 2026",
-     "to": "1.5%",
-     "to_period": "Nov 2026"
+     "id": "wti_crude_oil",
+     "name": "WTI crude oil",
+     "from": "$84.21 a barrel",
+     "from_period": "Dec 8, 2026",
+     "to": "$77.73 a barrel",
+     "to_period": "Dec 15, 2026",
+     "move": "-7.7%"
     }
    ],
-   "market": [],
-   "fed": [],
+   "fed": [
+    {
+     "title": "Index-linked Treasury Stock",
+     "date": "2026-12-16",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026"
+    },
+    {
+     "title": "Announcement of the publication of the Governor's interview transcript",
+     "date": "2026-12-16",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview"
+    }
+   ],
    "verdict": null,
-   "ai_written": true
+   "ai_written": false
   },
   {
    "date": "2026-12-15",
@@ -3219,8 +3186,20 @@
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [],
+  "ai_errors": [
+   "Gemini stream error: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
+  ],
   "sources_read": [
+   {
+    "title": "Index-linked Treasury Stock",
+    "date": "2026-12-16",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026"
+   },
+   {
+    "title": "Announcement of the publication of the Governor's interview transcript",
+    "date": "2026-12-16",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview"
+   },
    {
     "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
     "date": "2026-12-11",
@@ -3240,16 +3219,6 @@
     "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
     "date": "2026-12-04",
     "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee"
-   },
-   {
-    "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
-    "date": "2026-12-01",
-    "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10"
-   },
-   {
-    "title": "Bank of England statement: Bank Sepah International Plc",
-    "date": "2026-11-30",
-    "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc"
    },
    {
     "title": "Payments: building connections − speech by Victoria Cleland",

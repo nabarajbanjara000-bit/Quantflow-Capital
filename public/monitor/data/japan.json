@@ -3,9 +3,9 @@
  "code": "japan",
  "asof_date": "2026-12-16",
  "asof_label": "Dec 16, 2026",
- "generated_at": "2026-12-16T08:37:50.856Z",
- "data_updated_at": "2026-12-16T08:37:50.856Z",
- "narrative_updated_at": "2026-12-15T14:00:15.300Z",
+ "generated_at": "2026-12-17T00:09:10.282Z",
+ "data_updated_at": "2026-12-17T00:09:10.282Z",
+ "narrative_updated_at": "2026-12-17T00:09:10.282Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -46,7 +46,7 @@
    "label": "BoJ interest rate",
    "value": "1.25%",
    "note": "",
-   "period": "Dec 14, 2026",
+   "period": "Dec 15, 2026",
    "source": "BoJ",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918b.pdf"
   },
@@ -605,12 +605,12 @@
    "source": "BoJ",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918b.pdf",
    "value": "1.25%",
-   "period": "Dec 14, 2026",
+   "period": "Dec 15, 2026",
    "released": "Detected Dec 16, 2026",
-   "previous": "1.25% (Dec 13, 2026)",
+   "previous": "1.25% (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
     "v": 1.25
    },
@@ -714,15 +714,15 @@
    "name": "Yen per US dollar",
    "source": "BoJ",
    "url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261009.pdf",
-   "value": "¥161.58",
-   "period": "Dec 14, 2026",
+   "value": "¥161.95",
+   "period": "Dec 15, 2026",
    "released": "Detected Dec 16, 2026",
-   "previous": "¥161.50 (Dec 11, 2026)",
+   "previous": "¥161.58 (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 161.58
+    "v": 161.95
    },
    "estimate": false
   },
@@ -745,15 +745,15 @@
    "name": "Brent crude oil",
    "source": "FRED (EIA)",
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "value": "$101.36  a barrel",
-   "period": "Dec 8, 2026",
-   "released": "Dec 9, 2026",
-   "previous": "$95.19 (Dec 7, 2026)",
+   "value": "$83.33  a barrel",
+   "period": "Dec 15, 2026",
+   "released": "Dec 16, 2026",
+   "previous": "$84.28 (Dec 14, 2026)",
    "tag": "secondary",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 101.36
+    "v": 83.33
    },
    "estimate": false,
    "note": "EIA via FRED"
@@ -764,15 +764,15 @@
    "name": "WTI crude oil (US)",
    "source": "FRED (EIA)",
    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-   "value": "$84.21  a barrel",
-   "period": "Dec 8, 2026",
-   "released": "Dec 9, 2026",
-   "previous": "$83.58 (Dec 7, 2026)",
+   "value": "$77.73  a barrel",
+   "period": "Dec 15, 2026",
+   "released": "Dec 16, 2026",
+   "previous": "$79.19 (Dec 14, 2026)",
    "tag": "secondary",
    "manual": false,
-   "latest_date": "2026-12-08",
+   "latest_date": "2026-12-15",
    "raw": {
-    "v": 84.21
+    "v": 77.73
    },
    "estimate": false,
    "note": "EIA via FRED"
@@ -906,13 +906,17 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
-   "items": []
+   "headline": "The BoJ published the Tankan survey and Flow of Funds accounts ahead of the December 17–18 meeting.",
+   "items": [
+    "<strong>Tankan survey</strong> for Q4 2026 showed large manufacturers at 27 and large non-manufacturers at 36, indicating solid business sentiment.",
+    "<strong>Corporate Goods Price Index</strong> rose +7.7% vs a year ago in November (+0.6% in the month), maintaining pipeline inflation pressure.",
+    "<strong>Import prices</strong> rose +28.0% vs a year ago in November (+2.7% in the month) as the yen traded near ¥161.95 per dollar."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
    "headline": "HOLD",
-   "sub": "<strong>Keep the interest rate where it is, at 1.25%.</strong> The BoJ is maintaining its pause as it reviews incoming inflation and growth data ahead of the December 17–18 meeting.",
+   "sub": "<strong>Keep the interest rate where it is, at 1.25%.</strong> The BoJ is maintaining its pause as it evaluates incoming economic and price data for the December 17–18 meeting.",
    "probabilities": {
     "hold": 60,
     "raise": 37,
@@ -936,7 +940,7 @@
    },
    {
     "title": "Right now, the price picture is mixed",
-    "html": "On the surface, prices are close to the target. In October, consumer prices without fresh food (the BoJ's main measure, often called “core CPI”) were up <strong>2.2%</strong> on a year earlier, right around the 2% goal (<a href=\"https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html\" target=\"_blank\" rel=\"noopener noreferrer\">Statistics Bureau</a>). In simple terms: a basket of everyday things that cost ¥10,000 a year ago now costs about <strong>¥10,220</strong>.\n\nUnderneath, pressure remains visible. A Middle East conflict pushed oil prices up this year, and the yen is weak, at about <strong>¥161.50 per US dollar</strong>. Together these make imports expensive: prices Japanese companies pay for imports were up <strong>28.0%</strong> in yen terms in November, and prices companies charge each other were up <strong>7.7%</strong> (BoJ). Household energy bills look stable partly because the government is helping with subsidies (<a href=\"https://www.boj.or.jp/en/mopo/outlook/gor2610a.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Outlook Report</a>).\n\nTokyo figures for November showed core prices without fresh food at <strong>2.9%</strong> (<a href=\"https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Statistics Bureau</a>), showing inflation remains firm in the capital."
+    "html": "On the surface, prices are close to the target. In October, consumer prices without fresh food (the BoJ's main measure, often called “core CPI”) were up <strong>2.2%</strong> on a year earlier, right around the 2% goal (<a href=\"https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html\" target=\"_blank\" rel=\"noopener noreferrer\">Statistics Bureau</a>). In simple terms: a basket of everyday things that cost ¥10,000 a year ago now costs about <strong>¥10,220</strong>.\n\nUnderneath, pressure remains visible. A Middle East conflict pushed oil prices up this year, and the yen is weak, at about <strong>¥161.95 per US dollar</strong>. Together these make imports expensive: prices Japanese companies pay for imports were up <strong>28.0%</strong> in yen terms in November, and prices companies charge each other were up <strong>7.7%</strong> (BoJ). Household energy bills look stable partly because the government is helping with subsidies (<a href=\"https://www.boj.or.jp/en/mopo/outlook/gor2610a.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Outlook Report</a>).\n\nTokyo figures for November showed core prices without fresh food at <strong>2.9%</strong> (<a href=\"https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Statistics Bureau</a>), showing inflation remains firm in the capital."
    },
    {
     "title": "So the BoJ has been pressing the brake, step by step",
@@ -944,35 +948,35 @@
    },
    {
     "title": "Reasons the BoJ might wait",
-    "html": "<ul><li><strong>It just held.</strong> The BoJ kept rates steady at 1.25% at its late October meeting.</li><li><strong>Consumer prices are near 2%.</strong> National core CPI is 2.2% in October, moving right around the target.</li><li><strong>The economy is growing only slowly.</strong> Household spending and business investment have been subdued.</li><li><strong>The market already pressed the brake.</strong> The 10-year government bond rate has risen to about 2.59%, so home loans and company borrowing have already become more expensive.</li></ul>"
+    "html": "<ul><li><strong>It just held.</strong> The BoJ kept rates steady at 1.25% at its late October meeting.</li><li><strong>Consumer prices are near 2%.</strong> National core CPI is 2.2% in October, moving right around the target.</li><li><strong>The economy is growing only slowly.</strong> Household spending and business investment have been subdued.</li><li><strong>The market already pressed the brake.</strong> The 10-year government bond rate has risen to about 2.62%, so home loans and company borrowing have already become more expensive.</li></ul>"
    },
    {
     "title": "Reasons the BoJ might raise soon",
-    "html": "<ul><li><strong>Price pressure in the pipeline.</strong> Import prices up 28.0% and business prices up 7.7% usually reach shop shelves later.</li><li><strong>The weak yen.</strong> At about ¥161.50 per dollar, the yen makes imported food and fuel dearer. The BoJ says it does not target the yen, but it does say exchange rates affect prices.</li><li><strong>The BoJ expects inflation to stay up.</strong> The October Outlook Report points to sustained price trends around or above 2%.</li></ul>"
+    "html": "<ul><li><strong>Price pressure in the pipeline.</strong> Import prices up 28.0% and business prices up 7.7% usually reach shop shelves later.</li><li><strong>The weak yen.</strong> At about ¥161.95 per dollar, the yen makes imported food and fuel dearer. The BoJ says it does not target the yen, but it does say exchange rates affect prices.</li><li><strong>The BoJ expects inflation to stay up.</strong> The October Outlook Report points to sustained price trends around or above 2%.</li></ul>"
    },
    {
     "title": "Weighing both sides",
     "scale": {
-     "left_title": "Pulls toward Raise",
+     "left_title": "Pulls toward Raise now",
      "left": [
       "Import prices +28.0%, business prices +7.7%",
       "Tokyo core CPI rose to 2.9%",
-      "Yen near ¥161.50 per dollar",
+      "Yen near ¥161.95 per dollar",
       "Oil still very high"
      ],
-     "right_title": "Pulls toward Hold",
+     "right_title": "Pulls toward Hold now",
      "right": [
       "Rate held in October",
       "National core CPI near target at 2.2%",
       "Weak spending and investment",
-      "Bond rates near 2.59%"
+      "Bond rates near 2.62%"
      ]
     },
     "html": "Both sides have real arguments. What keeps us leaning toward Hold for now is that the BoJ paused at its October meeting and wants to evaluate incoming data before taking the next step. However, rising pipeline pressures and higher bond yields mean the argument for another rate rise is active. That is why we say about <strong>60% Hold</strong> and <strong>37% Raise</strong>, with a small <strong>3%</strong> chance of a cut."
    },
    {
     "title": "The things to watch: upcoming reports and the yen",
-    "html": "Over the coming weeks, key reports include the <strong>GDP second estimate</strong> release and <strong>National CPI for November</strong>. Outside the data, a sharp fall in market exchange rates or a new spike in oil would also raise the chance of a rate rise."
+    "html": "Over the coming weeks, key reports include the <strong>National CPI for November</strong> and the <strong>Minutes of the October meeting</strong>. Outside the data, a sharp fall in market exchange rates or a new spike in oil would also raise the chance of a rate rise."
    }
   ],
   "timeline": [
@@ -1180,9 +1184,9 @@
    },
    "other_title": "Other things that could move our view",
    "other": [
-    "<strong>Oil and the Middle East.</strong> Brent oil remains elevated around $101.36 a barrel. A new jump would raise the chance of a rate rise.",
-    "<strong>The yen.</strong> The yen is around ¥161.50 per dollar. A slide well past ¥160 would add import price pressure.",
-    "<strong>Long-term bond rates.</strong> The 10-year rate is about 2.59%. A sharp further rise would tighten financial conditions on its own."
+    "<strong>Oil and the Middle East.</strong> Brent oil remains elevated around $83.33 a barrel. A new jump would raise the chance of a rate rise.",
+    "<strong>The yen.</strong> The yen is around ¥161.95 per dollar. A slide well past ¥160 would add import price pressure.",
+    "<strong>Long-term bond rates.</strong> The 10-year rate is about 2.62%. A sharp further rise would tighten financial conditions on its own."
    ]
   },
   "report_card": [
@@ -1218,7 +1222,7 @@
     "grade": "amber",
     "one": "Long-term borrowing costs are high and the yen is weak.",
     "look": "Government bond yields, yen exchange rate, and financial conditions.",
-    "why": "The 10-year yield is near 2.59% and the yen trades near ¥161.50 per dollar.",
+    "why": "The 10-year yield is near 2.62% and the yen trades near ¥161.95 per dollar.",
     "change": "A disorderly jump in bond rates or sharp yen weakness -> red.",
     "matters": "High bond rates argue for patience; a weak yen argues for vigilance."
    }
@@ -1396,19 +1400,19 @@
     "now_label": "Elevated",
     "now_tone": "mixed",
     "what": "yield on 2-year government bonds.",
-    "why": "at 1.79% on December 14."
+    "why": "at 1.82% on December 15."
    },
    "10_year_government_bond_rate": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "yield on 10-year government bonds.",
-    "why": "at 2.59% on December 14."
+    "why": "at 2.62% on December 15."
    },
    "30_year_government_bond_rate": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "yield on 30-year government bonds.",
-    "why": "at 3.88% on December 14."
+    "why": "at 3.88% on December 15."
    },
    "10_year_rate_monthly_average": {
     "now_label": "Elevated",
@@ -1420,7 +1424,7 @@
     "now_label": "Weak yen",
     "now_tone": "bad",
     "what": "yen exchange rate against the dollar.",
-    "why": "at ¥161.50 on December 11."
+    "why": "at ¥161.95 on December 15."
    },
    "exchange_rate_assumed_by_big_exporters": {
     "now_label": "Below market",
@@ -1432,13 +1436,13 @@
     "now_label": "High",
     "now_tone": "bad",
     "what": "global benchmark crude oil price.",
-    "why": "$101.36 a barrel on December 8."
+    "why": "$83.33 a barrel on December 15."
    },
    "wti_crude_oil_us": {
     "now_label": "High",
     "now_tone": "mixed",
     "what": "US benchmark oil price.",
-    "why": "$84.21 a barrel on December 8."
+    "why": "$77.73 a barrel on December 15."
    },
    "import_prices_foreign_currency_terms": {
     "now_label": "Rising",
@@ -1466,6 +1470,23 @@
    }
   },
   "said": [
+   {
+    "n": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
+    "v": "Flow of Funds released for Q3 2026",
+    "p": "Q3 2026 release",
+    "r": "2026-12-16",
+    "pv": "Tankan (Dec.): Comprehensive Data Set",
+    "s": "BoJ",
+    "u": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
+    "now": [
+     "now-info",
+     "Flow of funds published"
+    ],
+    "w": [
+     "What it said: Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures) detailing financial assets and liabilities across sectors.",
+     "Why it matters: provides comprehensive data on household, corporate, and government financial positions for monetary policy assessment."
+    ]
+   },
    {
     "n": "Tankan (Dec.): Comprehensive Data Set",
     "v": "Tankan survey released for December",
@@ -1566,23 +1587,6 @@
     "w": [
      "What it said: official monthly statistics detailing money stock growth (M2 and M3) in November.",
      "Why it matters: provides insight into liquidity and broad money supply trends across the economy."
-    ]
-   },
-   {
-    "n": "Principal Figures of Financial Institutions (Nov.)",
-    "v": "Principal Figures of Financial Institutions released for November",
-    "p": "November data release",
-    "r": "2026-12-07",
-    "pv": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-    "s": "BoJ",
-    "u": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
-    "now": [
-     "now-info",
-     "Financial figures published"
-    ],
-    "w": [
-     "What it said: official banking statistics detailing deposits, loans, and financial institution accounts in November.",
-     "Why it matters: provides insight into liquidity and credit growth across commercial banks."
     ]
    }
   ],
@@ -1855,6 +1859,31 @@
   "It does not seem to be accelerating at a speed that could lead the Bank to fall behind the curve"
  ],
  "changelog": [
+  {
+   "date": "2026-12-16",
+   "date_label": "Dec 16, 2026",
+   "since": "2026-12-16",
+   "since_label": "Dec 16, 2026",
+   "summary": {
+    "headline": "The BoJ published the Tankan survey and Flow of Funds accounts ahead of the December 17–18 meeting.",
+    "items": [
+     "<strong>Tankan survey</strong> for Q4 2026 showed large manufacturers at 27 and large non-manufacturers at 36, indicating solid business sentiment.",
+     "<strong>Corporate Goods Price Index</strong> rose +7.7% vs a year ago in November (+0.6% in the month), maintaining pipeline inflation pressure.",
+     "<strong>Import prices</strong> rose +28.0% vs a year ago in November (+2.7% in the month) as the yen traded near ¥161.95 per dollar."
+    ]
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
+     "date": "2026-12-16",
+     "url": "http://www.boj.or.jp/en/statistics/sj/sj.htm"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-15",
    "date_label": "Dec 15, 2026",
@@ -3326,6 +3355,11 @@
   "ai_errors": [],
   "sources_read": [
    {
+    "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
+    "date": "2026-12-16",
+    "url": "http://www.boj.or.jp/en/statistics/sj/sj.htm"
+   },
+   {
     "title": "BOJ Current Account Balances by Sector (Nov.)",
     "date": "2026-12-16",
     "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx"
@@ -3349,17 +3383,12 @@
     "title": "Tankan (Dec.): Summary and Outline",
     "date": "2026-12-13",
     "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm"
-   },
-   {
-    "title": "Semiannual Report on Currency and Monetary Control (Summary)",
-    "date": "2026-12-11",
-    "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm"
    }
   ],
   "coverage": {
    "automatic": 27,
    "manual": 13
   },
-  "ai_ran": false
+  "ai_ran": true
  }
 }
