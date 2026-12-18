@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "uk",
- "asof_date": "2026-12-17",
- "asof_label": "Dec 17, 2026",
- "generated_at": "2026-12-17T22:13:58.161Z",
- "data_updated_at": "2026-12-17T22:13:58.161Z",
- "narrative_updated_at": "2026-12-17T22:13:58.161Z",
+ "asof_date": "2026-12-18",
+ "asof_label": "Dec 18, 2026",
+ "generated_at": "2026-12-18T22:12:39.504Z",
+ "data_updated_at": "2026-12-18T22:12:39.504Z",
+ "narrative_updated_at": "2026-12-18T22:12:39.504Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -23,30 +23,30 @@
  },
  "meeting": {
   "next": {
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "label": "Thursday, December 17, 2026",
-   "decision_label": "Thursday, Dec 17, 12:00 p.m. (noon) UK time (GMT)",
-   "time_label": "12:00 p.m. (noon) UK time (GMT)"
-  },
-  "after": {
    "start": "2027-02-03",
    "end": "2027-02-04",
    "label": "Thursday, February 4, 2027, together with a new Monetary Policy Report",
    "decision_label": "Thursday, Feb 4, 2027 (time not yet published on the BoE page)",
    "time_label": ""
   },
+  "after": {
+   "start": "2027-03-17",
+   "end": "2027-03-18",
+   "label": "Thursday, March 18, 2027",
+   "decision_label": "Thursday, Mar 18, 2027 (time not yet published on the BoE page)",
+   "time_label": ""
+  },
   "calendar_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
   "calendar_label": "Official BoE announcement dates",
   "who": "The Bank of England (“the BoE”), the UK’s central bank. Its interest rate is set by the <strong>Monetary Policy Committee (MPC)</strong>: nine people, led by Governor Andrew Bailey. Five work at the Bank and four are “external” experts from outside. Each member votes, and the Bank publishes every vote by name, so we can see exactly who wanted what.",
-  "days_to_decision": 0
+  "days_to_decision": 48
  },
  "kpis": [
   {
    "label": "Bank of England rate",
    "value": "4.00%",
    "note": "",
-   "period": "Dec 16, 2026",
+   "period": "Dec 17, 2026",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year gilt rate",
-   "value": "4.94%",
+   "value": "4.93%",
    "note": "",
-   "period": "Dec 15, 2026",
+   "period": "Dec 16, 2026",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y"
   }
@@ -510,15 +510,15 @@
    "name": "Retail sales volumes",
    "source": "Office for National Statistics",
    "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/august2026",
-   "value": "2.3%",
-   "period": "Oct 2026",
-   "released": "Nov 20, 2026",
-   "previous": "0.4% (Sep 2026)",
+   "value": "2.7%",
+   "period": "Nov 2026",
+   "released": "Dec 18, 2026",
+   "previous": "1.9% (Oct 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-10-01",
+   "latest_date": "2026-11-01",
    "raw": {
-    "v": 2.3
+    "v": 2.7
    },
    "estimate": false,
    "note": "Annual change in volume; month-on-month in ONS bulletin (series J5EC)"
@@ -601,12 +601,12 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
    "value": "4.00%",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 17, 2026",
-   "previous": "4.00% (Dec 15, 2026)",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 18, 2026",
+   "previous": "4.00% (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
     "v": 4
    },
@@ -618,15 +618,15 @@
    "name": "SONIA (overnight rate between banks)",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "3.985%",
-   "period": "Dec 15, 2026",
-   "released": "Detected Dec 17, 2026",
-   "previous": "3.986% (Dec 14, 2026)",
+   "value": "3.987%",
+   "period": "Dec 16, 2026",
+   "released": "Detected Dec 18, 2026",
+   "previous": "3.985% (Dec 15, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-15",
+   "latest_date": "2026-12-16",
    "raw": {
-    "v": 3.9852
+    "v": 3.9867
    },
    "estimate": false
   },
@@ -636,15 +636,15 @@
    "name": "10-year gilt yield",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "4.94%",
-   "period": "Dec 15, 2026",
-   "released": "Detected Dec 17, 2026",
-   "previous": "4.98% (Dec 14, 2026)",
+   "value": "4.93%",
+   "period": "Dec 16, 2026",
+   "released": "Detected Dec 18, 2026",
+   "previous": "4.94% (Dec 15, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-15",
+   "latest_date": "2026-12-16",
    "raw": {
-    "v": 4.9374
+    "v": 4.9287
    },
    "estimate": false
   },
@@ -654,15 +654,15 @@
    "name": "5-year gilt yield",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "4.60%",
-   "period": "Dec 15, 2026",
-   "released": "Detected Dec 17, 2026",
-   "previous": "4.66% (Dec 14, 2026)",
+   "value": "4.57%",
+   "period": "Dec 16, 2026",
+   "released": "Detected Dec 18, 2026",
+   "previous": "4.60% (Dec 15, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-15",
+   "latest_date": "2026-12-16",
    "raw": {
-    "v": 4.6047
+    "v": 4.5737
    },
    "estimate": false
   },
@@ -685,15 +685,15 @@
    "name": "Pound vs U.S. dollar",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "US$1.2741",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 17, 2026",
-   "previous": "US$1.2841 (Dec 15, 2026)",
+   "value": "US$1.2749",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 18, 2026",
+   "previous": "US$1.2741 (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
-    "v": 1.2741
+    "v": 1.2749
    },
    "estimate": false
   },
@@ -703,15 +703,15 @@
    "name": "Pound vs euro / trade-weighted index",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "€1.1925",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 17, 2026",
-   "previous": "€1.1947 (Dec 15, 2026)",
+   "value": "€1.1916",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 18, 2026",
+   "previous": "€1.1925 (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
-    "v": 1.1925
+    "v": 1.1916
    },
    "estimate": false
   },
@@ -797,12 +797,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 17, 2026",
-   "released": "Detected Dec 17, 2026",
-   "previous": "2.50% (Dec 16, 2026)",
+   "period": "Dec 18, 2026",
+   "released": "Detected Dec 18, 2026",
+   "previous": "2.50% (Dec 17, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-18",
    "raw": {
     "v": 2.5
    },
@@ -812,12 +812,11 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "The Bank of England held Bank Rate at 4.00% on December 17, 2026, by a 5-4 vote.",
+   "headline": "Catherine Mann published a speech detailing her 50 basis point dissent in November, while UK retail sales volumes rose to 2.7% in November.",
    "items": [
-    "<strong>Bank Rate</strong> was maintained at <strong>4.00%</strong> following the December 16–17 meeting (<a href=\"https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026\" target=\"_blank\" rel=\"noopener noreferrer\">BoE</a>).",
-    "The vote was a narrow <strong>5-4 split</strong>, with four members voting to raise Bank Rate by 0.25 percentage points to 4.25% (<a href=\"https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026\" target=\"_blank\" rel=\"noopener noreferrer\">BoE</a>).",
-    "<strong>November CPI inflation</strong> remained steady at <strong>3.6%</strong>, and services inflation held at <strong>3.7%</strong> (<a href=\"https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026\" target=\"_blank\" rel=\"noopener noreferrer\">ONS</a>).",
-    "Our verdict has been updated to reflect the next meeting on <strong>February 4, 2027</strong>, with a hold remaining most likely."
+    "<strong>Retail sales volumes</strong> rose by <strong>2.7%</strong> in the year to November (<a href=\"https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026\" target=\"_blank\" rel=\"noopener noreferrer\">ONS</a>), up from 1.9% in October.",
+    "<strong>Catherine L. Mann</strong> published a speech (<a href=\"https://www.bankofengland.co.uk/speech/2026/december/five-reasons-for-50-speech-by-catherine-l-mann\" target=\"_blank\" rel=\"noopener noreferrer\">BoE</a>) outlining five core research areas behind her decision to dissent in favor of a 50 basis point rate increase in November.",
+    "<strong>Bank Rate</strong> remains at <strong>4.00%</strong> following the December 16–17 hold decision (<a href=\"https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026\" target=\"_blank\" rel=\"noopener noreferrer\">BoE</a>)."
    ]
   },
   "verdict": {
@@ -1101,14 +1100,14 @@
    "intro": "The BoE can only react to information it has <strong>already seen</strong>. A report released <strong>before February 4</strong> can change the February decision. A report released <strong>after</strong> it can only shape what happens later in the year.",
    "reports": {
     "retail_sales_2": {
-     "why": "October retail sales showed a 2.3% bounce, demonstrating consumer resilience heading into winter.",
+     "why": "November retail sales rose to 2.7%, demonstrating consumer resilience heading into winter.",
      "trigger": "Stronger consumer spending keeps baseline demand firm."
     }
    },
    "other_title": "Other things that could move our view",
    "other": [
     "<strong>Oil, gas and energy prices.</strong> Brent crude at $83.33 a barrel continues to shape inflation expectations.",
-    "<strong>Gilt rates and the pound.</strong> 10-year gilt yields at 4.94% reflect tight financial conditions.",
+    "<strong>Gilt rates and the pound.</strong> 10-year gilt yields at 4.93% reflect tight financial conditions.",
     "<strong>Final words from MPC members.</strong> Speeches before February 4 provide policy hints."
    ]
   },
@@ -1136,7 +1135,7 @@
    {
     "area": "Growth",
     "grade": "amber",
-    "one": "Economic momentum has slowed, with monthly GDP flat at +0.0% in October despite a 2.3% retail sales rise.",
+    "one": "Economic momentum has slowed, with monthly GDP flat at +0.0% in October despite a 2.7% retail sales rise in November.",
     "look": "GDP growth, monthly GDP, retail sales, and household saving.",
     "why": "Monthly GDP growth was flat at +0.0% in October, showing economic activity moderating after prior gains.",
     "change": "Weak GDP figures and falling retail sales → red.",
@@ -1146,9 +1145,9 @@
    {
     "area": "Money markets",
     "grade": "red",
-    "one": "Government borrowing costs remain elevated with 10-year gilt yields at 4.94%.",
+    "one": "Government borrowing costs remain elevated with 10-year gilt yields at 4.93%.",
     "look": "Gilt yields, SONIA, sterling exchange rates, and lending conditions.",
-    "why": "10-year gilt yields at 4.94% and 5-year yields at 4.60% keep borrowing conditions tight.",
+    "why": "10-year gilt yields at 4.93% and 5-year yields at 4.57% keep borrowing conditions tight.",
     "change": "Gilt yields settling back toward 4% → yellow.",
     "matters": "Higher market rates slow the economy, doing some of the BoE's tightening work.",
     "change_label": "What would change it"
@@ -1279,7 +1278,7 @@
     "now_label": "Strong bounce",
     "now_tone": "good",
     "what": "retail purchasing volumes adjusted for inflation.",
-    "why": "rose 2.3% in October, showing solid consumer momentum."
+    "why": "rose 2.7% in November, showing solid consumer momentum."
    },
    "household_spending_real": {
     "now_label": "Modest",
@@ -1321,19 +1320,19 @@
     "now_label": "On target",
     "now_tone": "good",
     "what": "Sterling Overnight Index Average.",
-    "why": "at 3.985%, reflecting rate conditions."
+    "why": "at 3.987%, reflecting rate conditions."
    },
    "10_year_gilt_yield": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "yield on 10-year UK government bonds.",
-    "why": "at 4.94%, influencing long-term borrowing costs."
+    "why": "at 4.93%, influencing long-term borrowing costs."
    },
    "5_year_gilt_yield": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "yield on 5-year UK government bonds.",
-    "why": "at 4.60%, keeping medium-term fixes elevated."
+    "why": "at 4.57%, keeping medium-term fixes elevated."
    },
    "market_path_for_bank_rate": {
     "now_label": "Rises priced in",
@@ -1345,13 +1344,13 @@
     "now_label": "Stable",
     "now_tone": "mixed",
     "what": "exchange rate between sterling and the U.S. dollar.",
-    "why": "stands at US$1.2741."
+    "why": "stands at US$1.2749."
    },
    "pound_vs_euro_trade_weighted_index": {
     "now_label": "Stable",
     "now_tone": "mixed",
     "what": "exchange rate between sterling and the euro.",
-    "why": "stands at €1.1925."
+    "why": "stands at €1.1916."
    },
    "boe_government_bond_holdings_qt": {
     "now_label": "Ongoing",
@@ -1391,6 +1390,23 @@
    }
   },
   "said": [
+   {
+    "n": "Catherine Mann speech on 50 bps dissent",
+    "v": "Five reasons for 50 − speech by Catherine L. Mann",
+    "p": "Speech, Dec 18, 2026",
+    "r": "Dec 18, 2026",
+    "pv": "December hold decision",
+    "s": "Bank of England",
+    "u": "https://www.bankofengland.co.uk/speech/2026/december/five-reasons-for-50-speech-by-catherine-l-mann",
+    "now": [
+     "now-bad",
+     "Hawk speech"
+    ],
+    "w": [
+     "What it said: At the November meeting, I voted for a 50 basis point increase, while the MPC majority voted for a 25 basis point increase in Bank Rate.",
+     "Why it matters: provides insight into the rigorous internal debate and hawkish dissent supporting tighter monetary policy."
+    ]
+   },
    {
     "n": "December decision and vote",
     "v": "Maintained Bank Rate at 4.00%, 5 votes to 4",
@@ -1514,7 +1530,7 @@
   "gaps": [
    "<strong>Market odds for February.</strong> Official live figures for market-implied rate chances from overnight index swaps were not collected.",
    "<strong>The 2-year gilt rate.</strong> We used the BoE’s 5-year and 10-year yields; a 2-year figure was not collected.",
-   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 17, 2026, fetching official pages directly from the BoE and ONS."
+   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 18, 2026, fetching official pages directly from the BoE and ONS."
   ],
   "group_intros": {
    "prices": "These numbers show how fast prices are rising. The BoE’s target is 2% a year for CPI. With November CPI at 3.6% and the BoE projecting inflation around 4% next year, the BoE watches closely for second-round effects.",
@@ -1644,8 +1660,8 @@
     "Oct"
    ],
    "10-yr": [
-    "4.94%",
-    "Dec 15"
+    "4.93%",
+    "Dec 16"
    ]
   },
   "rate_label": "Current Bank Rate",
@@ -1759,6 +1775,56 @@
   "the case for further rate increases is not compelling to me unless energy prices remain high for an extended period"
  ],
  "changelog": [
+  {
+   "date": "2026-12-18",
+   "date_label": "Dec 18, 2026",
+   "since": "2026-12-17",
+   "since_label": "Dec 17, 2026",
+   "summary": {
+    "headline": "Catherine Mann published a speech detailing her 50 basis point dissent in November, while UK retail sales volumes rose to 2.7% in November.",
+    "items": [
+     "<strong>Retail sales volumes</strong> rose by <strong>2.7%</strong> in the year to November (<a href=\"https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026\" target=\"_blank\" rel=\"noopener noreferrer\">ONS</a>), up from 1.9% in October.",
+     "<strong>Catherine L. Mann</strong> published a speech (<a href=\"https://www.bankofengland.co.uk/speech/2026/december/five-reasons-for-50-speech-by-catherine-l-mann\" target=\"_blank\" rel=\"noopener noreferrer\">BoE</a>) outlining five core research areas behind her decision to dissent in favor of a 50 basis point rate increase in November.",
+     "<strong>Bank Rate</strong> remains at <strong>4.00%</strong> following the December 16–17 hold decision (<a href=\"https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026\" target=\"_blank\" rel=\"noopener noreferrer\">BoE</a>)."
+    ]
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
+     "date": "2026-12-18",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market"
+    },
+    {
+     "title": "Five reasons for 50 − speech by Catherine L. Mann",
+     "date": "2026-12-18",
+     "url": "https://www.bankofengland.co.uk/speech/2026/december/five-reasons-for-50-speech-by-catherine-l-mann"
+    },
+    {
+     "title": "Sector-specific household inflation uncertainty and monetary policy",
+     "date": "2026-12-18",
+     "url": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy"
+    },
+    {
+     "title": "Unpacking firm wage-setting using open-text data",
+     "date": "2026-12-18",
+     "url": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data"
+    },
+    {
+     "title": "Drivers of credit risk of leveraged corporates",
+     "date": "2026-12-18",
+     "url": "https://www.bankofengland.co.uk/working-paper/2026/drivers-of-credit-risk-of-leveraged-corporates"
+    },
+    {
+     "title": "Market Participants Survey results - December 2026",
+     "date": "2026-12-18",
+     "url": "https://www.bankofengland.co.uk/markets/market-intelligence/survey-results/2026/market-participants-survey-results-december-2026"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-17",
    "date_label": "Dec 17, 2026",
@@ -3189,27 +3255,6 @@
     "to_text": "HOLD (hold 55% / raise 40% / cut 5%)"
    },
    "ai_written": true
-  },
-  {
-   "date": "2026-11-03",
-   "date_label": "Nov 3, 2026",
-   "since": "2026-11-02",
-   "since_label": "Nov 2, 2026",
-   "summary": {
-    "headline": "No important new macroeconomic data since the last update.",
-    "items": []
-   },
-   "data": [],
-   "market": [],
-   "fed": [
-    {
-     "title": "Regulators explore credit union reforms to support growth, innovation and better outcomes for members",
-     "date": "2026-11-03",
-     "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-explore-credit-union-reforms-to-support-growth-innovation-and-better-outcomes-for-members"
-    }
-   ],
-   "verdict": null,
-   "ai_written": true
   }
  ],
  "qa": {
@@ -3217,9 +3262,19 @@
   "ai_errors": [],
   "sources_read": [
    {
+    "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
+    "date": "2026-12-18",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market"
+   },
+   {
     "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
     "date": "2026-12-17",
     "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026"
+   },
+   {
+    "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+    "date": "2026-12-17",
+    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
    },
    {
     "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
@@ -3232,19 +3287,14 @@
     "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028"
    },
    {
-    "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-    "date": "2026-12-17",
-    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
-   },
-   {
     "title": "Index-linked Treasury Stock",
     "date": "2026-12-16",
     "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026"
    },
    {
-    "title": "Announcement of the publication of the Governor's interview transcript",
-    "date": "2026-12-16",
-    "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview"
+    "title": "Five reasons for 50 − speech by Catherine L. Mann",
+    "date": "2026-12-18",
+    "url": "https://www.bankofengland.co.uk/speech/2026/december/five-reasons-for-50-speech-by-catherine-l-mann"
    },
    {
     "title": "Payments: building connections − speech by Victoria Cleland",
@@ -3272,9 +3322,24 @@
     "url": "https://www.bankofengland.co.uk/speech/2026/november/andrew-bailey-speech-at-the-annual-institute-of-economic-development-conference-london"
    },
    {
-    "title": "Transparency and predictability: a foundation for future resilience − speech by Katharine Braddick",
-    "date": "2026-11-18",
-    "url": "https://www.bankofengland.co.uk/speech/2026/november/katharine-braddick-speech-at-the-uk-finance-annual-dinner"
+    "title": "Sector-specific household inflation uncertainty and monetary policy",
+    "date": "2026-12-18",
+    "url": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy"
+   },
+   {
+    "title": "Unpacking firm wage-setting using open-text data",
+    "date": "2026-12-18",
+    "url": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data"
+   },
+   {
+    "title": "Drivers of credit risk of leveraged corporates",
+    "date": "2026-12-18",
+    "url": "https://www.bankofengland.co.uk/working-paper/2026/drivers-of-credit-risk-of-leveraged-corporates"
+   },
+   {
+    "title": "Market Participants Survey results - December 2026",
+    "date": "2026-12-18",
+    "url": "https://www.bankofengland.co.uk/markets/market-intelligence/survey-results/2026/market-participants-survey-results-december-2026"
    },
    {
     "title": "Bank of England Weekly Report 16 December 2026",
@@ -3285,26 +3350,6 @@
     "title": "The Bank of England’s response to the Independent Evaluation Office’s evaluation of the Bank’s approach to FMIs",
     "date": "2026-12-15",
     "url": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis/boes-response-to-the-ieos-evaluation-of-the-banks-approach-to-fmis"
-   },
-   {
-    "title": "Evaluation of the Bank’s approach to supervising Financial Market Infrastructure",
-    "date": "2026-12-15",
-    "url": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis"
-   },
-   {
-    "title": "Final sterling-denominated systemic stablecoins policy statement and Code of Practice",
-    "date": "2026-12-15",
-    "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice"
-   },
-   {
-    "title": "Global determinacy according to HANK",
-    "date": "2026-12-11",
-    "url": "https://www.bankofengland.co.uk/working-paper/2026/global-determinacy-according-to-hank"
-   },
-   {
-    "title": "Credit constraints on firms matter for the transmission of household credit shocks",
-    "date": "2026-12-11",
-    "url": "https://www.bankofengland.co.uk/working-paper/2026/credit-constraints-on-firms-matter-for-the-transmission-of-household-credit-shocks"
    }
   ],
   "coverage": {

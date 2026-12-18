@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "switzerland",
- "asof_date": "2026-12-17",
- "asof_label": "Dec 17, 2026",
- "generated_at": "2026-12-17T22:13:13.234Z",
- "data_updated_at": "2026-12-17T22:13:13.234Z",
+ "asof_date": "2026-12-18",
+ "asof_label": "Dec 18, 2026",
+ "generated_at": "2026-12-18T22:12:06.190Z",
+ "data_updated_at": "2026-12-18T22:12:06.190Z",
  "narrative_updated_at": "2026-12-17T22:13:13.234Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
   "calendar_label": "Official SNB time schedule",
   "who": "The Swiss National Bank (“the SNB”), Switzerland’s central bank. Decisions are taken by its <strong>Governing Board</strong>, just three people: Chairman Martin Schlegel, Vice Chairman Antoine Martin and Petra Tschudin. They decide together and publish no vote count.",
-  "days_to_decision": 91
+  "days_to_decision": 90
  },
  "kpis": [
   {
    "label": "SNB policy rate",
    "value": "0.00%",
    "note": "",
-   "period": "Dec 17, 2026",
+   "period": "Dec 18, 2026",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "0.510%",
+   "value": "0.525%",
    "note": "",
-   "period": "Dec 17, 2026",
+   "period": "Dec 18, 2026",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates"
   }
@@ -491,12 +491,12 @@
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
    "value": "0.00%",
-   "period": "Dec 17, 2026",
-   "released": "Detected Dec 17, 2026",
-   "previous": "0.00% (Dec 16, 2026)",
+   "period": "Dec 18, 2026",
+   "released": "Detected Dec 18, 2026",
+   "previous": "0.00% (Dec 17, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-18",
    "raw": {
     "v": 0
    },
@@ -527,12 +527,12 @@
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
    "value": "-0.04%",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 17, 2026",
-   "previous": "-0.04% (Dec 15, 2026)",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 18, 2026",
+   "previous": "-0.04% (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
     "v": -0.04
    },
@@ -544,15 +544,15 @@
    "name": "10-year Confederation bond yield",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "0.510%",
-   "period": "Dec 17, 2026",
-   "released": "Detected Dec 17, 2026",
-   "previous": "0.448% (Dec 16, 2026)",
+   "value": "0.525%",
+   "period": "Dec 18, 2026",
+   "released": "Detected Dec 18, 2026",
+   "previous": "0.510% (Dec 17, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-18",
    "raw": {
-    "v": 0.51
+    "v": 0.525
    },
    "estimate": false
   },
@@ -562,15 +562,15 @@
    "name": "2-year Confederation bond yield",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/switzerland/2-year-note-yield",
-   "value": "0.24%",
-   "period": "Dec 17, 2026",
-   "released": "Detected Dec 17, 2026",
-   "previous": "0.15% (Dec 16, 2026)",
+   "value": "0.23%",
+   "period": "Dec 18, 2026",
+   "released": "Detected Dec 18, 2026",
+   "previous": "0.23% (Dec 17, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-18",
    "raw": {
-    "v": 0.239
+    "v": 0.227
    },
    "estimate": false
   },
@@ -580,15 +580,15 @@
    "name": "Euro in francs",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "CHF 0.9306",
-   "period": "Dec 17, 2026",
-   "released": "Detected Dec 17, 2026",
-   "previous": "CHF 0.9338 (Dec 16, 2026)",
+   "value": "CHF 0.9298",
+   "period": "Dec 18, 2026",
+   "released": "Detected Dec 18, 2026",
+   "previous": "CHF 0.9306 (Dec 17, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-18",
    "raw": {
-    "v": 0.9306
+    "v": 0.9298
    },
    "estimate": false
   },
@@ -598,15 +598,15 @@
    "name": "U.S. dollar in francs",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "CHF 0.8697",
-   "period": "Dec 17, 2026",
-   "released": "Detected Dec 17, 2026",
-   "previous": "CHF 0.8710 (Dec 16, 2026)",
+   "value": "CHF 0.8669",
+   "period": "Dec 18, 2026",
+   "released": "Detected Dec 18, 2026",
+   "previous": "CHF 0.8697 (Dec 17, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-18",
    "raw": {
-    "v": 0.8697
+    "v": 0.8669
    },
    "estimate": false
   },
@@ -682,12 +682,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 17, 2026",
-   "released": "Detected Dec 17, 2026",
-   "previous": "2.50% (Dec 16, 2026)",
+   "period": "Dec 18, 2026",
+   "released": "Detected Dec 18, 2026",
+   "previous": "2.50% (Dec 17, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-18",
    "raw": {
     "v": 2.5
    },
@@ -723,10 +723,8 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Bond yields edged higher as markets adjusted to year-end positioning.",
-   "items": [
-    "<strong>10-year Confederation bond yield</strong> rose from 0.448% to 0.510% (December 17), and the <strong>2-year bond yield</strong> increased from 0.15% to 0.24%. <em>Why it matters:</em> Reflects slight adjustments in government borrowing costs at the end of the year."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -1497,8 +1495,8 @@
     "Sep"
    ],
    "10-yr": [
-    "0.510%",
-    "Dec 17"
+    "0.525%",
+    "Dec 18"
    ]
   },
   "rate_label": "Current SNB policy rate",
@@ -2172,6 +2170,6 @@
    "automatic": 10,
    "manual": 28
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }
