@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "germany",
- "asof_date": "2026-12-18",
- "asof_label": "Dec 18, 2026",
- "generated_at": "2026-12-18T22:08:20.407Z",
- "data_updated_at": "2026-12-18T22:08:20.407Z",
- "narrative_updated_at": "2026-12-17T22:10:18.990Z",
- "narrative_stale": true,
+ "asof_date": "2026-12-19",
+ "asof_label": "Dec 19, 2026",
+ "generated_at": "2026-12-19T21:23:25.910Z",
+ "data_updated_at": "2026-12-19T21:23:25.910Z",
+ "narrative_updated_at": "2026-12-19T21:23:25.910Z",
+ "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "germany",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
   "calendar_label": "Official ECB meeting calendar",
   "who": "The European Central Bank (“the ECB”) in Frankfurt, which sets one interest rate for every country that uses the euro, including Germany. Its decision-making group is the Governing Council: the 6 members of the ECB's Executive Board (led by President Christine Lagarde) plus the heads of the 21 national central banks. Germany's voice is Joachim Nagel, President of the Deutsche Bundesbank.",
-  "days_to_decision": 48
+  "days_to_decision": 47
  },
  "kpis": [
   {
    "label": "ECB interest rate",
    "value": "2.50%",
    "note": "Deposit rate",
-   "period": "Dec 18, 2026",
+   "period": "Dec 19, 2026",
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
   },
@@ -557,12 +557,12 @@
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
    "value": "2.50%",
-   "period": "Dec 18, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "2.50% (Dec 17, 2026)",
+   "period": "Dec 19, 2026",
+   "released": "Detected Dec 19, 2026",
+   "previous": "2.50% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-19",
    "raw": {
     "v": 2.5
    },
@@ -575,12 +575,12 @@
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
    "value": "2.65%",
-   "period": "Dec 18, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "2.65% (Dec 17, 2026)",
+   "period": "Dec 19, 2026",
+   "released": "Detected Dec 19, 2026",
+   "previous": "2.65% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-19",
    "raw": {
     "v": 2.65
    },
@@ -710,7 +710,7 @@
    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
    "value": "$77.73 a barrel",
    "period": "Dec 15, 2026",
-   "released": "Dec 16, 2026",
+   "released": "Dec 17, 2026",
    "previous": "$79.19 (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
@@ -728,7 +728,7 @@
    "url": "https://fred.stlouisfed.org/series/PNGASEUUSDM",
    "value": "$28.43 per million BTU",
    "period": "Nov 2026",
-   "released": "Dec 18, 2026",
+   "released": "Dec 17, 2026",
    "previous": "$28.63 (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -768,11 +768,8 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
-   "items": [
-    "New official item: <a href=\"https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)</a> (2026-12-18).",
-    "New official item: <a href=\"https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">ECB wage tracker at 2.7% in 2027</a> (2026-12-18)."
-   ]
+   "headline": "No major policy changes since the December 17 meeting, with rates held at 2.50%.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -809,11 +806,11 @@
    },
    {
     "title": "Reasons the ECB might wait",
-    "html": "<ul><li><strong>The ECB recently paused.</strong> After raising rates in June and September, the Governing Council held steady at the December meeting.</li><li><strong>The market already pressed the brake a little.</strong> The 10-year German government bond rate rose to 3.21%. Chief Economist Philip Lane noted that higher long-term rates slow down the economy and help curb inflation.</li><li><strong>No clear signs yet of prices spreading into wages.</strong> Officials have observed that indirect effects remain contained, with no material signs of a wage-price spiral.</li><li><strong>Germany's economy is fragile.</strong> German employment is lower than a year earlier, and registered unemployment is near 3 million.</li><li><strong>The brake takes time to work.</strong> A rate change takes many months to fully reach the economy.</li></ul>"
+    "html": "<ul><li><strong>The ECB recently paused.</strong> After raising rates in June and September, the Governing Council held steady at the December meeting.</li><li><strong>The market already pressed the brake a little.</strong> The 10-year German government bond rate rose to 3.25%. Higher long-term rates slow down the economy and help curb inflation.</li><li><strong>No clear signs yet of prices spreading into wages.</strong> Officials have observed that indirect effects remain contained, with no material signs of a wage-price spiral.</li><li><strong>Germany's economy is fragile.</strong> German employment is lower than a year earlier, and registered unemployment is near 3 million.</li><li><strong>The brake takes time to work.</strong> A rate change takes many months to fully reach the economy.</li></ul>"
    },
    {
     "title": "Reasons the ECB might raise rates further",
-    "html": "<ul><li><strong>Prices remain above the target.</strong> Euro-area inflation stands at 3.7% in November, above the 2% goal.</li><li><strong>Energy remains elevated.</strong> Brent oil stands at $83.33 a barrel.</li><li><strong>Businesses are passing costs on.</strong> Higher energy costs are increasingly being passed on to sales prices across German industry.</li><li><strong>A weaker euro makes imports dearer.</strong> One euro bought $1.0711. Oil is priced in dollars, so exchange rate movements affect energy costs in Europe.</li><li><strong>Uncertainty persists.</strong> Officials note that geopolitical tensions and energy market risks require continued vigilance.</li></ul>"
+    "html": "<ul><li><strong>Prices remain above the target.</strong> Euro-area inflation stands at 3.7% in November, above the 2% goal.</li><li><strong>Energy remains elevated.</strong> Brent oil stands at $83.33 a barrel.</li><li><strong>Businesses are passing costs on.</strong> Higher energy costs are increasingly being passed on to sales prices across German industry.</li><li><strong>A weaker euro makes imports dearer.</strong> One euro bought $1.0704. Oil is priced in dollars, so exchange rate movements affect energy costs in Europe.</li><li><strong>Uncertainty persists.</strong> Officials note that geopolitical tensions and energy market risks require continued vigilance.</li></ul>"
    },
    {
     "title": "Weighing both sides",
@@ -1043,7 +1040,7 @@
     "meaning": "the ECB keeps its foot where it is on the brake while evaluating incoming data.",
     "for": [
      "<strong>Recent pause.</strong> The ECB held rates steady at the December meeting.",
-     "<strong>The market did some of the work.</strong> The 10-year Bund rate rose to 3.21%, which makes mortgages and business loans dearer anyway.",
+     "<strong>The market did some of the work.</strong> The 10-year Bund rate rose to 3.25%, which makes mortgages and business loans dearer anyway.",
      "<strong>No wage spiral yet.</strong> Officials report no clear signs that energy costs are feeding into wages.",
      "<strong>Germany is fragile.</strong> Employment is falling and unemployment is near 3 million.",
      "<strong>The previous rises need time to work.</strong>"
@@ -1102,7 +1099,7 @@
    "other_title": "Other things that could move our view",
    "other": [
     "<strong>Oil, gas and the Middle East.</strong> Energy is the main driver of today's inflation. A new jump in oil or gas would make a rise more likely; a big drop would make waiting easier.",
-    "<strong>The euro.</strong> The euro trades near $1.0711 per euro. A slide makes imported energy dearer and adds to the case for a rise.",
+    "<strong>The euro.</strong> The euro trades near $1.0704 per euro. A slide makes imported energy dearer and adds to the case for a rise.",
     "<strong>Bond market rates.</strong> One reason for Hold is that German long-term rates already rose. If they fall back sharply, that reason weakens.",
     "<strong>Final words from ECB officials.</strong> ECB policymakers normally stop commenting on policy shortly before each meeting (a “quiet period”).",
     "<strong>A financial shock.</strong> Turmoil in euro-area government bond markets or trouble at a big bank would almost certainly push the ECB to hold."
@@ -1141,7 +1138,7 @@
     "grade": "amber",
     "one": "Borrowing costs are rising and the euro is active, but long-term inflation expectations are calm.",
     "look": "German government bond rates (Bund yields), the euro–dollar exchange rate, and long-term inflation expectations reported by the ECB.",
-    "why": "Worrying: the 10-year Bund rate rose to 3.21% and the 30-year rate is 3.72%, making mortgages dearer. Reassuring: the ECB says most measures of longer-term inflation expectations continue to stand at around 2%.",
+    "why": "Worrying: the 10-year Bund rate rose to 3.25% and the 30-year rate is 3.75%, making mortgages dearer. Reassuring: the ECB says most measures of longer-term inflation expectations continue to stand at around 2%.",
     "change": "Disorderly bond-market moves or a sharp rise in long-term inflation expectations → red. Bond rates and the euro stabilising → green.",
     "matters": "Higher market rates already slow the economy, one reason the ECB may wait. Calm long-term expectations mean the ECB does not need to panic."
    }
@@ -1312,19 +1309,19 @@
    "2_year_german_government_bond_schatz": {
     "now_label": "Pricing in rates",
     "now_tone": "mixed",
-    "what": "the yield on the federal note maturing in September 2028 (2.97%).",
+    "what": "the yield on the federal note maturing in September 2028 (3.03%).",
     "why": "tells us markets price rate expectations."
    },
    "10_year_german_government_bond_bund": {
     "now_label": "Rising",
     "now_tone": "bad",
-    "what": "the yield on the Bund maturing in August 2036 (3.21%).",
+    "what": "the yield on the Bund maturing in August 2036 (3.25%).",
     "why": "German fixed-rate mortgages follow this rate, making borrowing costlier."
    },
    "30_year_german_government_bond": {
     "now_label": "High, steady",
     "now_tone": "info",
-    "what": "the yield on the Bund maturing in 2056 (3.72%).",
+    "what": "the yield on the Bund maturing in 2056 (3.75%).",
     "why": "shows the long-term cost of government borrowing."
    },
    "market_expectations_for_ecb_rates": {
@@ -1342,7 +1339,7 @@
    "euro_vs_u_s_dollar": {
     "now_label": "Weaker euro",
     "now_tone": "bad",
-    "what": "how many U.S. dollars one euro buys ($1.0711 per euro).",
+    "what": "how many U.S. dollars one euro buys ($1.0704 per euro).",
     "why": "oil is priced in dollars; a weaker euro makes energy imports dearer."
    },
    "oil_price_brent_crude_european_benchma": {
@@ -2895,9 +2892,7 @@
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [
-   "Expected ',' or '}' after property value in JSON at position 37731 (line 611 column 3)"
-  ],
+  "ai_errors": [],
   "sources_read": [
    {
     "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",

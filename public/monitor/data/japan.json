@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "japan",
- "asof_date": "2026-12-18",
- "asof_label": "Dec 18, 2026",
- "generated_at": "2026-12-18T22:05:53.254Z",
- "data_updated_at": "2026-12-18T22:05:53.254Z",
+ "asof_date": "2026-12-19",
+ "asof_label": "Dec 19, 2026",
+ "generated_at": "2026-12-19T21:22:21.485Z",
+ "data_updated_at": "2026-12-19T21:22:21.485Z",
  "narrative_updated_at": "2026-12-18T22:05:53.254Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -23,23 +23,23 @@
  },
  "meeting": {
   "next": {
-   "start": "2026-12-17",
-   "end": "2026-12-18",
-   "label": "Thursday–Friday, December 17–18, 2026",
-   "decision_label": "Friday, Dec 18. The BoJ does not fix the time in advance; in 2026 its statements came out between 11:46 a.m. and 12:19 p.m. Japan time (JST).",
-   "time_label": "11:46 a.m. and 12:19 p.m. Japan time (JST)."
-  },
-  "after": {
    "start": "2027-01-21",
    "end": "2027-01-22",
    "label": "Thursday–Friday, January 21–22, 2027 (a meeting that also publishes new forecasts, the “Outlook Report”)",
    "decision_label": "Friday, Jan 22. The BoJ does not fix the time in advance.",
    "time_label": ""
   },
+  "after": {
+   "start": "2027-03-17",
+   "end": "2027-03-18",
+   "label": "Wednesday–Thursday, March 17–18, 2027",
+   "decision_label": "Thursday, Mar 18. The BoJ does not fix the time in advance.",
+   "time_label": ""
+  },
   "calendar_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
   "calendar_label": "Official BoJ meeting schedule",
   "who": "The Bank of Japan (“the BoJ”), Japan's central bank. Its 9-person voting group is called the Policy Board: Governor Ueda Kazuo, two Deputy Governors (Himino Ryozo and Uchida Shinichi) and six other members.",
-  "days_to_decision": 0
+  "days_to_decision": 34
  },
  "kpis": [
   {
@@ -766,7 +766,7 @@
    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
    "value": "$77.73  a barrel",
    "period": "Dec 15, 2026",
-   "released": "Dec 16, 2026",
+   "released": "Dec 17, 2026",
    "previous": "$79.19 (Dec 14, 2026)",
    "tag": "secondary",
    "manual": false,
@@ -844,18 +844,6 @@
  },
  "releases": [
   {
-   "id": "national_cpi_3",
-   "name": "National CPI, November",
-   "publisher": "Statistics Bureau",
-   "date": "2026-12-18",
-   "date_label": "Fri Dec 18",
-   "time": "8:30 a.m. JST",
-   "url": "https://www.stat.go.jp/english/data/cpi/1582.html",
-   "what": "How much the prices households pay changed, across Japan.",
-   "weekly": false,
-   "timing": "day"
-  },
-  {
    "id": "minutes_of_the_october_meeting",
    "name": "Minutes of the October meeting",
    "publisher": "BoJ",
@@ -865,7 +853,7 @@
    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
    "what": "A fuller record of the October debate.",
    "weekly": false,
-   "timing": "after"
+   "timing": "before"
   },
   {
    "id": "tokyo_cpi_3",
@@ -877,7 +865,7 @@
    "url": "https://www.stat.go.jp/english/data/cpi/1582.html",
    "what": "Prices in Tokyo's 23 wards, published early as a preview of the nation.",
    "weekly": false,
-   "timing": "after"
+   "timing": "before"
   },
   {
    "id": "labour_force_survey_3",
@@ -889,7 +877,7 @@
    "url": "https://www.stat.go.jp/english/data/roudou/1543.html",
    "what": "The unemployment rate and how many jobs are on offer per job seeker.",
    "weekly": false,
-   "timing": "after"
+   "timing": "before"
   },
   {
    "id": "summary_of_opinions_2",
@@ -901,19 +889,13 @@
    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
    "what": "Unnamed comments from each Board member at the December meeting.",
    "weekly": false,
-   "timing": "after"
+   "timing": "before"
   }
  ],
  "narrative": {
   "what_changed": {
-   "headline": "The BoJ held its interest rate steady at 1.25% at the December 17–18 meeting, while national core inflation rose to 2.6% in November.",
-   "items": [
-    "<strong>Core CPI (without fresh food)</strong> rose from 2.2% in October to 2.6% in November, staying above the BoJ's 2% target.",
-    "<strong>Consumer Price Index (CPI), all items</strong> increased from 2.3% in October to 2.5% in November.",
-    "<strong>CPI energy</strong> jumped from 2.2% in October to 7.7% in November.",
-    "<strong>BoJ policy rate</strong> was kept at 1.25% following the December 17–18 Monetary Policy Meeting.",
-    "<strong>10-year government bond rate</strong> edged up from 2.61% to 2.70%."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -3413,6 +3395,6 @@
    "automatic": 27,
    "manual": 13
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }

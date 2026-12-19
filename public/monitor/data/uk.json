@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "uk",
- "asof_date": "2026-12-18",
- "asof_label": "Dec 18, 2026",
- "generated_at": "2026-12-18T22:12:39.504Z",
- "data_updated_at": "2026-12-18T22:12:39.504Z",
+ "asof_date": "2026-12-19",
+ "asof_label": "Dec 19, 2026",
+ "generated_at": "2026-12-19T21:26:01.900Z",
+ "data_updated_at": "2026-12-19T21:26:01.900Z",
  "narrative_updated_at": "2026-12-18T22:12:39.504Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
   "calendar_label": "Official BoE announcement dates",
   "who": "The Bank of England (“the BoE”), the UK’s central bank. Its interest rate is set by the <strong>Monetary Policy Committee (MPC)</strong>: nine people, led by Governor Andrew Bailey. Five work at the Bank and four are “external” experts from outside. Each member votes, and the Bank publishes every vote by name, so we can see exactly who wanted what.",
-  "days_to_decision": 48
+  "days_to_decision": 47
  },
  "kpis": [
   {
@@ -797,12 +797,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 18, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "2.50% (Dec 17, 2026)",
+   "period": "Dec 19, 2026",
+   "released": "Detected Dec 19, 2026",
+   "previous": "2.50% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-19",
    "raw": {
     "v": 2.5
    },
@@ -812,12 +812,8 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Catherine Mann published a speech detailing her 50 basis point dissent in November, while UK retail sales volumes rose to 2.7% in November.",
-   "items": [
-    "<strong>Retail sales volumes</strong> rose by <strong>2.7%</strong> in the year to November (<a href=\"https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026\" target=\"_blank\" rel=\"noopener noreferrer\">ONS</a>), up from 1.9% in October.",
-    "<strong>Catherine L. Mann</strong> published a speech (<a href=\"https://www.bankofengland.co.uk/speech/2026/december/five-reasons-for-50-speech-by-catherine-l-mann\" target=\"_blank\" rel=\"noopener noreferrer\">BoE</a>) outlining five core research areas behind her decision to dissent in favor of a 50 basis point rate increase in November.",
-    "<strong>Bank Rate</strong> remains at <strong>4.00%</strong> following the December 16–17 hold decision (<a href=\"https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026\" target=\"_blank\" rel=\"noopener noreferrer\">BoE</a>)."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -3356,6 +3352,6 @@
    "automatic": 25,
    "manual": 14
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }

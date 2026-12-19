@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "us",
- "asof_date": "2026-12-18",
- "asof_label": "Dec 18, 2026",
- "generated_at": "2026-12-18T22:04:01.410Z",
- "data_updated_at": "2026-12-18T22:04:01.410Z",
+ "asof_date": "2026-12-19",
+ "asof_label": "Dec 19, 2026",
+ "generated_at": "2026-12-19T21:21:53.556Z",
+ "data_updated_at": "2026-12-19T21:21:53.556Z",
  "narrative_updated_at": "2026-12-18T22:04:01.410Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "calendar_label": "Official Fed meeting calendar",
   "who": "The Federal Reserve (“the Fed”), America's central bank. Its 12-person voting group is called the FOMC (Federal Open Market Committee).",
-  "days_to_decision": 40
+  "days_to_decision": 39
  },
  "kpis": [
   {
    "label": "Fed interest rate",
    "value": "4.00% – 4.25%",
    "note": "",
-   "period": "In effect Dec 18, 2026",
+   "period": "In effect Dec 19, 2026",
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
   },
@@ -197,7 +197,7 @@
    "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "value": "+2.9% vs a year ago",
    "period": "Nov 2026 (+0.2% in the month)",
-   "released": "Dec 13, 2026",
+   "released": "Dec 10, 2026",
    "previous": "+0.3% in the month (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -273,7 +273,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "+3.3% vs a year ago",
    "period": "Oct 2026 (+0.3% in the month)",
-   "released": "Dec 13, 2026",
+   "released": "Nov 25, 2026",
    "previous": "+3.1% a year; +0.3% in the month (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -292,7 +292,7 @@
    "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
    "value": "+5.7% vs a year ago",
    "period": "Nov 2026 (−0.1% in the month)",
-   "released": "Dec 15, 2026",
+   "released": "Dec 16, 2026",
    "previous": "+6.3% a year; +0.1% in the month (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -309,15 +309,15 @@
    "name": "10-year inflation expectation (from bond markets)",
    "source": "FRED (St. Louis Fed)",
    "url": "https://fred.stlouisfed.org/series/T10YIE",
-   "value": "2.13%",
-   "period": "Dec 17, 2026",
-   "released": "Dec 17, 2026",
-   "previous": "2.09% (Dec 16, 2026)",
+   "value": "2.14%",
+   "period": "Dec 18, 2026",
+   "released": "Dec 18, 2026",
+   "previous": "2.13% (Dec 17, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-18",
    "raw": {
-    "v": 2.13
+    "v": 2.14
    },
    "estimate": false
   },
@@ -329,7 +329,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "−6,000",
    "period": "Nov 2026",
-   "released": "Dec 10, 2026",
+   "released": "Dec 5, 2026",
    "previous": "+144,000 (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -348,7 +348,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "4.0%",
    "period": "Nov 2026",
-   "released": "Dec 14, 2026",
+   "released": "Dec 4, 2026",
    "previous": "4.1% (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -385,7 +385,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "61.8%",
    "period": "Nov 2026",
-   "released": "Dec 7, 2026",
+   "released": "Dec 4, 2026",
    "previous": "61.9% (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -439,7 +439,7 @@
    "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
    "value": "7.7 million",
    "period": "Oct 2026",
-   "released": "Dec 11, 2026",
+   "released": "Dec 8, 2026",
    "previous": "7.5 million (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -457,7 +457,7 @@
    "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
    "value": "2.1%",
    "period": "Oct 2026",
-   "released": "Dec 7, 2026",
+   "released": "Dec 10, 2026",
    "previous": "2.2% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -475,7 +475,7 @@
    "url": "https://www.bea.gov/data/gdp/gross-domestic-product",
    "value": "4.3%",
    "period": "Q3 2026",
-   "released": "Dec 14, 2026",
+   "released": "Nov 26, 2026",
    "previous": "2.2% (Q2 2026)",
    "tag": "official",
    "manual": false,
@@ -548,7 +548,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "+0.5% in the month",
    "period": "Oct 2026",
-   "released": "Nov 25, 2026",
+   "released": "Nov 26, 2026",
    "previous": "−0.2% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -566,7 +566,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "4.1%",
    "period": "Oct 2026",
-   "released": "Nov 25, 2026",
+   "released": "Nov 26, 2026",
    "previous": "3.6% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -583,12 +583,12 @@
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
    "value": "4.00% – 4.25%",
-   "period": "In effect Dec 18, 2026",
+   "period": "In effect Dec 19, 2026",
    "released": "Changed Dec 10, 2026",
    "previous": "3.75% – 4.00% (before Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-19",
    "raw": {
     "lo": 4,
     "hi": 4.25,
@@ -714,7 +714,7 @@
    "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
    "value": "Median 3.6%",
    "period": "End of 2029",
-   "released": "Dec 16, 2026",
+   "released": "Dec 10, 2026",
    "previous": "—",
    "tag": "official",
    "manual": false,
@@ -869,11 +869,8 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
-   "items": [
-    "<strong>High-yield credit spread</strong> moved −0.18 pts: now 3.71%, was 3.89%.",
-    "New official item: <a href=\"https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Bowman, Opening Remarks</a> (2026-12-18)."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -3597,6 +3594,6 @@
    "automatic": 33,
    "manual": 2
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }

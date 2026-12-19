@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "australia",
- "asof_date": "2026-12-18",
- "asof_label": "Dec 18, 2026",
- "generated_at": "2026-12-18T22:11:48.829Z",
- "data_updated_at": "2026-12-18T22:11:48.829Z",
- "narrative_updated_at": "2026-12-17T22:12:29.509Z",
- "narrative_stale": true,
+ "asof_date": "2026-12-19",
+ "asof_label": "Dec 19, 2026",
+ "generated_at": "2026-12-19T21:25:37.877Z",
+ "data_updated_at": "2026-12-19T21:25:37.877Z",
+ "narrative_updated_at": "2026-12-19T21:25:37.877Z",
+ "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "australia",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html",
   "calendar_label": "Official RBA meeting schedule",
   "who": "The Reserve Bank of Australia (“the RBA”), Australia’s central bank. Since 2025 its rate decisions are made by a nine-member Monetary Policy Board, chaired by Governor Michele Bullock. Members vote. The RBA publishes how many voted each way, but not who voted which way (an “unattributed” vote).",
-  "days_to_decision": 53
+  "days_to_decision": 52
  },
  "kpis": [
   {
@@ -759,12 +759,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.25%",
-   "period": "Dec 18, 2026",
-   "released": "Dec 18, 2026",
-   "previous": "4.25% (Dec 17, 2026)",
+   "period": "Dec 19, 2026",
+   "released": "Dec 19, 2026",
+   "previous": "4.25% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-19",
    "raw": {
     "v": 4.25
    },
@@ -825,11 +825,8 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
-   "items": [
-    "<strong>10-year government bond rate</strong> moved −0.09 pts: now 4.67%, was 4.76%.",
-    "<strong>2-year government bond rate</strong> moved −0.08 pts: now 4.46%, was 4.54%."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -1043,7 +1040,7 @@
     "because": "incoming October data showed inflation accelerating further to 4.9%, testing the RBA's resolve."
    },
    {
-    "date_label": "December 17, 2026",
+    "date_label": "December 19, 2026",
     "title": "Where we are now",
     "kind": "now",
     "what": "The cash rate target stands at <strong>4.85%</strong> following the November increase. October headline CPI stands at 4.9% and November unemployment at 4.8%.",
@@ -1116,10 +1113,6 @@
    "intro_title": "Why upcoming reports matter",
    "intro": "The RBA reviews all available data before each decision. Reports released in December and January directly shape the upcoming verdict for early 2027.",
    "reports": {
-    "labour_force_3": {
-     "why": "Tracks the latest unemployment rate and job creation.",
-     "trigger": "A stable unemployment rate at 4.8% supports holding rates steady."
-    },
     "minutes_of_the_dec_7_8_meeting": {
      "why": "Reveals the discussion and voting split behind the December decision.",
      "trigger": "A unanimous hold versus a split vote signals future policy direction."
@@ -1168,7 +1161,7 @@
     "area": "Money markets",
     "grade": "amber",
     "one": "Borrowing costs remain elevated following the November rate hike and firm bond yields.",
-    "look": "10-year government bond rate (4.76%), 2-year government bond rate (4.54%), and the Australian dollar (US$0.6403).",
+    "look": "10-year government bond rate (4.67%), 2-year government bond rate (4.46%), and the Australian dollar (US$0.6466).",
     "why": "Financial conditions are restrictive, helping to cool demand even without immediate additional central bank action.",
     "change": "A disorderly surge in yields or sharp currency depreciation moving conditions to red.",
     "matters": "Higher market rates reinforce monetary policy tightening."
@@ -1341,13 +1334,13 @@
     "now_label": "High",
     "now_tone": "bad",
     "what": "interest rate paid on 10-year Australian government debt.",
-    "why": "stands at 4.76% on Dec 9, keeping long-term borrowing costs elevated."
+    "why": "stands at 4.67% on Dec 16, keeping long-term borrowing costs elevated."
    },
    "2_year_government_bond_rate": {
     "now_label": "Above cash rate",
     "now_tone": "mixed",
     "what": "interest rate on 2-year government bonds.",
-    "why": "stands at 4.54% on Dec 9, reflecting expectations of firm monetary policy."
+    "why": "stands at 4.46% on Dec 16, reflecting expectations of firm monetary policy."
    },
    "10_year_bond_rate_monthly_average": {
     "now_label": "High",
@@ -1365,7 +1358,7 @@
     "now_label": "Steady",
     "now_tone": "mixed",
     "what": "exchange rate of the Australian dollar against the U.S. dollar.",
-    "why": "stands at US$0.6403 on Dec 17, helping moderate import price pressures."
+    "why": "stands at US$0.6466 on Dec 18, helping moderate import price pressures."
    },
    "mortgage_payments_vs_income": {
     "now_label": "Squeezing",
@@ -1544,7 +1537,7 @@
   ],
   "gaps": [
    "<strong>Market odds specifically for February 2027.</strong> Official market pricing reflects expectations out to early 2027, but exact daily probabilities for the February meeting alone are estimated.",
-   "<strong>Daily government bond yields.</strong> Current 10-year (4.76%) and 2-year (4.54%) yields are drawn from secondary financial market data sources rather than direct RBA tables.",
+   "<strong>Daily government bond yields.</strong> Current 10-year (4.67%) and 2-year (4.46%) yields are drawn from secondary financial market data sources rather than direct RBA tables.",
    "<strong>Detailed survey breakdowns of inflation expectations.</strong> While the RBA notes short-term expectations remain elevated, detailed household and business survey datasets were not fully collected."
   ],
   "group_intros": {
@@ -2843,9 +2836,7 @@
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [
-   "Gemini stream error: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
-  ],
+  "ai_errors": [],
   "sources_read": [
    {
     "title": "Appointments to the Payments System Board",
