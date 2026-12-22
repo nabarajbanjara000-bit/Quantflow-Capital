@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "germany",
- "asof_date": "2026-12-20",
- "asof_label": "Dec 20, 2026",
- "generated_at": "2026-12-20T21:39:55.659Z",
- "data_updated_at": "2026-12-20T21:39:55.659Z",
- "narrative_updated_at": "2026-12-19T21:23:25.910Z",
+ "asof_date": "2026-12-21",
+ "asof_label": "Dec 21, 2026",
+ "generated_at": "2026-12-22T00:45:35.790Z",
+ "data_updated_at": "2026-12-22T00:45:35.790Z",
+ "narrative_updated_at": "2026-12-22T00:45:35.790Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
   "calendar_label": "Official ECB meeting calendar",
   "who": "The European Central Bank (“the ECB”) in Frankfurt, which sets one interest rate for every country that uses the euro, including Germany. Its decision-making group is the Governing Council: the 6 members of the ECB's Executive Board (led by President Christine Lagarde) plus the heads of the 21 national central banks. Germany's voice is Joachim Nagel, President of the Deutsche Bundesbank.",
-  "days_to_decision": 46
+  "days_to_decision": 45
  },
  "kpis": [
   {
    "label": "ECB interest rate",
    "value": "2.50%",
    "note": "Deposit rate",
-   "period": "Dec 20, 2026",
+   "period": "Dec 21, 2026",
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year Bund rate",
-   "value": "3.25%",
+   "value": "3.28%",
    "note": "",
-   "period": "Dec 18, 2026",
+   "period": "Dec 21, 2026",
    "source": "Bundesbank",
    "url": "https://www.bundesbank.de/resource/blob/972754/3e7353c39e78276f7eaea6bb675f5428/472B63F073F071307366337C94F8C870/2026-10-data.pdf"
   }
@@ -557,12 +557,12 @@
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
    "value": "2.50%",
-   "period": "Dec 20, 2026",
-   "released": "Detected Dec 20, 2026",
-   "previous": "2.50% (Dec 19, 2026)",
+   "period": "Dec 21, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "2.50% (Dec 20, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-20",
+   "latest_date": "2026-12-21",
    "raw": {
     "v": 2.5
    },
@@ -575,12 +575,12 @@
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
    "value": "2.65%",
-   "period": "Dec 20, 2026",
-   "released": "Detected Dec 20, 2026",
-   "previous": "2.65% (Dec 19, 2026)",
+   "period": "Dec 21, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "2.65% (Dec 20, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-20",
+   "latest_date": "2026-12-21",
    "raw": {
     "v": 2.65
    },
@@ -592,15 +592,15 @@
    "name": "2-year German government bond (Schatz)",
    "source": "Bundesbank",
    "url": "https://www.bundesbank.de/resource/blob/972754/3e7353c39e78276f7eaea6bb675f5428/472B63F073F071307366337C94F8C870/2026-10-data.pdf",
-   "value": "3.03%",
-   "period": "Dec 18, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "2.97% (Dec 17, 2026)",
+   "value": "3.04%",
+   "period": "Dec 21, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "3.03% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-21",
    "raw": {
-    "v": 3.03
+    "v": 3.04
    },
    "estimate": false
   },
@@ -610,15 +610,15 @@
    "name": "10-year German government bond (Bund)",
    "source": "Bundesbank",
    "url": "https://www.bundesbank.de/resource/blob/972754/3e7353c39e78276f7eaea6bb675f5428/472B63F073F071307366337C94F8C870/2026-10-data.pdf",
-   "value": "3.25%",
-   "period": "Dec 18, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "3.21% (Dec 17, 2026)",
+   "value": "3.28%",
+   "period": "Dec 21, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "3.25% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-21",
    "raw": {
-    "v": 3.25
+    "v": 3.28
    },
    "estimate": false
   },
@@ -628,15 +628,15 @@
    "name": "30-year German government bond",
    "source": "Bundesbank",
    "url": "https://www.bundesbank.de/resource/blob/972754/3e7353c39e78276f7eaea6bb675f5428/472B63F073F071307366337C94F8C870/2026-10-data.pdf",
-   "value": "3.75%",
-   "period": "Dec 18, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "3.72% (Dec 17, 2026)",
+   "value": "3.76%",
+   "period": "Dec 21, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "3.75% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-21",
    "raw": {
-    "v": 3.75
+    "v": 3.76
    },
    "estimate": false
   },
@@ -672,15 +672,15 @@
    "name": "Euro vs U.S. dollar",
    "source": "ECB reference rate",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
-   "value": "$1.0704 per euro",
-   "period": "Dec 18, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "$1.0711 per euro (Dec 17, 2026)",
+   "value": "$1.0707 per euro",
+   "period": "Dec 21, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "$1.0704 per euro (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-21",
    "raw": {
-    "v": 1.0704
+    "v": 1.0707
    },
    "estimate": false
   },
@@ -768,8 +768,12 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
-   "items": []
+   "headline": "Here is what is new since the last update.",
+   "items": [
+    "New official item: <a href=\"https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers</a> (2026-12-21).",
+    "New official item: <a href=\"https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework</a> (2026-12-21).",
+    "New official item: <a href=\"https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Philip R. Lane: The December 2026 monetary policy decision</a> (2026-12-21)."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
@@ -806,11 +810,11 @@
    },
    {
     "title": "Reasons the ECB might wait",
-    "html": "<ul><li><strong>The ECB recently paused.</strong> After raising rates in June and September, the Governing Council held steady at the December meeting.</li><li><strong>The market already pressed the brake a little.</strong> The 10-year German government bond rate rose to 3.25%. Higher long-term rates slow down the economy and help curb inflation.</li><li><strong>No clear signs yet of prices spreading into wages.</strong> Officials have observed that indirect effects remain contained, with no material signs of a wage-price spiral.</li><li><strong>Germany's economy is fragile.</strong> German employment is lower than a year earlier, and registered unemployment is near 3 million.</li><li><strong>The brake takes time to work.</strong> A rate change takes many months to fully reach the economy.</li></ul>"
+    "html": "<ul><li><strong>The ECB recently paused.</strong> After raising rates in June and September, the Governing Council held steady at the December meeting.</li><li><strong>The market already pressed the brake a little.</strong> The 10-year German government bond rate rose to 3.28%. Higher long-term rates slow down the economy and help curb inflation.</li><li><strong>No clear signs yet of prices spreading into wages.</strong> Officials have observed that indirect effects remain contained, with no material signs of a wage-price spiral.</li><li><strong>Germany's economy is fragile.</strong> German employment is lower than a year earlier, and registered unemployment is near 3 million.</li><li><strong>The brake takes time to work.</strong> A rate change takes many months to fully reach the economy.</li></ul>"
    },
    {
     "title": "Reasons the ECB might raise rates further",
-    "html": "<ul><li><strong>Prices remain above the target.</strong> Euro-area inflation stands at 3.7% in November, above the 2% goal.</li><li><strong>Energy remains elevated.</strong> Brent oil stands at $83.33 a barrel.</li><li><strong>Businesses are passing costs on.</strong> Higher energy costs are increasingly being passed on to sales prices across German industry.</li><li><strong>A weaker euro makes imports dearer.</strong> One euro bought $1.0704. Oil is priced in dollars, so exchange rate movements affect energy costs in Europe.</li><li><strong>Uncertainty persists.</strong> Officials note that geopolitical tensions and energy market risks require continued vigilance.</li></ul>"
+    "html": "<ul><li><strong>Prices remain above the target.</strong> Euro-area inflation stands at 3.7% in November, above the 2% goal.</li><li><strong>Energy remains elevated.</strong> Brent oil stands at $83.33 a barrel.</li><li><strong>Businesses are passing costs on.</strong> Higher energy costs are increasingly being passed on to sales prices across German industry.</li><li><strong>A weaker euro makes imports dearer.</strong> One euro bought $1.0707. Oil is priced in dollars, so exchange rate movements affect energy costs in Europe.</li><li><strong>Uncertainty persists.</strong> Officials note that geopolitical tensions and energy market risks require continued vigilance.</li></ul>"
    },
    {
     "title": "Weighing both sides",
@@ -1040,7 +1044,7 @@
     "meaning": "the ECB keeps its foot where it is on the brake while evaluating incoming data.",
     "for": [
      "<strong>Recent pause.</strong> The ECB held rates steady at the December meeting.",
-     "<strong>The market did some of the work.</strong> The 10-year Bund rate rose to 3.25%, which makes mortgages and business loans dearer anyway.",
+     "<strong>The market did some of the work.</strong> The 10-year Bund rate rose to 3.28%, which makes mortgages and business loans dearer anyway.",
      "<strong>No wage spiral yet.</strong> Officials report no clear signs that energy costs are feeding into wages.",
      "<strong>Germany is fragile.</strong> Employment is falling and unemployment is near 3 million.",
      "<strong>The previous rises need time to work.</strong>"
@@ -1099,7 +1103,7 @@
    "other_title": "Other things that could move our view",
    "other": [
     "<strong>Oil, gas and the Middle East.</strong> Energy is the main driver of today's inflation. A new jump in oil or gas would make a rise more likely; a big drop would make waiting easier.",
-    "<strong>The euro.</strong> The euro trades near $1.0704 per euro. A slide makes imported energy dearer and adds to the case for a rise.",
+    "<strong>The euro.</strong> The euro trades near $1.0707 per euro. A slide makes imported energy dearer and adds to the case for a rise.",
     "<strong>Bond market rates.</strong> One reason for Hold is that German long-term rates already rose. If they fall back sharply, that reason weakens.",
     "<strong>Final words from ECB officials.</strong> ECB policymakers normally stop commenting on policy shortly before each meeting (a “quiet period”).",
     "<strong>A financial shock.</strong> Turmoil in euro-area government bond markets or trouble at a big bank would almost certainly push the ECB to hold."
@@ -1138,7 +1142,7 @@
     "grade": "amber",
     "one": "Borrowing costs are rising and the euro is active, but long-term inflation expectations are calm.",
     "look": "German government bond rates (Bund yields), the euro–dollar exchange rate, and long-term inflation expectations reported by the ECB.",
-    "why": "Worrying: the 10-year Bund rate rose to 3.25% and the 30-year rate is 3.75%, making mortgages dearer. Reassuring: the ECB says most measures of longer-term inflation expectations continue to stand at around 2%.",
+    "why": "Worrying: the 10-year Bund rate rose to 3.28% and the 30-year rate is 3.76%, making mortgages dearer. Reassuring: the ECB says most measures of longer-term inflation expectations continue to stand at around 2%.",
     "change": "Disorderly bond-market moves or a sharp rise in long-term inflation expectations → red. Bond rates and the euro stabilising → green.",
     "matters": "Higher market rates already slow the economy, one reason the ECB may wait. Calm long-term expectations mean the ECB does not need to panic."
    }
@@ -1309,19 +1313,19 @@
    "2_year_german_government_bond_schatz": {
     "now_label": "Pricing in rates",
     "now_tone": "mixed",
-    "what": "the yield on the federal note maturing in September 2028 (3.03%).",
+    "what": "the yield on the federal note maturing in September 2028 (3.04%).",
     "why": "tells us markets price rate expectations."
    },
    "10_year_german_government_bond_bund": {
     "now_label": "Rising",
     "now_tone": "bad",
-    "what": "the yield on the Bund maturing in August 2036 (3.25%).",
+    "what": "the yield on the Bund maturing in August 2036 (3.28%).",
     "why": "German fixed-rate mortgages follow this rate, making borrowing costlier."
    },
    "30_year_german_government_bond": {
     "now_label": "High, steady",
     "now_tone": "info",
-    "what": "the yield on the Bund maturing in 2056 (3.75%).",
+    "what": "the yield on the Bund maturing in 2056 (3.76%).",
     "why": "shows the long-term cost of government borrowing."
    },
    "market_expectations_for_ecb_rates": {
@@ -1339,7 +1343,7 @@
    "euro_vs_u_s_dollar": {
     "now_label": "Weaker euro",
     "now_tone": "bad",
-    "what": "how many U.S. dollars one euro buys ($1.0704 per euro).",
+    "what": "how many U.S. dollars one euro buys ($1.0707 per euro).",
     "why": "oil is priced in dollars; a weaker euro makes energy imports dearer."
    },
    "oil_price_brent_crude_european_benchma": {
@@ -1374,6 +1378,57 @@
    }
   },
   "said": [
+   {
+    "n": "ECB updates macroprudential policy strategy for banking sector",
+    "v": "Macroprudential policy strategy updated",
+    "p": "ECB press release",
+    "r": "2026-12-21",
+    "pv": "December 21 press release",
+    "s": "ECB",
+    "u": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+    "now": [
+     "now-info",
+     "Macroprudential policy"
+    ],
+    "w": [
+     "What it said: ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers.",
+     "Why it matters: highlights regulatory focus on maintaining resilient capital buffers in the financial system."
+    ]
+   },
+   {
+    "n": "Eurosystem position paper on EU prudential framework",
+    "v": "Position paper published",
+    "p": "ECB press release",
+    "r": "2026-12-21",
+    "pv": "December 21 press release",
+    "s": "ECB",
+    "u": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+    "now": [
+     "now-info",
+     "Prudential framework"
+    ],
+    "w": [
+     "What it said: Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework.",
+     "Why it matters: provides central bank input on regulatory reforms impacting European banks."
+    ]
+   },
+   {
+    "n": "Philip R. Lane: The December 2026 monetary policy decision",
+    "v": "Monetary policy analysis published",
+    "p": "ECB publication",
+    "r": "2026-12-21",
+    "pv": "December 21 publication",
+    "s": "ECB",
+    "u": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+    "now": [
+     "now-info",
+     "Monetary policy"
+    ],
+    "w": [
+     "What it said: reviewed the rationale behind the December 2026 monetary policy decision and economic conditions.",
+     "Why it matters: gives insight from the Chief Economist into the central bank's policy stance and inflation assessment."
+    ]
+   },
    {
     "n": "Frank Elderson: Interview with Milano Finanza",
     "v": "Interview on monetary policy published",
@@ -1423,57 +1478,6 @@
     "w": [
      "What it said: discussed economic policy developments and the macroeconomic outlook in an interview with Le Monde.",
      "Why it matters: provides insight from the Chief Economist into the central bank's perspective on euro-area economic conditions."
-    ]
-   },
-   {
-    "n": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-    "v": "Speech on economic governance framework published",
-    "p": "ECB speech",
-    "r": "2026-12-04",
-    "pv": "December 4 speech release",
-    "s": "ECB",
-    "u": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-    "now": [
-     "now-info",
-     "Economic governance"
-    ],
-    "w": [
-     "What it said: analyzed the next decade of the EU's economic governance framework and the role of independent fiscal institutions.",
-     "Why it matters: provides insight from the Chief Economist into fiscal policy coordination and institutional frameworks across the euro area."
-    ]
-   },
-   {
-    "n": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-    "v": "Speech on AI and the euro area delivered",
-    "p": "ECB speech",
-    "r": "2026-12-04",
-    "pv": "December 4 speech release",
-    "s": "ECB",
-    "u": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-    "now": [
-     "now-info",
-     "Artificial Intelligence"
-    ],
-    "w": [
-     "What it said: discussed the economic opportunities presented by artificial intelligence for the euro area and the central bank.",
-     "Why it matters: highlights Governing Council perspective on long-term productivity and structural trends."
-    ]
-   },
-   {
-    "n": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-    "v": "Speech on macroprudential policy delivered",
-    "p": "ECB speech",
-    "r": "2026-12-02",
-    "pv": "December 2 speech release",
-    "s": "ECB",
-    "u": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-    "now": [
-     "now-info",
-     "Macroprudential policy"
-    ],
-    "w": [
-     "What it said: discussed effective macroprudential policy in an uncertain world.",
-     "Why it matters: highlights Governing Council member perspective on financial stability tools and risk mitigation."
     ]
    }
   ],
@@ -1615,8 +1619,8 @@
     "Sep"
    ],
    "10-yr": [
-    "3.25%",
-    "Dec 18"
+    "3.28%",
+    "Dec 21"
    ]
   },
   "rate_label": "Current ECB rate",
@@ -1757,6 +1761,41 @@
   "Euro liquidity lines and the international monetary system"
  ],
  "changelog": [
+  {
+   "date": "2026-12-21",
+   "date_label": "Dec 21, 2026",
+   "since": "2026-12-20",
+   "since_label": "Dec 20, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "New official item: <a href=\"https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers</a> (2026-12-21).",
+     "New official item: <a href=\"https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework</a> (2026-12-21).",
+     "New official item: <a href=\"https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Philip R. Lane: The December 2026 monetary policy decision</a> (2026-12-21)."
+    ]
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+     "date": "2026-12-21",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
+    },
+    {
+     "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+     "date": "2026-12-21",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
+    },
+    {
+     "title": "Philip R. Lane: The December 2026 monetary policy decision",
+     "date": "2026-12-21",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
+    }
+   ],
+   "verdict": null,
+   "ai_written": false
+  },
   {
    "date": "2026-12-18",
    "date_label": "Dec 18, 2026",
@@ -2847,53 +2886,27 @@
    ],
    "verdict": null,
    "ai_written": false
-  },
-  {
-   "date": "2026-10-29",
-   "date_label": "Oct 29, 2026",
-   "since": "2026-10-28",
-   "since_label": "Oct 28, 2026",
-   "summary": {
-    "headline": "Here is what is new since the last update.",
-    "items": [
-     "New official item: <a href=\"https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261029~e9b57c3495.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Piero Cipollone: Next-day securities settlement, tokenisation and the transformation of Europe’s financial infrastructure</a> (2026-10-29).",
-     "New official item: <a href=\"https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261029~5c5ffe99e5.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)</a> (2026-10-29).",
-     "New official item: <a href=\"https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Monetary policy decisions</a> (2026-10-29).",
-     "New official item: <a href=\"https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261029~abbb6dc64b.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">ECB President Lagarde to step down on 7 February 2027</a> (2026-10-29)."
-    ]
-   },
-   "data": [],
-   "market": [],
-   "fed": [
-    {
-     "title": "Piero Cipollone: Next-day securities settlement, tokenisation and the transformation of Europe’s financial infrastructure",
-     "date": "2026-10-29",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261029~e9b57c3495.en.html"
-    },
-    {
-     "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-     "date": "2026-10-29",
-     "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261029~5c5ffe99e5.en.html"
-    },
-    {
-     "title": "Monetary policy decisions",
-     "date": "2026-10-29",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html"
-    },
-    {
-     "title": "ECB President Lagarde to step down on 7 February 2027",
-     "date": "2026-10-29",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261029~abbb6dc64b.en.html"
-    }
-   ],
-   "verdict": null,
-   "ai_written": false
   }
  ],
  "qa": {
   "data_errors": [],
   "ai_errors": [],
   "sources_read": [
+   {
+    "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+    "date": "2026-12-21",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
+   },
+   {
+    "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+    "date": "2026-12-21",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
+   },
+   {
+    "title": "Philip R. Lane: The December 2026 monetary policy decision",
+    "date": "2026-12-21",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
+   },
    {
     "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
     "date": "2026-12-18",
@@ -2908,27 +2921,12 @@
     "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
     "date": "2026-12-17",
     "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
-   },
-   {
-    "title": "Monetary policy decisions",
-    "date": "2026-12-17",
-    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
-   },
-   {
-    "title": "ECB selects design for new euro banknotes",
-    "date": "2026-12-14",
-    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
-   },
-   {
-    "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-    "date": "2026-12-14",
-    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
    }
   ],
   "coverage": {
    "automatic": 19,
    "manual": 19
   },
-  "ai_ran": false
+  "ai_ran": true
  }
 }

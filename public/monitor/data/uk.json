@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "uk",
- "asof_date": "2026-12-20",
- "asof_label": "Dec 20, 2026",
- "generated_at": "2026-12-20T21:42:57.381Z",
- "data_updated_at": "2026-12-20T21:42:57.381Z",
- "narrative_updated_at": "2026-12-18T22:12:39.504Z",
+ "asof_date": "2026-12-21",
+ "asof_label": "Dec 21, 2026",
+ "generated_at": "2026-12-22T00:52:42.307Z",
+ "data_updated_at": "2026-12-22T00:52:42.307Z",
+ "narrative_updated_at": "2026-12-22T00:52:42.307Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
   "calendar_label": "Official BoE announcement dates",
   "who": "The Bank of England (“the BoE”), the UK’s central bank. Its interest rate is set by the <strong>Monetary Policy Committee (MPC)</strong>: nine people, led by Governor Andrew Bailey. Five work at the Bank and four are “external” experts from outside. Each member votes, and the Bank publishes every vote by name, so we can see exactly who wanted what.",
-  "days_to_decision": 46
+  "days_to_decision": 45
  },
  "kpis": [
   {
    "label": "Bank of England rate",
    "value": "4.00%",
    "note": "",
-   "period": "Dec 17, 2026",
+   "period": "Dec 18, 2026",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year gilt rate",
-   "value": "4.93%",
+   "value": "5.00%",
    "note": "",
-   "period": "Dec 16, 2026",
+   "period": "Dec 17, 2026",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y"
   }
@@ -601,12 +601,12 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
    "value": "4.00%",
-   "period": "Dec 17, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "4.00% (Dec 16, 2026)",
+   "period": "Dec 18, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "4.00% (Dec 17, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-18",
    "raw": {
     "v": 4
    },
@@ -619,14 +619,14 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
    "value": "3.987%",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "3.985% (Dec 15, 2026)",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "3.987% (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
-    "v": 3.9867
+    "v": 3.9875
    },
    "estimate": false
   },
@@ -636,15 +636,15 @@
    "name": "10-year gilt yield",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "4.93%",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "4.94% (Dec 15, 2026)",
+   "value": "5.00%",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "4.93% (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
-    "v": 4.9287
+    "v": 5
    },
    "estimate": false
   },
@@ -654,15 +654,15 @@
    "name": "5-year gilt yield",
    "source": "Bank of England (nominal par yield)",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "4.57%",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "4.60% (Dec 15, 2026)",
+   "value": "4.64%",
+   "period": "Dec 17, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "4.57% (Dec 16, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-17",
    "raw": {
-    "v": 4.5737
+    "v": 4.6351
    },
    "estimate": false
   },
@@ -685,15 +685,15 @@
    "name": "Pound vs U.S. dollar",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "US$1.2749",
-   "period": "Dec 17, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "US$1.2741 (Dec 16, 2026)",
+   "value": "US$1.2777",
+   "period": "Dec 18, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "US$1.2749 (Dec 17, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-18",
    "raw": {
-    "v": 1.2749
+    "v": 1.2777
    },
    "estimate": false
   },
@@ -703,15 +703,15 @@
    "name": "Pound vs euro / trade-weighted index",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "€1.1916",
-   "period": "Dec 17, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "€1.1925 (Dec 16, 2026)",
+   "value": "€1.1965",
+   "period": "Dec 18, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "€1.1916 (Dec 17, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-18",
    "raw": {
-    "v": 1.1916
+    "v": 1.1965
    },
    "estimate": false
   },
@@ -797,12 +797,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 20, 2026",
-   "released": "Detected Dec 20, 2026",
-   "previous": "2.50% (Dec 19, 2026)",
+   "period": "Dec 22, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "2.50% (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-20",
+   "latest_date": "2026-12-22",
    "raw": {
     "v": 2.5
    },
@@ -812,8 +812,12 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
-   "items": []
+   "headline": "Market yields edged higher following the release of the December Money Market Committee minutes.",
+   "items": [
+    "<strong>10-year gilt yield</strong> rose from 4.93% to 5.00% (Dec 17, 2026), reflecting tighter financial conditions.",
+    "<strong>5-year gilt yield</strong> rose from 4.57% to 4.64% (Dec 17, 2026).",
+    "<strong>Money Market Committee minutes</strong> (published Dec 21, 2026) confirmed stable conditions and orderly year-end repo transition."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
@@ -1103,7 +1107,7 @@
    "other_title": "Other things that could move our view",
    "other": [
     "<strong>Oil, gas and energy prices.</strong> Brent crude at $83.33 a barrel continues to shape inflation expectations.",
-    "<strong>Gilt rates and the pound.</strong> 10-year gilt yields at 4.93% reflect tight financial conditions.",
+    "<strong>Gilt rates and the pound.</strong> 10-year gilt yields at 5.00% reflect tight financial conditions.",
     "<strong>Final words from MPC members.</strong> Speeches before February 4 provide policy hints."
    ]
   },
@@ -1141,9 +1145,9 @@
    {
     "area": "Money markets",
     "grade": "red",
-    "one": "Government borrowing costs remain elevated with 10-year gilt yields at 4.93%.",
+    "one": "Government borrowing costs remain elevated with 10-year gilt yields at 5.00%.",
     "look": "Gilt yields, SONIA, sterling exchange rates, and lending conditions.",
-    "why": "10-year gilt yields at 4.93% and 5-year yields at 4.57% keep borrowing conditions tight.",
+    "why": "10-year gilt yields at 5.00% and 5-year yields at 4.64% keep borrowing conditions tight.",
     "change": "Gilt yields settling back toward 4% → yellow.",
     "matters": "Higher market rates slow the economy, doing some of the BoE's tightening work.",
     "change_label": "What would change it"
@@ -1322,13 +1326,13 @@
     "now_label": "High",
     "now_tone": "bad",
     "what": "yield on 10-year UK government bonds.",
-    "why": "at 4.93%, influencing long-term borrowing costs."
+    "why": "at 5.00%, influencing long-term borrowing costs."
    },
    "5_year_gilt_yield": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "yield on 5-year UK government bonds.",
-    "why": "at 4.57%, keeping medium-term fixes elevated."
+    "why": "at 4.64%, keeping medium-term fixes elevated."
    },
    "market_path_for_bank_rate": {
     "now_label": "Rises priced in",
@@ -1340,13 +1344,13 @@
     "now_label": "Stable",
     "now_tone": "mixed",
     "what": "exchange rate between sterling and the U.S. dollar.",
-    "why": "stands at US$1.2749."
+    "why": "stands at US$1.2777."
    },
    "pound_vs_euro_trade_weighted_index": {
     "now_label": "Stable",
     "now_tone": "mixed",
     "what": "exchange rate between sterling and the euro.",
-    "why": "stands at €1.1916."
+    "why": "stands at €1.1965."
    },
    "boe_government_bond_holdings_qt": {
     "now_label": "Ongoing",
@@ -1386,6 +1390,23 @@
    }
   },
   "said": [
+   {
+    "n": "Money Market Committee minutes",
+    "v": "Minutes of the Money Market Committee meeting – December 2026",
+    "p": "Meeting, Dec 3, 2026",
+    "r": "Dec 21, 2026",
+    "pv": "December hold decision",
+    "s": "Bank of England",
+    "u": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+    "now": [
+     "now-info",
+     "Market minutes"
+    ],
+    "w": [
+     "What it said: Members expected sterling repo markets to remain orderly over year-end, with market pricing pointing to a notable temporary rise in rates, while members remained attentive to factors that could amplify the move.",
+     "Why it matters: confirms robust market functioning and stable funding conditions heading into year-end."
+    ]
+   },
    {
     "n": "Catherine Mann speech on 50 bps dissent",
     "v": "Five reasons for 50 − speech by Catherine L. Mann",
@@ -1472,23 +1493,6 @@
     ]
    },
    {
-    "n": "Katharine Braddick speech at UK Finance Annual Dinner",
-    "v": "Transparency and predictability in supervision",
-    "p": "Speech, Nov 18, 2026",
-    "r": "Nov 18, 2026",
-    "pv": "Mansion House speech",
-    "s": "Bank of England",
-    "u": "https://www.bankofengland.co.uk/speech/2026/november/katharine-braddick-speech-at-the-uk-finance-annual-dinner",
-    "now": [
-     "now-info",
-     "Speech"
-    ],
-    "w": [
-     "What it said: The relationship between regulator and regulated entities is at the core of effective delivery, requiring transparency and predictability.",
-     "Why it matters: highlights PRA supervisory approach and cooperation with industry."
-    ]
-   },
-   {
     "n": "November decision and vote",
     "v": "Increased Bank Rate to 4.00%, 8 votes to 1",
     "p": "Meeting ended Nov 4, 2026",
@@ -1526,7 +1530,7 @@
   "gaps": [
    "<strong>Market odds for February.</strong> Official live figures for market-implied rate chances from overnight index swaps were not collected.",
    "<strong>The 2-year gilt rate.</strong> We used the BoE’s 5-year and 10-year yields; a 2-year figure was not collected.",
-   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 18, 2026, fetching official pages directly from the BoE and ONS."
+   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 21, 2026, fetching official pages directly from the BoE and ONS."
   ],
   "group_intros": {
    "prices": "These numbers show how fast prices are rising. The BoE’s target is 2% a year for CPI. With November CPI at 3.6% and the BoE projecting inflation around 4% next year, the BoE watches closely for second-round effects.",
@@ -1656,8 +1660,8 @@
     "Oct"
    ],
    "10-yr": [
-    "4.93%",
-    "Dec 16"
+    "5.00%",
+    "Dec 17"
    ]
   },
   "rate_label": "Current Bank Rate",
@@ -1771,6 +1775,50 @@
   "the case for further rate increases is not compelling to me unless energy prices remain high for an extended period"
  ],
  "changelog": [
+  {
+   "date": "2026-12-21",
+   "date_label": "Dec 21, 2026",
+   "since": "2026-12-20",
+   "since_label": "Dec 20, 2026",
+   "summary": {
+    "headline": "Market yields edged higher following the release of the December Money Market Committee minutes.",
+    "items": [
+     "<strong>10-year gilt yield</strong> rose from 4.93% to 5.00% (Dec 17, 2026), reflecting tighter financial conditions.",
+     "<strong>5-year gilt yield</strong> rose from 4.57% to 4.64% (Dec 17, 2026).",
+     "<strong>Money Market Committee minutes</strong> (published Dec 21, 2026) confirmed stable conditions and orderly year-end repo transition."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "10_year_gilt_yield",
+     "name": "10-year gilt yield",
+     "from": "4.93%",
+     "from_period": "Dec 16, 2026",
+     "to": "5.00%",
+     "to_period": "Dec 17, 2026",
+     "move": "+0.07 pts"
+    },
+    {
+     "id": "5_year_gilt_yield",
+     "name": "5-year gilt yield",
+     "from": "4.57%",
+     "from_period": "Dec 16, 2026",
+     "to": "4.64%",
+     "to_period": "Dec 17, 2026",
+     "move": "+0.07 pts"
+    }
+   ],
+   "fed": [
+    {
+     "title": "Minutes of the Money Market Committee meeting – December 2026",
+     "date": "2026-12-21",
+     "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-18",
    "date_label": "Dec 18, 2026",
@@ -3175,88 +3223,17 @@
     "to_text": "HOLD (hold 70% / raise 25% / cut 5%)"
    },
    "ai_written": true
-  },
-  {
-   "date": "2026-11-04",
-   "date_label": "Nov 4, 2026",
-   "since": "2026-11-03",
-   "since_label": "Nov 3, 2026",
-   "summary": {
-    "headline": "Financial market yields and oil prices eased slightly since the last update.",
-    "items": [
-     "<strong>10-year gilt yield</strong> fell from 5.25% to 5.17% (Nov 2).",
-     "<strong>5-year gilt yield</strong> fell from 4.89% to 4.82% (Nov 2).",
-     "<strong>Brent crude oil</strong> fell from $123.10 a barrel to $107.03 a barrel (Nov 3).",
-     "<strong>WTI crude oil</strong> fell from $103.37 a barrel to $99.64 a barrel (Nov 3)."
-    ]
-   },
-   "data": [],
-   "market": [
-    {
-     "id": "10_year_gilt_yield",
-     "name": "10-year gilt yield",
-     "from": "5.25%",
-     "from_period": "Oct 30, 2026",
-     "to": "5.17%",
-     "to_period": "Nov 2, 2026",
-     "move": "−0.08 pts"
-    },
-    {
-     "id": "5_year_gilt_yield",
-     "name": "5-year gilt yield",
-     "from": "4.89%",
-     "from_period": "Oct 30, 2026",
-     "to": "4.82%",
-     "to_period": "Nov 2, 2026",
-     "move": "−0.07 pts"
-    },
-    {
-     "id": "brent_crude_oil",
-     "name": "Brent crude oil",
-     "from": "$123.10 a barrel",
-     "from_period": "Oct 27, 2026",
-     "to": "$107.03 a barrel",
-     "to_period": "Nov 3, 2026",
-     "move": "-13.1%"
-    },
-    {
-     "id": "wti_crude_oil",
-     "name": "WTI crude oil",
-     "from": "$103.37 a barrel",
-     "from_period": "Oct 27, 2026",
-     "to": "$99.64 a barrel",
-     "to_period": "Nov 3, 2026",
-     "move": "-3.6%"
-    }
-   ],
-   "fed": [
-    {
-     "title": "Summary of the RTGS CHAPS Industry Forum - 13 October 2026",
-     "date": "2026-11-04",
-     "url": "https://www.bankofengland.co.uk/minutes/2026/october/rtgs-chaps-industry-forum-13-october-2026"
-    },
-    {
-     "title": "Data and analytics transformation at the Bank of England to enable, equip and empower − speech by Ben Martin",
-     "date": "2026-11-04",
-     "url": "https://www.bankofengland.co.uk/speech/2026/november/ben-martin-speech-at-data-ai-conference-europe-2026"
-    },
-    {
-     "title": "Response to the RPIB consultation on the Design of the Future Retail Payments Infrastructure",
-     "date": "2026-11-04",
-     "url": "https://www.bankofengland.co.uk/paper/2026/cp/response-to-the-rpib-consultation"
-    }
-   ],
-   "verdict": {
-    "from_text": "HOLD (hold 50% / raise 47% / cut 3%)",
-    "to_text": "HOLD (hold 55% / raise 40% / cut 5%)"
-   },
-   "ai_written": true
   }
  ],
  "qa": {
   "data_errors": [],
   "ai_errors": [],
   "sources_read": [
+   {
+    "title": "Minutes of the Money Market Committee meeting – December 2026",
+    "date": "2026-12-21",
+    "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026"
+   },
    {
     "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
     "date": "2026-12-18",
@@ -3281,11 +3258,6 @@
     "title": "Monetary Policy Committee dates for 2028",
     "date": "2026-12-17",
     "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028"
-   },
-   {
-    "title": "Index-linked Treasury Stock",
-    "date": "2026-12-16",
-    "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026"
    },
    {
     "title": "Five reasons for 50 − speech by Catherine L. Mann",
@@ -3352,6 +3324,6 @@
    "automatic": 25,
    "manual": 14
   },
-  "ai_ran": false
+  "ai_ran": true
  }
 }

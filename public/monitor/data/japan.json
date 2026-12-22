@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "japan",
- "asof_date": "2026-12-20",
- "asof_label": "Dec 20, 2026",
- "generated_at": "2026-12-20T21:39:40.186Z",
- "data_updated_at": "2026-12-20T21:39:40.186Z",
- "narrative_updated_at": "2026-12-18T22:05:53.254Z",
+ "asof_date": "2026-12-21",
+ "asof_label": "Dec 21, 2026",
+ "generated_at": "2026-12-22T00:43:19.781Z",
+ "data_updated_at": "2026-12-22T00:43:19.781Z",
+ "narrative_updated_at": "2026-12-22T00:43:19.781Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
   "calendar_label": "Official BoJ meeting schedule",
   "who": "The Bank of Japan (“the BoJ”), Japan's central bank. Its 9-person voting group is called the Policy Board: Governor Ueda Kazuo, two Deputy Governors (Himino Ryozo and Uchida Shinichi) and six other members.",
-  "days_to_decision": 33
+  "days_to_decision": 32
  },
  "kpis": [
   {
    "label": "BoJ interest rate",
    "value": "1.25%",
    "note": "",
-   "period": "Dec 16, 2026",
+   "period": "Dec 20, 2026",
    "source": "BoJ",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918b.pdf"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "2.70%",
+   "value": "2.74%",
    "note": "",
-   "period": "Dec 17, 2026",
+   "period": "Dec 21, 2026",
    "source": "Ministry of Finance",
    "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
   }
@@ -605,12 +605,12 @@
    "source": "BoJ",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918b.pdf",
    "value": "1.25%",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "1.25% (Dec 15, 2026)",
+   "period": "Dec 20, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "1.25% (Dec 19, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-20",
    "raw": {
     "v": 1.25
    },
@@ -641,15 +641,15 @@
    "name": "2-year government bond rate",
    "source": "Ministry of Finance",
    "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "value": "1.86%",
-   "period": "Dec 17, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "1.82% (Dec 16, 2026)",
+   "value": "1.87%",
+   "period": "Dec 21, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "1.87% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-21",
    "raw": {
-    "v": 1.865
+    "v": 1.871
    },
    "estimate": false
   },
@@ -659,15 +659,15 @@
    "name": "10-year government bond rate",
    "source": "Ministry of Finance",
    "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "value": "2.70%",
-   "period": "Dec 17, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "2.61% (Dec 16, 2026)",
+   "value": "2.74%",
+   "period": "Dec 21, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "2.73% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-21",
    "raw": {
-    "v": 2.701
+    "v": 2.744
    },
    "estimate": false
   },
@@ -677,15 +677,15 @@
    "name": "30-year government bond rate",
    "source": "Ministry of Finance",
    "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "value": "3.94%",
-   "period": "Dec 17, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "3.87% (Dec 16, 2026)",
+   "value": "3.98%",
+   "period": "Dec 21, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "3.95% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-21",
    "raw": {
-    "v": 3.939
+    "v": 3.977
    },
    "estimate": false
   },
@@ -714,15 +714,15 @@
    "name": "Yen per US dollar",
    "source": "BoJ",
    "url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261009.pdf",
-   "value": "¥161.75",
-   "period": "Dec 16, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "¥161.95 (Dec 15, 2026)",
+   "value": "¥161.30",
+   "period": "Dec 18, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "¥162.04 (Dec 17, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-18",
    "raw": {
-    "v": 161.75
+    "v": 161.3
    },
    "estimate": false
   },
@@ -747,7 +747,7 @@
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "value": "$83.33  a barrel",
    "period": "Dec 15, 2026",
-   "released": "Dec 17, 2026",
+   "released": "Dec 16, 2026",
    "previous": "$84.28 (Dec 14, 2026)",
    "tag": "secondary",
    "manual": false,
@@ -766,7 +766,7 @@
    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
    "value": "$77.73  a barrel",
    "period": "Dec 15, 2026",
-   "released": "Dec 17, 2026",
+   "released": "Dec 16, 2026",
    "previous": "$79.19 (Dec 14, 2026)",
    "tag": "secondary",
    "manual": false,
@@ -894,7 +894,7 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
+   "headline": "No important new policy changes since the December meeting, as the BoJ maintains its rate at 1.25%.",
    "items": []
   },
   "verdict": {
@@ -924,7 +924,7 @@
    },
    {
     "title": "Right now, the price picture is firming",
-    "html": "Consumer prices have pushed above the 2% target. In November, consumer prices without fresh food (the BoJ's main measure, often called “core CPI”) rose to <strong>2.6%</strong> on a year earlier (<a href=\"https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html\" target=\"_blank\" rel=\"noopener noreferrer\">Statistics Bureau</a>). In simple terms: a basket of everyday things that cost ¥10,000 a year ago now costs about <strong>¥10,260</strong>.\n\nUnderneath, cost pressures remain visible. Energy prices rose <strong>7.7%</strong> in November, and the yen trades near <strong>¥161.75 per US dollar</strong>. Together these make imports expensive: prices Japanese companies pay for imports were up <strong>28.0%</strong> in yen terms in November, and prices companies charge each other were up <strong>7.7%</strong> (BoJ)."
+    "html": "Consumer prices have pushed above the 2% target. In November, consumer prices without fresh food (the BoJ's main measure, often called “core CPI”) rose to <strong>2.6%</strong> on a year earlier (<a href=\"https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html\" target=\"_blank\" rel=\"noopener noreferrer\">Statistics Bureau</a>). In simple terms: a basket of everyday things that cost ¥10,000 a year ago now costs about <strong>¥10,260</strong>.\n\nUnderneath, cost pressures remain visible. Energy prices rose <strong>7.7%</strong> in November, and the yen trades near <strong>¥161.30 per US dollar</strong>. Together these make imports expensive: prices Japanese companies pay for imports were up <strong>28.0%</strong> in yen terms in November, and prices companies charge each other were up <strong>7.7%</strong> (BoJ)."
    },
    {
     "title": "So the BoJ has been pressing the brake, step by step",
@@ -932,11 +932,11 @@
    },
    {
     "title": "Reasons the BoJ might wait",
-    "html": "<ul><li><strong>It just held.</strong> The BoJ kept rates steady at 1.25% at its December meeting.</li><li><strong>The economy is growing only slowly.</strong> Household spending and business investment remain subdued.</li><li><strong>The market already pressed the brake.</strong> The 10-year government bond rate has risen to about 2.70%, so home loans and company borrowing have already become more expensive.</li></ul>"
+    "html": "<ul><li><strong>It just held.</strong> The BoJ kept rates steady at 1.25% at its December meeting.</li><li><strong>The economy is growing only slowly.</strong> Household spending and business investment remain subdued.</li><li><strong>The market already pressed the brake.</strong> The 10-year government bond rate has risen to about 2.74%, so home loans and company borrowing have already become more expensive.</li></ul>"
    },
    {
     "title": "Reasons the BoJ might raise soon",
-    "html": "<ul><li><strong>Core inflation is above target.</strong> National core CPI reached 2.6% in November.</li><li><strong>Price pressure in the pipeline.</strong> Import prices up 28.0% and business prices up 7.7% usually reach shop shelves later.</li><li><strong>The weak yen.</strong> At about ¥161.75 per dollar, the yen makes imported food and fuel dearer.</li></ul>"
+    "html": "<ul><li><strong>Core inflation is above target.</strong> National core CPI reached 2.6% in November.</li><li><strong>Price pressure in the pipeline.</strong> Import prices up 28.0% and business prices up 7.7% usually reach shop shelves later.</li><li><strong>The weak yen.</strong> At about ¥161.30 per dollar, the yen makes imported food and fuel dearer.</li></ul>"
    },
    {
     "title": "Weighing both sides",
@@ -945,8 +945,8 @@
      "left": [
       "Core CPI rose to 2.6% in November",
       "Import prices up 28.0%, business prices up 7.7%",
-      "Yen near ¥161.75 per dollar",
-      "10-year bond yields up to 2.70%"
+      "Yen near ¥161.30 per dollar",
+      "10-year bond yields up to 2.74%"
      ],
      "right_title": "Pulls toward Hold now",
      "right": [
@@ -1101,7 +1101,7 @@
     "for": [
      "<strong>Recent rate decision.</strong> The BoJ held steady at 1.25% in December.",
      "<strong>Weak spending and investment.</strong> Growth indicators suggest caution.",
-     "<strong>Yields have risen.</strong> The 10-year bond rate has climbed to 2.70%."
+     "<strong>Yields have risen.</strong> The 10-year bond rate has climbed to 2.74%."
     ],
     "against": [
      "<strong>Core CPI is 2.6%.</strong> Inflation has moved further above the 2% goal.",
@@ -1160,8 +1160,8 @@
    "other_title": "Other things that could move our view",
    "other": [
     "<strong>Oil and the Middle East.</strong> Brent oil remains elevated around $83.33 a barrel. A new jump would raise the chance of a rate rise.",
-    "<strong>The yen.</strong> The yen is around ¥161.75 per dollar. A slide well past ¥160 would add import price pressure.",
-    "<strong>Long-term bond rates.</strong> The 10-year rate is about 2.70%. A sharp further rise would tighten financial conditions on its own."
+    "<strong>The yen.</strong> The yen is around ¥161.30 per dollar. A slide well past ¥160 would add import price pressure.",
+    "<strong>Long-term bond rates.</strong> The 10-year rate is about 2.74%. A sharp further rise would tighten financial conditions on its own."
    ]
   },
   "report_card": [
@@ -1197,7 +1197,7 @@
     "grade": "amber",
     "one": "Long-term borrowing costs are high and the yen is weak.",
     "look": "Government bond yields, yen exchange rate, and financial conditions.",
-    "why": "The 10-year yield is near 2.70% and the yen trades near ¥161.75 per dollar.",
+    "why": "The 10-year yield is near 2.74% and the yen trades near ¥161.30 per dollar.",
     "change": "A disorderly jump in bond rates or sharp yen weakness -> red.",
     "matters": "High bond rates argue for patience; a weak yen argues for vigilance."
    }
@@ -1375,19 +1375,19 @@
     "now_label": "Elevated",
     "now_tone": "mixed",
     "what": "yield on 2-year government bonds.",
-    "why": "at 1.86% on December 17."
+    "why": "at 1.87% on December 21."
    },
    "10_year_government_bond_rate": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "yield on 10-year government bonds.",
-    "why": "at 2.70% on December 17."
+    "why": "at 2.74% on December 21."
    },
    "30_year_government_bond_rate": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "yield on 30-year government bonds.",
-    "why": "at 3.94% on December 17."
+    "why": "at 3.98% on December 21."
    },
    "10_year_rate_monthly_average": {
     "now_label": "Elevated",
@@ -1399,7 +1399,7 @@
     "now_label": "Weak yen",
     "now_tone": "bad",
     "what": "yen exchange rate against the dollar.",
-    "why": "at ¥161.75 on December 16."
+    "why": "at ¥161.30 on December 18."
    },
    "exchange_rate_assumed_by_big_exporters": {
     "now_label": "Below market",
@@ -1445,6 +1445,23 @@
    }
   },
   "said": [
+   {
+    "n": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
+    "v": "IMES Research Paper released",
+    "p": "December research",
+    "r": "2026-12-21",
+    "pv": "Change in the Guideline for Money Market Operations",
+    "s": "BoJ",
+    "u": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+    "now": [
+     "now-info",
+     "Research paper published"
+    ],
+    "w": [
+     "What it said: research paper examining monetary-fiscal nexus and unintended equilibria.",
+     "Why it matters: provides academic and technical perspective on macroeconomic policy interactions."
+    ]
+   },
    {
     "n": "Change in the Guideline for Money Market Operations",
     "v": "BoJ held policy rate at 1.25%",
@@ -1545,23 +1562,6 @@
     "w": [
      "What it said: official statistics detailing settlement fails in Japanese government bonds for November.",
      "Why it matters: provides insight into market functioning and liquidity conditions in Japanese debt markets."
-    ]
-   },
-   {
-    "n": "Corporate Goods Price Index (Nov.)",
-    "v": "Corporate Goods Price Index released for November",
-    "p": "November data release",
-    "r": "2026-12-09",
-    "pv": "Money Stock (Nov.)",
-    "s": "BoJ",
-    "u": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
-    "now": [
-     "now-info",
-     "CGPI data published"
-    ],
-    "w": [
-     "What it said: official monthly statistics showing corporate goods prices rose +7.7% vs a year ago in November.",
-     "Why it matters: measures pipeline inflation pressures that eventually reach consumer prices."
     ]
    }
   ],
@@ -1700,8 +1700,8 @@
     "Aug"
    ],
    "10-yr": [
-    "2.70%",
-    "Dec 17"
+    "2.74%",
+    "Dec 21"
    ]
   },
   "rate_label": "Current BoJ rate",
@@ -1834,6 +1834,32 @@
   "It does not seem to be accelerating at a speed that could lead the Bank to fall behind the curve"
  ],
  "changelog": [
+  {
+   "date": "2026-12-21",
+   "date_label": "Dec 21, 2026",
+   "since": "2026-12-20",
+   "since_label": "Dec 20, 2026",
+   "summary": {
+    "headline": "No important new policy changes since the December meeting, as the BoJ maintains its rate at 1.25%.",
+    "items": []
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
+     "date": "2026-12-21",
+     "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm"
+    },
+    {
+     "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
+     "date": "2026-12-21",
+     "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-18",
    "date_label": "Dec 18, 2026",
@@ -3307,53 +3333,6 @@
    ],
    "verdict": null,
    "ai_written": true
-  },
-  {
-   "date": "2026-10-22",
-   "date_label": "Oct 22, 2026",
-   "since": "2026-10-21",
-   "since_label": "Oct 21, 2026",
-   "summary": {
-    "headline": "Here is what is new since the last update.",
-    "items": [
-     "New official item: <a href=\"http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261020.xlsx\" target=\"_blank\" rel=\"noopener noreferrer\">Japanese Government Bonds Held by the Bank of Japan</a> (2026-10-22).",
-     "New official item: <a href=\"http://www.boj.or.jp/en/research/research_data/reri/index.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Developments in Real Exports and Real Imports</a> (2026-10-22).",
-     "New official item: <a href=\"http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261020.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Bank of Japan Accounts (October 20)</a> (2026-10-22).",
-     "New official item: <a href=\"http://www.boj.or.jp/en/statistics/dl/loan/loos/release/loos2610.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Senior Loan Officer Opinion Survey (Oct.)</a> (2026-10-21).",
-     "New official item: <a href=\"http://www.boj.or.jp/en/statistics/bis/repo/index.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Statistics on Securities Financing Transactions in Japan</a> (2026-10-21)."
-    ]
-   },
-   "data": [],
-   "market": [],
-   "fed": [
-    {
-     "title": "Japanese Government Bonds Held by the Bank of Japan",
-     "date": "2026-10-22",
-     "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261020.xlsx"
-    },
-    {
-     "title": "Developments in Real Exports and Real Imports",
-     "date": "2026-10-22",
-     "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm"
-    },
-    {
-     "title": "Bank of Japan Accounts (October 20)",
-     "date": "2026-10-22",
-     "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261020.htm"
-    },
-    {
-     "title": "Senior Loan Officer Opinion Survey (Oct.)",
-     "date": "2026-10-21",
-     "url": "http://www.boj.or.jp/en/statistics/dl/loan/loos/release/loos2610.pdf"
-    },
-    {
-     "title": "Statistics on Securities Financing Transactions in Japan",
-     "date": "2026-10-21",
-     "url": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm"
-    }
-   ],
-   "verdict": null,
-   "ai_written": false
   }
  ],
  "qa": {
@@ -3361,14 +3340,19 @@
   "ai_errors": [],
   "sources_read": [
    {
-    "title": "Change in the Guideline for Money Market Operations",
-    "date": "2026-12-18",
-    "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
+    "date": "2026-12-21",
+    "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm"
    },
    {
-    "title": "Amendment to \"Principal Terms and Conditions of Complementary Deposit Facility\"",
-    "date": "2026-12-18",
-    "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf"
+    "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
+    "date": "2026-12-21",
+    "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm"
+   },
+   {
+    "title": "Statistics on Securities Financing Transactions in Japan",
+    "date": "2026-12-20",
+    "url": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm"
    },
    {
     "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
@@ -3384,17 +3368,12 @@
     "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
     "date": "2026-12-16",
     "url": "http://www.boj.or.jp/en/statistics/sj/sj.htm"
-   },
-   {
-    "title": "BOJ Current Account Balances by Sector (Nov.)",
-    "date": "2026-12-16",
-    "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx"
    }
   ],
   "coverage": {
    "automatic": 27,
    "manual": 13
   },
-  "ai_ran": false
+  "ai_ran": true
  }
 }

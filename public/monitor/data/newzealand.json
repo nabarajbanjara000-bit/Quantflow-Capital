@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "newzealand",
- "asof_date": "2026-12-20",
- "asof_label": "Dec 20, 2026",
- "generated_at": "2026-12-20T21:41:50.640Z",
- "data_updated_at": "2026-12-20T21:41:50.640Z",
- "narrative_updated_at": "2026-12-20T21:41:50.640Z",
+ "asof_date": "2026-12-21",
+ "asof_label": "Dec 21, 2026",
+ "generated_at": "2026-12-22T00:50:15.943Z",
+ "data_updated_at": "2026-12-22T00:50:15.943Z",
+ "narrative_updated_at": "2026-12-22T00:50:15.943Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -62,9 +62,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "4.71%",
+   "value": "4.72%",
    "note": "",
-   "period": "Dec 18, 2026",
+   "period": "Dec 22, 2026",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield"
   }
@@ -557,12 +557,12 @@
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/3-month-bill-yield",
    "value": "3.35%",
-   "period": "Dec 18, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "3.37% (Dec 17, 2026)",
+   "period": "Dec 21, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "3.35% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-21",
    "raw": {
     "v": 3.35
    },
@@ -574,15 +574,15 @@
    "name": "2-year government bond yield",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/2-year-note-yield",
-   "value": "3.91%",
-   "period": "Dec 18, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "3.85% (Dec 17, 2026)",
+   "value": "3.93%",
+   "period": "Dec 21, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "3.93% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-21",
    "raw": {
-    "v": 3.91
+    "v": 3.93
    },
    "estimate": false
   },
@@ -592,15 +592,15 @@
    "name": "10-year government bond yield",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield",
-   "value": "4.71%",
-   "period": "Dec 18, 2026",
-   "released": "Detected Dec 18, 2026",
-   "previous": "4.66% (Dec 17, 2026)",
+   "value": "4.72%",
+   "period": "Dec 22, 2026",
+   "released": "Detected Dec 21, 2026",
+   "previous": "4.71% (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-22",
    "raw": {
-    "v": 4.714
+    "v": 4.72
    },
    "estimate": false
   },
@@ -712,12 +712,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.25%",
-   "period": "Dec 20, 2026",
-   "released": "Dec 20, 2026",
-   "previous": "4.25% (Dec 19, 2026)",
+   "period": "Dec 21, 2026",
+   "released": "Dec 21, 2026",
+   "previous": "4.25% (Dec 20, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-20",
+   "latest_date": "2026-12-21",
    "raw": {
     "v": 4.25
    },
@@ -733,13 +733,14 @@
    "period": "Dec 20, 2026",
    "released": "Detected Dec 20, 2026",
    "previous": "2.50% (Dec 19, 2026)",
-   "tag": "official",
+   "tag": "old",
    "manual": false,
    "latest_date": "2026-12-20",
    "raw": {
     "v": 2.5
    },
-   "estimate": false
+   "estimate": false,
+   "note": "Could not refresh today; showing last collected value."
   },
   "nz_dollar_in_australian_dollars": {
    "id": "nz_dollar_in_australian_dollars",
@@ -1595,8 +1596,8 @@
     "Q3"
    ],
    "10-yr": [
-    "4.71%",
-    "Dec 18"
+    "4.72%",
+    "Dec 22"
    ]
   },
   "rate_label": "Current OCR",
@@ -2789,6 +2790,7 @@
  "qa": {
   "data_errors": [
    "nz_dollar_in_us_dollars: HTTP 400 for https://api.stlouisfed.org/fred/series/observations?series_id=DEXNZUS&api_key=***&file_type=json&sort_order=desc&limit=40",
+   "ecb_deposit_rate: fetch timed out after 90s",
    "page https://www.rbnz.govt.nz/news-and-events/news/2026/12/first-deposit-takers-act-enforcement-action: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/12/first-deposit-takers-act-enforcement-action",
    "page https://www.rbnz.govt.nz/news-and-events/news/2026/12/rbnz-encourages-new-zealanders-to-consider-second-banking-relationship-to-strengthen-resilience: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/12/rbnz-encourages-new-zealanders-to-consider-second-banking-relationship-to-strengthen-resilience",
    "page https://www.rbnz.govt.nz/news-and-events/news/2026/12/reserve-bank-confirms-acting-assistant-governor-appointments: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/12/reserve-bank-confirms-acting-assistant-governor-appointments",
