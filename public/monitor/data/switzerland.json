@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "switzerland",
- "asof_date": "2026-12-21",
- "asof_label": "Dec 21, 2026",
- "generated_at": "2026-12-22T00:51:28.666Z",
- "data_updated_at": "2026-12-22T00:51:28.666Z",
- "narrative_updated_at": "2026-12-17T22:13:13.234Z",
+ "asof_date": "2026-12-22",
+ "asof_label": "Dec 22, 2026",
+ "generated_at": "2026-12-22T23:15:44.568Z",
+ "data_updated_at": "2026-12-22T23:15:44.568Z",
+ "narrative_updated_at": "2026-12-22T23:15:44.568Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
   "calendar_label": "Official SNB time schedule",
   "who": "The Swiss National Bank (“the SNB”), Switzerland’s central bank. Decisions are taken by its <strong>Governing Board</strong>, just three people: Chairman Martin Schlegel, Vice Chairman Antoine Martin and Petra Tschudin. They decide together and publish no vote count.",
-  "days_to_decision": 87
+  "days_to_decision": 86
  },
  "kpis": [
   {
    "label": "SNB policy rate",
    "value": "0.00%",
    "note": "",
-   "period": "Dec 21, 2026",
+   "period": "Dec 22, 2026",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "0.570%",
+   "value": "0.599%",
    "note": "",
-   "period": "Dec 21, 2026",
+   "period": "Dec 22, 2026",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates"
   }
@@ -491,12 +491,12 @@
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
    "value": "0.00%",
-   "period": "Dec 21, 2026",
-   "released": "Detected Dec 21, 2026",
-   "previous": "0.00% (Dec 18, 2026)",
+   "period": "Dec 22, 2026",
+   "released": "Detected Dec 22, 2026",
+   "previous": "0.00% (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "raw": {
     "v": 0
    },
@@ -527,12 +527,12 @@
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
    "value": "-0.04%",
-   "period": "Dec 18, 2026",
-   "released": "Detected Dec 21, 2026",
-   "previous": "-0.04% (Dec 17, 2026)",
+   "period": "Dec 21, 2026",
+   "released": "Detected Dec 22, 2026",
+   "previous": "-0.04% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-21",
    "raw": {
     "v": -0.04
    },
@@ -544,15 +544,15 @@
    "name": "10-year Confederation bond yield",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "0.570%",
-   "period": "Dec 21, 2026",
-   "released": "Detected Dec 21, 2026",
-   "previous": "0.525% (Dec 18, 2026)",
+   "value": "0.599%",
+   "period": "Dec 22, 2026",
+   "released": "Detected Dec 22, 2026",
+   "previous": "0.570% (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "raw": {
-    "v": 0.57
+    "v": 0.599
    },
    "estimate": false
   },
@@ -562,15 +562,15 @@
    "name": "2-year Confederation bond yield",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/switzerland/2-year-note-yield",
-   "value": "0.24%",
-   "period": "Dec 21, 2026",
-   "released": "Detected Dec 21, 2026",
-   "previous": "0.23% (Dec 18, 2026)",
+   "value": "0.23%",
+   "period": "Dec 22, 2026",
+   "released": "Detected Dec 22, 2026",
+   "previous": "0.24% (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "raw": {
-    "v": 0.24
+    "v": 0.23
    },
    "estimate": false
   },
@@ -580,15 +580,15 @@
    "name": "Euro in francs",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "CHF 0.9285",
-   "period": "Dec 21, 2026",
-   "released": "Detected Dec 21, 2026",
-   "previous": "CHF 0.9298 (Dec 18, 2026)",
+   "value": "CHF 0.9267",
+   "period": "Dec 22, 2026",
+   "released": "Detected Dec 22, 2026",
+   "previous": "CHF 0.9285 (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "raw": {
-    "v": 0.9285
+    "v": 0.9267
    },
    "estimate": false
   },
@@ -598,15 +598,15 @@
    "name": "U.S. dollar in francs",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "CHF 0.8683",
-   "period": "Dec 21, 2026",
-   "released": "Detected Dec 21, 2026",
-   "previous": "CHF 0.8669 (Dec 18, 2026)",
+   "value": "CHF 0.8650",
+   "period": "Dec 22, 2026",
+   "released": "Detected Dec 22, 2026",
+   "previous": "CHF 0.8683 (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "raw": {
-    "v": 0.8683
+    "v": 0.865
    },
    "estimate": false
   },
@@ -723,13 +723,15 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
-   "items": []
+   "headline": "Balance of payments report shows current account surplus of CHF 20 billion in Q3 2026.",
+   "items": [
+    "<strong>Current account</strong> reached a surplus of CHF 20 billion in Q3 2026, up CHF 6 billion from Q3 2025, driven by goods trade and merchanting (released December 22, 2026)."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
    "headline": "HOLD",
-   "sub": "<strong>Keep the SNB policy rate where it is, at 0.00%.</strong> Inflation has risen to 1.5% in October, but the SNB's conditional forecast stays comfortably within the 0%–2% price stability zone through 2028.",
+   "sub": "<strong>Keep the SNB policy rate where it is, at 0.00%.</strong> Inflation has risen to 1.4% in November, but the SNB's conditional forecast stays comfortably within the 0%–2% price stability zone through 2028.",
    "probabilities": {
     "hold": 75,
     "raise": 20,
@@ -742,7 +744,7 @@
    },
    "confidence": "Medium",
    "confidence_note": "The SNB just held at 0% on December 10, 2026, and its forecast shows stable inflation, making another hold the most likely path for March 2027.",
-   "short_version": "Inflation rose to 1.5% in October, but remains inside the SNB's 0%–2% target zone. With the conditional forecast showing price stability continuing through 2028 at a 0% rate, the SNB left its policy rate at 0.00% on December 10, 2026.",
+   "short_version": "Inflation rose to 1.4% in November, but remains inside the SNB's 0%–2% target zone. With the conditional forecast showing price stability continuing through 2028 at a 0% rate, the SNB left its policy rate at 0.00% on December 10, 2026.",
    "card_why": "Inflation sits inside the SNB's target zone, keeping a rate hold as the most likely outcome for March.",
    "last_move": "Held at 0% on Dec 10, 2026 (previous move: cut to 0% on Jun 19, 2025)"
   },
@@ -753,7 +755,7 @@
    },
    {
     "title": "Inflation is rising, but stays inside the zone",
-    "html": "Consumer prices were <strong>1.5% higher</strong> in October than a year earlier, with a monthly increase of 0.2% (<a href=\"https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210\" target=\"_blank\" rel=\"noopener noreferrer\">SNB</a>). In simple terms: a basket of everyday things that cost <strong>CHF 100</strong> a year ago now costs about <strong>CHF 101.50</strong>. The SNB noted that besides oil products, the increase was mainly attributable to tourism, food, clothing, and consumer electronics (<a href=\"https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210\" target=\"_blank\" rel=\"noopener noreferrer\">SNB</a>).\n\nWhile inflation has ticked up from earlier in the year, it remains comfortably inside the SNB’s 0%–2% target zone. Oil products make up only about <strong>2%</strong> of the Swiss shopping basket, so energy shocks hit Swiss prices far less than elsewhere."
+    "html": "Consumer prices were <strong>1.4% higher</strong> in November than a year earlier, with a monthly change of −0.3% (<a href=\"https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210\" target=\"_blank\" rel=\"noopener noreferrer\">SNB</a>). In simple terms: a basket of everyday things that cost <strong>CHF 100</strong> a year ago now costs about <strong>CHF 101.40</strong>. The SNB noted that besides oil products, the increase was mainly attributable to tourism, food, clothing, and consumer electronics (<a href=\"https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210\" target=\"_blank\" rel=\"noopener noreferrer\">SNB</a>).\n\nWhile inflation has ticked up from earlier in the year, it remains comfortably inside the SNB’s 0%–2% target zone. Oil products make up only about <strong>2%</strong> of the Swiss shopping basket, so energy shocks hit Swiss prices far less than elsewhere."
    },
    {
     "title": "The SNB’s conditional forecast says policy is appropriate",
@@ -768,20 +770,20 @@
     "scale": {
      "left_title": "Pulls toward Raise",
      "left": [
-      "Inflation rose to 1.5% in October",
+      "Inflation rose to 1.4% in November",
       "SNB sees initial signs of broader inflation dynamics",
       "Global inflation remains above targets in many countries",
       "Economic momentum and capacity utilisation remain solid"
      ],
      "right_title": "Pulls toward Hold",
      "right": [
-      "Inflation at 1.5% is inside the 0%–2% target zone",
+      "Inflation at 1.4% is inside the 0%–2% target zone",
       "Conditional forecast shows price stability through 2028 at 0%",
       "Energy inflation expected to decline in the coming quarters",
       "Unemployment has changed little after rising previously"
      ]
     },
-    "html": "The Raise side is supported by the recent uptick in inflation to 1.5% and signs of broader price pressures. However, because the SNB's conditional forecast stays firmly inside the price stability zone with a 0% rate, and medium-term inflationary pressure has increased only slightly, holding is clearly the preferred choice. That is why we estimate <strong>75% Hold</strong>, <strong>20% Raise</strong>, and <strong>5% Cut</strong>."
+    "html": "The Raise side is supported by the recent uptick in inflation to 1.4% and signs of broader price pressures. However, because the SNB's conditional forecast stays firmly inside the price stability zone with a 0% rate, and medium-term inflationary pressure has increased only slightly, holding is clearly the preferred choice. That is why we estimate <strong>75% Hold</strong>, <strong>20% Raise</strong>, and <strong>5% Cut</strong>."
    },
    {
     "title": "What the SNB has been saying",
@@ -898,7 +900,7 @@
     "date_label": "December 10, 2026",
     "title": "Held at 0% at December assessment",
     "kind": "now",
-    "what": "The SNB left its policy rate unchanged at 0.00%, noting inflation rose to 1.5% in October but keeping the conditional forecast within the price stability range (0.7% for 2026, 0.9% for 2027, 0.9% for 2028).",
+    "what": "The SNB left its policy rate unchanged at 0.00%, noting inflation rose to 1.4% in November but keeping the conditional forecast within the price stability range (0.7% for 2026, 0.9% for 2027, 0.9% for 2028).",
     "why": "Broader inflation dynamics and energy prices pushed headline inflation up, but medium-term pressure increased only slightly.",
     "people": "SARON and policy rates remain at zero, supporting stable borrowing conditions.",
     "sources": [
@@ -917,13 +919,13 @@
     "title": "Hold: keep the rate at 0.00%",
     "meaning": "the SNB keeps its policy rate unchanged at 0.00%, maintaining appropriate monetary conditions while monitoring inflation and exchange rate developments.",
     "for": [
-     "<strong>Inflation is inside the target zone.</strong> At 1.5% in October, inflation is below the 2% upper limit.",
+     "<strong>Inflation is inside the target zone.</strong> At 1.4% in November, inflation is below the 2% upper limit.",
      "<strong>Conditional forecast supports a hold.</strong> Average annual inflation is forecast at 0.7% (2026), 0.9% (2027), and 0.9% (2028).",
      "<strong>Medium-term pressure is modest.</strong> The SNB noted that medium-term inflationary pressure has increased only slightly so far.",
      "<strong>Policy is appropriate.</strong> The SNB confirmed its stance ensures price stability over the medium term."
     ],
     "against": [
-     "Inflation has risen from 0.8% in August to 1.5% in October.",
+     "Inflation has risen from 0.8% in August to 1.4% in November.",
      "Initial signs of broader inflation dynamics and higher import pressure.",
      "Global inflation remains above central bank targets in many countries."
     ],
@@ -936,7 +938,7 @@
     "title": "Raise: up 0.25 points, to 0.25%",
     "meaning": "the SNB tightens policy by raising the policy rate to 0.25% if broader inflation dynamics accelerate faster than expected.",
     "for": [
-     "<strong>Rising headline inflation.</strong> Moving from 0.8% in August to 1.5% in October.",
+     "<strong>Rising headline inflation.</strong> Moving from 0.8% in August to 1.4% in November.",
      "<strong>Broader dynamics.</strong> The SNB sees initial signs of broader price pressures.",
      "<strong>Global tightening.</strong> Numerous central banks have tightened policy due to persistent global inflation."
     ],
@@ -957,7 +959,7 @@
      "A severe global shock or escalation in the Middle East driving safe-haven demand for the franc."
     ],
     "against": [
-     "Inflation is rising (1.5% in October), making cuts unwarranted.",
+     "Inflation is rising (1.4% in November), making cuts unwarranted.",
      "The SNB prefers foreign exchange market interventions to counter excessive franc appreciation."
     ],
     "everyday": "Banks might charge large depositors fees and borrowing costs would fall.",
@@ -993,8 +995,8 @@
    {
     "area": "Prices",
     "grade": "green",
-    "one": "Inflation rose to 1.5% in October, remaining inside the SNB's 0%–2% target zone.",
-    "look": "Consumer Price Index (CPI at +1.5%), core inflation, and the SNB conditional inflation forecast (0.7% for 2026, 0.9% for 2027 and 2028).",
+    "one": "Inflation rose to 1.4% in November, remaining inside the SNB's 0%–2% target zone.",
+    "look": "Consumer Price Index (CPI at +1.4%), core inflation, and the SNB conditional inflation forecast (0.7% for 2026, 0.9% for 2027 and 2028).",
     "why": "Inflation remains comfortably within the comfort zone, and the conditional forecast confirms price stability over the entire forecast horizon.",
     "change": "Headline moving above 2% → amber. Falling below zero → amber.",
     "matters": "Price stability within the comfort zone justifies keeping the policy rate at 0%."
@@ -1021,7 +1023,7 @@
     "area": "Money markets",
     "grade": "green",
     "one": "Money markets function smoothly with SARON aligned near the policy rate.",
-    "look": "SARON (−0.04%), 10-year Confederation bond yield (0.510%), and exchange rates (EUR/CHF 0.9306).",
+    "look": "SARON (−0.04%), 10-year Confederation bond yield (0.599%), and exchange rates (EUR/CHF 0.9267).",
     "why": "The policy rate transmission is working as intended, and the SNB remains ready to intervene in foreign exchange markets if necessary.",
     "change": "Dislocation in money markets or sharp franc appreciation → amber.",
     "matters": "Stable money markets ensure effective implementation of monetary policy."
@@ -1032,7 +1034,7 @@
     "now_label": "Inside the zone",
     "now_tone": "good",
     "what": "the Federal Statistical Office (FSO) CPI measure comparing prices to a year ago.",
-    "why": "at +1.5% in October, inflation sits within the SNB's 0%–2% target range."
+    "why": "at +1.4% in November, inflation sits within the SNB's 0%–2% target range."
    },
    "core_inflation": {
     "now_label": "Low and steady",
@@ -1170,7 +1172,7 @@
     "now_label": "0.00%",
     "now_tone": "info",
     "what": "the SNB's policy interest rate.",
-    "why": "maintained at 0.00% on December 17, 2026."
+    "why": "maintained at 0.00% on December 22, 2026."
    },
    "rate_on_banks_deposits_above_the_thres": {
     "now_label": "−0.25%",
@@ -1185,25 +1187,25 @@
     "why": "trades closely around the policy rate."
    },
    "10_year_confederation_bond_yield": {
-    "now_label": "0.510%",
+    "now_label": "0.599%",
     "now_tone": "info",
     "what": "long-term government borrowing cost.",
     "why": "reflects general market conditions."
    },
    "2_year_confederation_bond_yield": {
-    "now_label": "0.24%",
+    "now_label": "0.23%",
     "now_tone": "info",
     "what": "short-term government borrowing cost.",
     "why": "signals market expectations."
    },
    "euro_in_francs": {
-    "now_label": "CHF 0.9306",
+    "now_label": "CHF 0.9267",
     "now_tone": "info",
     "what": "exchange rate for one euro in Swiss francs.",
     "why": "influences import costs and monetary conditions."
    },
    "u_s_dollar_in_francs": {
-    "now_label": "CHF 0.8697",
+    "now_label": "CHF 0.8650",
     "now_tone": "info",
     "what": "exchange rate for one US dollar in Swiss francs.",
     "why": "affects dollar-denominated commodity prices."
@@ -1258,6 +1260,23 @@
    }
   },
   "said": [
+   {
+    "n": "Balance of payments release",
+    "v": "Swiss balance of payments and international investment position",
+    "p": "Q3 2026 report",
+    "r": "Dec 22, 2026",
+    "pv": "Dec 16 bulletin",
+    "s": "Swiss National Bank",
+    "u": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261222",
+    "now": [
+     "now-info",
+     "Balance of payments"
+    ],
+    "w": [
+     "What it said: In Q3 2026, the current account balance was CHF 20 billion, up CHF 6 billion on the same quarter in 2025.",
+     "Why it matters: Highlights continued strength in external trade and investment income for Switzerland."
+    ]
+   },
    {
     "n": "Quarterly Bulletin 4/2026",
     "v": "Quarterly Bulletin 4/2026 release",
@@ -1364,7 +1383,7 @@
   "gaps": [
    "<strong>Market odds for March 2027.</strong> We found no official source for market-implied rate expectations from overnight swaps for the next meeting. <em>Why it matters:</em> we cannot directly compare our probabilities with market pricing.",
    "<strong>Currency interventions.</strong> Precise figures for recent foreign exchange interventions are published with a delay. <em>Why it matters:</em> interventions are the SNB's second policy tool.",
-   "<strong>How we gathered data:</strong> data was gathered on December 17, 2026 with official SNB press releases and web tools."
+   "<strong>How we gathered data:</strong> data was gathered on December 22, 2026 with official SNB press releases and web tools."
   ],
   "group_intros": {
    "prices": "These numbers tell us how fast things are getting more expensive. The SNB counts prices as stable when consumer prices rise by less than 2% a year and do not fall: a comfort zone of 0% to 2%. Unlike most countries on this site, Swiss inflation is low.",
@@ -1495,8 +1514,8 @@
     "Sep"
    ],
    "10-yr": [
-    "0.570%",
-    "Dec 21"
+    "0.599%",
+    "Dec 22"
    ]
   },
   "rate_label": "Current SNB policy rate",
@@ -1593,6 +1612,29 @@
   "Inflation has risen further in recent months. On the one hand, this is attributable to higher energy prices. On the other hand, we are seeing initial signs of broader inflation dynamics."
  ],
  "changelog": [
+  {
+   "date": "2026-12-22",
+   "date_label": "Dec 22, 2026",
+   "since": "2026-12-21",
+   "since_label": "Dec 21, 2026",
+   "summary": {
+    "headline": "Balance of payments report shows current account surplus of CHF 20 billion in Q3 2026.",
+    "items": [
+     "<strong>Current account</strong> reached a surplus of CHF 20 billion in Q3 2026, up CHF 6 billion from Q3 2025, driven by goods trade and merchanting (released December 22, 2026)."
+    ]
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "2026-12-22 - Swiss balance of payments and international investment position",
+     "date": "2026-12-22",
+     "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261222"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-17",
    "date_label": "Dec 17, 2026",
@@ -2121,6 +2163,11 @@
   "ai_errors": [],
   "sources_read": [
    {
+    "title": "2026-12-22 - Swiss balance of payments and international investment position",
+    "date": "2026-12-22",
+    "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261222"
+   },
+   {
     "title": "2026-12-15 - Management takeover of Landqart AG",
     "date": "2026-12-15",
     "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261215"
@@ -2146,11 +2193,6 @@
     "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
    },
    {
-    "title": "2026-11-24 - Exploratory project for a Swiss Financial Ledger",
-    "date": "2026-11-24",
-    "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261124_2"
-   },
-   {
     "title": "2026-12-16 - Quarterly Bulletin 4/2026",
     "date": "2026-12-16",
     "url": "https://www.snb.ch/en/publications/quarterly-bulletin/2026/quartbul_2026_4_komplett"
@@ -2170,6 +2212,6 @@
    "automatic": 10,
    "manual": 28
   },
-  "ai_ran": false
+  "ai_ran": true
  }
 }

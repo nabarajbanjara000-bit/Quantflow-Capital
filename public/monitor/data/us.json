@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "us",
- "asof_date": "2026-12-21",
- "asof_label": "Dec 21, 2026",
- "generated_at": "2026-12-22T00:41:36.940Z",
- "data_updated_at": "2026-12-22T00:41:36.940Z",
- "narrative_updated_at": "2026-12-22T00:41:36.940Z",
+ "asof_date": "2026-12-22",
+ "asof_label": "Dec 22, 2026",
+ "generated_at": "2026-12-22T23:10:33.015Z",
+ "data_updated_at": "2026-12-22T23:10:33.015Z",
+ "narrative_updated_at": "2026-12-22T23:10:33.015Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "calendar_label": "Official Fed meeting calendar",
   "who": "The Federal Reserve (“the Fed”), America's central bank. Its 12-person voting group is called the FOMC (Federal Open Market Committee).",
-  "days_to_decision": 37
+  "days_to_decision": 36
  },
  "kpis": [
   {
    "label": "Fed interest rate",
    "value": "4.00% – 4.25%",
    "note": "",
-   "period": "In effect Dec 21, 2026",
+   "period": "In effect Dec 22, 2026",
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
   },
@@ -70,7 +70,7 @@
    "label": "10-year bond rate",
    "value": "5.02%",
    "note": "",
-   "period": "Dec 21, 2026",
+   "period": "Dec 22, 2026",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610"
   }
@@ -178,7 +178,7 @@
    "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "value": "+3.7% vs a year ago",
    "period": "Nov 2026 (−0.1% in the month)",
-   "released": "Dec 17, 2026",
+   "released": "Dec 10, 2026",
    "previous": "+0.4% in the month (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -197,7 +197,7 @@
    "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "value": "+2.9% vs a year ago",
    "period": "Nov 2026 (+0.2% in the month)",
-   "released": "Dec 17, 2026",
+   "released": "Dec 10, 2026",
    "previous": "+0.3% in the month (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -216,7 +216,7 @@
    "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "value": "+14.1% vs a year ago",
    "period": "Nov 2026 (−4.6% in the month)",
-   "released": "Dec 17, 2026",
+   "released": "Dec 10, 2026",
    "previous": "+0.7% in the month (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -235,7 +235,7 @@
    "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "value": "+3.7% vs a year ago",
    "period": "Nov 2026 (+0.4% in the month)",
-   "released": "Dec 17, 2026",
+   "released": "Dec 10, 2026",
    "previous": "+0.3% in the month (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -292,7 +292,7 @@
    "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
    "value": "+5.7% vs a year ago",
    "period": "Nov 2026 (−0.1% in the month)",
-   "released": "Dec 17, 2026",
+   "released": "Dec 15, 2026",
    "previous": "+6.3% a year; +0.1% in the month (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -309,15 +309,15 @@
    "name": "10-year inflation expectation (from bond markets)",
    "source": "FRED (St. Louis Fed)",
    "url": "https://fred.stlouisfed.org/series/T10YIE",
-   "value": "2.15%",
-   "period": "Dec 21, 2026",
-   "released": "Dec 21, 2026",
-   "previous": "2.14% (Dec 18, 2026)",
+   "value": "2.16%",
+   "period": "Dec 22, 2026",
+   "released": "Dec 22, 2026",
+   "previous": "2.15% (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "raw": {
-    "v": 2.15
+    "v": 2.16
    },
    "estimate": false
   },
@@ -329,7 +329,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "−6,000",
    "period": "Nov 2026",
-   "released": "Dec 17, 2026",
+   "released": "Dec 4, 2026",
    "previous": "+144,000 (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -348,7 +348,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "4.0%",
    "period": "Nov 2026",
-   "released": "Dec 17, 2026",
+   "released": "Dec 4, 2026",
    "previous": "4.1% (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -366,7 +366,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "+3.0% vs a year ago",
    "period": "Nov 2026 (+0.2% in the month)",
-   "released": "Dec 17, 2026",
+   "released": "Dec 4, 2026",
    "previous": "+3.2% a year; +0.4% in the month (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -385,7 +385,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "61.8%",
    "period": "Nov 2026",
-   "released": "Dec 17, 2026",
+   "released": "Dec 4, 2026",
    "previous": "61.9% (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -439,7 +439,7 @@
    "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
    "value": "7.7 million",
    "period": "Oct 2026",
-   "released": "Dec 17, 2026",
+   "released": "Dec 1, 2026",
    "previous": "7.5 million (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -457,7 +457,7 @@
    "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
    "value": "2.1%",
    "period": "Oct 2026",
-   "released": "Dec 17, 2026",
+   "released": "Dec 1, 2026",
    "previous": "2.2% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -511,7 +511,7 @@
    "url": "https://www.census.gov/retail/sales.html",
    "value": "+0.0% in the month",
    "period": "Nov 2026 (+6.2% vs a year ago)",
-   "released": "Dec 17, 2026",
+   "released": "Dec 16, 2026",
    "previous": "+0.3% (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -530,7 +530,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "−0.0% in the month",
    "period": "Oct 2026",
-   "released": "Dec 17, 2026",
+   "released": "Nov 25, 2026",
    "previous": "+0.1% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -583,12 +583,12 @@
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
    "value": "4.00% – 4.25%",
-   "period": "In effect Dec 21, 2026",
+   "period": "In effect Dec 22, 2026",
    "released": "Changed Dec 10, 2026",
    "previous": "3.75% – 4.00% (before Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "raw": {
     "lo": 4,
     "hi": 4.25,
@@ -605,12 +605,12 @@
    "source": "Federal Reserve Bank of New York",
    "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "value": "4.14%",
-   "period": "Dec 18, 2026",
-   "released": "Dec 21, 2026",
-   "previous": "4.14% (Dec 17, 2026)",
+   "period": "Dec 21, 2026",
+   "released": "Dec 22, 2026",
+   "previous": "4.14% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-21",
    "raw": {
     "v": 4.14
    },
@@ -623,12 +623,12 @@
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
    "value": "4.45%",
-   "period": "Dec 21, 2026",
-   "released": "Detected Dec 21, 2026",
-   "previous": "4.42% (Dec 18, 2026)",
+   "period": "Dec 22, 2026",
+   "released": "Detected Dec 22, 2026",
+   "previous": "4.45% (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "raw": {
     "v": 4.45
    },
@@ -640,15 +640,15 @@
    "name": "2-year Treasury yield",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "4.86%",
-   "period": "Dec 21, 2026",
-   "released": "Detected Dec 21, 2026",
-   "previous": "4.81% (Dec 18, 2026)",
+   "value": "4.85%",
+   "period": "Dec 22, 2026",
+   "released": "Detected Dec 22, 2026",
+   "previous": "4.86% (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "raw": {
-    "v": 4.86
+    "v": 4.85
    },
    "estimate": false
   },
@@ -659,12 +659,12 @@
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
    "value": "5.02%",
-   "period": "Dec 21, 2026",
-   "released": "Detected Dec 21, 2026",
-   "previous": "4.98% (Dec 18, 2026)",
+   "period": "Dec 22, 2026",
+   "released": "Detected Dec 22, 2026",
+   "previous": "5.02% (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "raw": {
     "v": 5.02
    },
@@ -677,12 +677,12 @@
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
    "value": "5.41%",
-   "period": "Dec 21, 2026",
-   "released": "Detected Dec 21, 2026",
-   "previous": "5.37% (Dec 18, 2026)",
+   "period": "Dec 22, 2026",
+   "released": "Detected Dec 22, 2026",
+   "previous": "5.41% (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "raw": {
     "v": 5.41
    },
@@ -694,15 +694,15 @@
    "name": "High-yield credit spread",
    "source": "FRED / ICE BofA",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "value": "3.65%",
-   "period": "Dec 18, 2026",
-   "released": "Dec 21, 2026",
-   "previous": "3.71% (Dec 17, 2026)",
+   "value": "3.57%",
+   "period": "Dec 21, 2026",
+   "released": "Dec 22, 2026",
+   "previous": "3.65% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-21",
    "raw": {
-    "v": 3.65
+    "v": 3.57
    },
    "estimate": false
   },
@@ -714,7 +714,7 @@
    "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
    "value": "Median 3.6%",
    "period": "End of 2029",
-   "released": "Dec 17, 2026",
+   "released": "Dec 9, 2026",
    "previous": "—",
    "tag": "official",
    "manual": false,
@@ -745,7 +745,7 @@
    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
    "value": "$77.73 a barrel",
    "period": "Dec 15, 2026",
-   "released": "Dec 17, 2026",
+   "released": "Dec 16, 2026",
    "previous": "$79.19 (Dec 14, 2026)",
    "tag": "official",
    "manual": false,
@@ -761,15 +761,15 @@
    "name": "U.S. gasoline, regular",
    "source": "EIA",
    "url": "https://www.eia.gov/petroleum/gasdiesel/",
-   "value": "$3.393 a gallon",
-   "period": "Week ending Dec 14, 2026",
-   "released": "Dec 17, 2026",
-   "previous": "$3.464 (Week ending Dec 7, 2026)",
+   "value": "$3.324 a gallon",
+   "period": "Week ending Dec 21, 2026",
+   "released": "Dec 22, 2026",
+   "previous": "$3.393 (Week ending Dec 14, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-14",
+   "latest_date": "2026-12-21",
    "raw": {
-    "v": 3.393
+    "v": 3.324
    },
    "estimate": false
   },
@@ -780,12 +780,12 @@
    "source": "ECB via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.50%",
-   "period": "Dec 21, 2026",
-   "released": "Dec 21, 2026",
-   "previous": "2.50% (Dec 20, 2026)",
+   "period": "Dec 22, 2026",
+   "released": "Dec 22, 2026",
+   "previous": "2.50% (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "raw": {
     "v": 2.5
    },
@@ -871,8 +871,8 @@
   "what_changed": {
    "headline": "Here is what is new since the last update.",
    "items": [
-    "<strong>2-year Treasury yield</strong> moved +0.05 pts: now 4.86%, was 4.81%.",
-    "<strong>High-yield credit spread</strong> moved −0.06 pts: now 3.65%, was 3.71%."
+    "<strong>U.S. regular gasoline</strong> moved −$0.07: now $3.324 a gallon, was $3.393.",
+    "<strong>High-yield credit spread</strong> moved −0.08 pts: now 3.57%, was 3.65%."
    ]
   },
   "verdict": {
@@ -902,7 +902,7 @@
    },
    {
     "title": "Right now, prices remain elevated",
-    "html": "Prices are rising about <strong>3.8% a year</strong>, measured by the Fed's preferred price gauge, called <strong>PCE</strong> (the Personal Consumption Expenditures price index from the Commerce Department's Bureau of Economic Analysis). In simple terms: a basket of everyday things that cost $100 a year ago now costs about <strong>$103.80</strong>. The goal would be about $102.\n\nThe main cause is <strong>energy</strong>. Conflict in the Middle East and global supply pressures pushed up oil prices this year, with WTI crude recently moving around <strong>$77.73 a barrel</strong> in December. Regular gasoline averaged <strong>$3.393 a gallon</strong> in the week ending December 14, 2026. Energy matters for everything, because trucks carry food to shops, factories run machines, and airlines burn fuel, so higher energy costs slowly spread into the price of almost everything."
+    "html": "Prices are rising about <strong>3.8% a year</strong>, measured by the Fed's preferred price gauge, called <strong>PCE</strong> (the Personal Consumption Expenditures price index from the Commerce Department's Bureau of Economic Analysis). In simple terms: a basket of everyday things that cost $100 a year ago now costs about <strong>$103.80</strong>. The goal would be about $102.\n\nThe main cause is <strong>energy</strong>. Conflict in the Middle East and global supply pressures pushed up oil prices this year, with WTI crude recently moving around <strong>$77.73 a barrel</strong> in December. Regular gasoline averaged <strong>$3.324 a gallon</strong> in the week ending December 21, 2026. Energy matters for everything, because trucks carry food to shops, factories run machines, and airlines burn fuel, so higher energy costs slowly spread into the price of almost everything."
    },
    {
     "title": "The Fed raised its rate in December",
@@ -1086,7 +1086,7 @@
    },
    {
     "because": "our reading is that the Fed will likely hold steady in January 2027 as it evaluates the impact of its December rate hike.",
-    "date_label": "December 21, 2026",
+    "date_label": "December 22, 2026",
     "kind": "now",
     "people": "With the target range at 4.00%–4.25%, consumers and businesses navigate tighter financial conditions.",
     "sources": [
@@ -1218,7 +1218,7 @@
     "look": "U.S. government bond rates (Treasury yields), credit spreads, and market inflation expectations.",
     "matters": "Higher market rates act as a natural economic brake.",
     "one": "Borrowing costs remain elevated, but credit markets are calm.",
-    "why": "The 10-year Treasury yield stands at 5.02%, while credit spreads remain stable at 3.65%."
+    "why": "The 10-year Treasury yield stands at 5.02%, while credit spreads remain stable at 3.57%."
    }
   ],
   "indicators": {
@@ -1268,7 +1268,7 @@
     "now_label": "Calm",
     "now_tone": "good",
     "what": "by comparing two kinds of government bonds, we can work out how much inflation investors expect over the next 10 years.",
-    "why": "at 2.15%, investors expect long-term inflation to remain near the Fed's target."
+    "why": "at 2.16%, investors expect long-term inflation to remain near the Fed's target."
    },
    "new_jobs_nonfarm_payrolls": {
     "now_label": "Hiring contracted",
@@ -1358,7 +1358,7 @@
     "now_label": "Raised",
     "now_tone": "info",
     "what": "the interest rate banks charge each other for overnight loans. The Fed sets a range and keeps the actual rate inside it.",
-    "why": "at 4.00%–4.25% (in effect Dec 21, 2026, following the December change), this is the main policy tool."
+    "why": "at 4.00%–4.25% (in effect Dec 22, 2026, following the December change), this is the main policy tool."
    },
    "effective_federal_funds_rate": {
     "now_label": "Mid-range",
@@ -1376,7 +1376,7 @@
     "now_label": "Elevated",
     "now_tone": "mixed",
     "what": "the interest the government pays to borrow for two years.",
-    "why": "at 4.86%, it reflects market expectations for Fed policy over the medium term."
+    "why": "at 4.85%, it reflects market expectations for Fed policy over the medium term."
    },
    "10_year_treasury_yield": {
     "now_label": "High",
@@ -1394,7 +1394,7 @@
     "now_label": "Lenders calm",
     "now_tone": "good",
     "what": "the extra interest that riskier companies pay to borrow over government rates.",
-    "why": "at 3.65%, it remains low, showing calm financial conditions."
+    "why": "at 3.57%, it remains low, showing calm financial conditions."
    },
    "fed_officials_end_2026_rate_forecast_d": {
     "now_label": "Projections released",
@@ -1418,7 +1418,7 @@
     "now_label": "Elevated",
     "now_tone": "bad",
     "what": "the average price at the pump across the country.",
-    "why": "at $3.393 a gallon, retail fuel prices affect household budgets."
+    "why": "at $3.324 a gallon, retail fuel prices affect household budgets."
    },
    "european_central_bank_deposit_rate": {
     "now_label": "For comparison",
@@ -1709,7 +1709,7 @@
    ],
    "10-yr": [
     "5.02%",
-    "Dec 21"
+    "Dec 22"
    ]
   },
   "rate_label": "Current Fed rate",
@@ -1838,6 +1838,43 @@
   "some flexibility about when those hikes will occur."
  ],
  "changelog": [
+  {
+   "date": "2026-12-22",
+   "date_label": "Dec 22, 2026",
+   "since": "2026-12-21",
+   "since_label": "Dec 21, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "<strong>U.S. regular gasoline</strong> moved −$0.07: now $3.324 a gallon, was $3.393.",
+     "<strong>High-yield credit spread</strong> moved −0.08 pts: now 3.57%, was 3.65%."
+    ]
+   },
+   "data": [
+    {
+     "id": "u_s_gasoline_regular",
+     "name": "U.S. gasoline, regular",
+     "from": "$3.393 a gallon",
+     "from_period": "Week ending Dec 14, 2026",
+     "to": "$3.324 a gallon",
+     "to_period": "Week ending Dec 21, 2026"
+    }
+   ],
+   "market": [
+    {
+     "id": "high_yield_credit_spread",
+     "name": "High-yield credit spread",
+     "from": "3.65%",
+     "from_period": "Dec 18, 2026",
+     "to": "3.57%",
+     "to_period": "Dec 21, 2026",
+     "move": "−0.08 pts"
+    }
+   ],
+   "fed": [],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-21",
    "date_label": "Dec 21, 2026",
@@ -3487,43 +3524,6 @@
      "to": "3.32%",
      "to_period": "Nov 4, 2026",
      "move": "−0.08 pts"
-    }
-   ],
-   "fed": [],
-   "verdict": null,
-   "ai_written": true
-  },
-  {
-   "date": "2026-11-04",
-   "date_label": "Nov 4, 2026",
-   "since": "2026-11-03",
-   "since_label": "Nov 3, 2026",
-   "summary": {
-    "headline": "GDPNow model estimate for Q4 eased to 3.4% and oil prices dipped to $99.64 a barrel.",
-    "items": [
-     "<strong>GDPNow model estimate (current quarter)</strong> fell from 3.7% to 3.4% (November 4, 2026).",
-     "<strong>Oil price (WTI crude)</strong> fell from $103.37 to $99.64 a barrel (November 3, 2026)."
-    ]
-   },
-   "data": [
-    {
-     "id": "gdpnow_model_estimate_summer",
-     "name": "GDPNow model estimate (current quarter)",
-     "from": "3.7% (estimate)",
-     "from_period": "Q4 2026",
-     "to": "3.4% (estimate)",
-     "to_period": "Q4 2026"
-    }
-   ],
-   "market": [
-    {
-     "id": "oil_price_wti_crude",
-     "name": "Oil price (WTI crude)",
-     "from": "$103.37 a barrel",
-     "from_period": "Oct 27, 2026",
-     "to": "$99.64 a barrel",
-     "to_period": "Nov 3, 2026",
-     "move": "-3.6%"
     }
    ],
    "fed": [],

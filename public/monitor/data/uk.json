@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "uk",
- "asof_date": "2026-12-21",
- "asof_label": "Dec 21, 2026",
- "generated_at": "2026-12-22T00:52:42.307Z",
- "data_updated_at": "2026-12-22T00:52:42.307Z",
- "narrative_updated_at": "2026-12-22T00:52:42.307Z",
+ "asof_date": "2026-12-22",
+ "asof_label": "Dec 22, 2026",
+ "generated_at": "2026-12-22T23:16:12.806Z",
+ "data_updated_at": "2026-12-22T23:16:12.806Z",
+ "narrative_updated_at": "2026-12-22T23:16:12.806Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
   "calendar_label": "Official BoE announcement dates",
   "who": "The Bank of England (“the BoE”), the UK’s central bank. Its interest rate is set by the <strong>Monetary Policy Committee (MPC)</strong>: nine people, led by Governor Andrew Bailey. Five work at the Bank and four are “external” experts from outside. Each member votes, and the Bank publishes every vote by name, so we can see exactly who wanted what.",
-  "days_to_decision": 45
+  "days_to_decision": 44
  },
  "kpis": [
   {
    "label": "Bank of England rate",
    "value": "4.00%",
    "note": "",
-   "period": "Dec 18, 2026",
+   "period": "Dec 21, 2026",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
@@ -474,15 +474,15 @@
    "name": "GDP (whole economy), quarterly growth",
    "source": "Office for National Statistics",
    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/apriltojune2026",
-   "value": "0.5%",
-   "period": "Q2 2026",
-   "released": "Sep 30, 2026",
-   "previous": "0.6% (Q1 2026)",
-   "tag": "old",
+   "value": "0.6%",
+   "period": "Q3 2026",
+   "released": "Dec 22, 2026",
+   "previous": "0.5% (Q2 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-04-01",
+   "latest_date": "2026-07-01",
    "raw": {
-    "v": 0.5
+    "v": 0.6
    },
    "estimate": false
   },
@@ -529,15 +529,15 @@
    "name": "Household spending (real)",
    "source": "Office for National Statistics",
    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/apriltojune2026",
-   "value": "0.3%",
-   "period": "Q2 2026",
-   "released": "Sep 30, 2026",
-   "previous": "0.5% (Q1 2026)",
-   "tag": "old",
+   "value": "0.5%",
+   "period": "Q3 2026",
+   "released": "Dec 22, 2026",
+   "previous": "0.4% (Q2 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-04-01",
+   "latest_date": "2026-07-01",
    "raw": {
-    "v": 0.3
+    "v": 0.5
    },
    "estimate": false,
    "note": "Quarterly growth, chained volume"
@@ -601,12 +601,12 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
    "value": "4.00%",
-   "period": "Dec 18, 2026",
-   "released": "Detected Dec 21, 2026",
-   "previous": "4.00% (Dec 17, 2026)",
+   "period": "Dec 21, 2026",
+   "released": "Detected Dec 22, 2026",
+   "previous": "4.00% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-21",
    "raw": {
     "v": 4
    },
@@ -618,15 +618,15 @@
    "name": "SONIA (overnight rate between banks)",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "3.987%",
-   "period": "Dec 17, 2026",
-   "released": "Detected Dec 21, 2026",
-   "previous": "3.987% (Dec 16, 2026)",
+   "value": "3.986%",
+   "period": "Dec 18, 2026",
+   "released": "Detected Dec 22, 2026",
+   "previous": "3.987% (Dec 17, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-18",
    "raw": {
-    "v": 3.9875
+    "v": 3.9863
    },
    "estimate": false
   },
@@ -686,12 +686,12 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
    "value": "US$1.2777",
-   "period": "Dec 18, 2026",
-   "released": "Detected Dec 21, 2026",
-   "previous": "US$1.2749 (Dec 17, 2026)",
+   "period": "Dec 21, 2026",
+   "released": "Detected Dec 22, 2026",
+   "previous": "US$1.2777 (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-21",
    "raw": {
     "v": 1.2777
    },
@@ -703,15 +703,15 @@
    "name": "Pound vs euro / trade-weighted index",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "€1.1965",
-   "period": "Dec 18, 2026",
-   "released": "Detected Dec 21, 2026",
-   "previous": "€1.1916 (Dec 17, 2026)",
+   "value": "€1.1930",
+   "period": "Dec 21, 2026",
+   "released": "Detected Dec 22, 2026",
+   "previous": "€1.1965 (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-21",
    "raw": {
-    "v": 1.1965
+    "v": 1.193
    },
    "estimate": false
   },
@@ -812,11 +812,11 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Market yields edged higher following the release of the December Money Market Committee minutes.",
+   "headline": "Third-quarter GDP growth was revised up to 0.6%, showing continued resilience.",
    "items": [
-    "<strong>10-year gilt yield</strong> rose from 4.93% to 5.00% (Dec 17, 2026), reflecting tighter financial conditions.",
-    "<strong>5-year gilt yield</strong> rose from 4.57% to 4.64% (Dec 17, 2026).",
-    "<strong>Money Market Committee minutes</strong> (published Dec 21, 2026) confirmed stable conditions and orderly year-end repo transition."
+    "<strong>GDP (whole economy), quarterly growth</strong> rose from 0.5% to 0.6% in Q3 2026 (released Dec 22, 2026).",
+    "<strong>Household spending (real)</strong> grew by 0.5% in Q3 2026, up from 0.4% in Q2.",
+    "<strong>Persia International Bank Plc</strong> announced it is entering administration, with the BoE confirming wider UK banking stability remains unaffected."
    ]
   },
   "verdict": {
@@ -1135,9 +1135,9 @@
    {
     "area": "Growth",
     "grade": "amber",
-    "one": "Economic momentum has slowed, with monthly GDP flat at +0.0% in October despite a 2.7% retail sales rise in November.",
+    "one": "Economic activity remains resilient, with Q3 GDP growth revised up to 0.6% and monthly GDP flat at +0.0% in October.",
     "look": "GDP growth, monthly GDP, retail sales, and household saving.",
-    "why": "Monthly GDP growth was flat at +0.0% in October, showing economic activity moderating after prior gains.",
+    "why": "Q3 GDP growth of 0.6% and retail sales growth of 2.7% in November show steady economic momentum.",
     "change": "Weak GDP figures and falling retail sales → red.",
     "matters": "Moderate growth gives the BoE room to assess its rate stance.",
     "change_label": "What would change it"
@@ -1266,7 +1266,7 @@
     "now_label": "Solid",
     "now_tone": "good",
     "what": "quarterly growth in gross domestic product.",
-    "why": "grew 0.5% in Q2 2026."
+    "why": "grew 0.6% in Q3 2026."
    },
    "monthly_gdp": {
     "now_label": "Flattened",
@@ -1284,7 +1284,7 @@
     "now_label": "Modest",
     "now_tone": "mixed",
     "what": "real household consumption spending.",
-    "why": "grew 0.3% in Q2 2026."
+    "why": "grew 0.5% in Q3 2026."
    },
    "household_saving_ratio": {
     "now_label": "High",
@@ -1320,7 +1320,7 @@
     "now_label": "On target",
     "now_tone": "good",
     "what": "Sterling Overnight Index Average.",
-    "why": "at 3.987%, reflecting rate conditions."
+    "why": "at 3.986%, reflecting rate conditions."
    },
    "10_year_gilt_yield": {
     "now_label": "High",
@@ -1350,7 +1350,7 @@
     "now_label": "Stable",
     "now_tone": "mixed",
     "what": "exchange rate between sterling and the euro.",
-    "why": "stands at €1.1965."
+    "why": "stands at €1.1930."
    },
    "boe_government_bond_holdings_qt": {
     "now_label": "Ongoing",
@@ -1390,6 +1390,23 @@
    }
   },
   "said": [
+   {
+    "n": "Persia International Bank statement",
+    "v": "Bank of England statement: Persia International Bank Plc",
+    "p": "Statement, Dec 22, 2026",
+    "r": "Dec 22, 2026",
+    "pv": "December hold decision",
+    "s": "Bank of England",
+    "u": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+    "now": [
+     "now-info",
+     "Bank statement"
+    ],
+    "w": [
+     "What it said: PIB’s circumstances do not reflect the stability of the wider UK banking sector, which remains safe, sound and well capitalised.",
+     "Why it matters: reassures the public regarding banking sector stability following the bank's administration notice."
+    ]
+   },
    {
     "n": "Money Market Committee minutes",
     "v": "Minutes of the Money Market Committee meeting – December 2026",
@@ -1508,29 +1525,12 @@
      "What it said: The MPC voted 8–1 to increase Bank Rate by 0.25 percentage points to 4%. One member voted for 4.25%. Inflation is expected to rise to around 5% by mid-next year.",
      "Why it matters: reflects determined action against energy-driven inflation pressures."
     ]
-   },
-   {
-    "n": "Megan Greene speech at LSE",
-    "v": "Assessing labor market slack and wage pressures",
-    "p": "Speech, Oct 20, 2026",
-    "r": "Oct 20, 2026",
-    "pv": "Voted to raise in September",
-    "s": "Bank of England",
-    "u": "https://www.bankofengland.co.uk/speech/2026/october/megan-greene-speech-at-lse-economics-society-london",
-    "now": [
-     "now-bad",
-     "Hawk"
-    ],
-    "w": [
-     "What it said: Greene examined whether labor market slack is sufficient to mitigate the latest supply shock and restrain wage-setting second-round effects.",
-     "Why it matters: highlights ongoing hawkish scrutiny against lingering inflation."
-    ]
    }
   ],
   "gaps": [
    "<strong>Market odds for February.</strong> Official live figures for market-implied rate chances from overnight index swaps were not collected.",
    "<strong>The 2-year gilt rate.</strong> We used the BoE’s 5-year and 10-year yields; a 2-year figure was not collected.",
-   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 21, 2026, fetching official pages directly from the BoE and ONS."
+   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 22, 2026, fetching official pages directly from the BoE and ONS."
   ],
   "group_intros": {
    "prices": "These numbers show how fast prices are rising. The BoE’s target is 2% a year for CPI. With November CPI at 3.6% and the BoE projecting inflation around 4% next year, the BoE watches closely for second-round effects.",
@@ -1775,6 +1775,40 @@
   "the case for further rate increases is not compelling to me unless energy prices remain high for an extended period"
  ],
  "changelog": [
+  {
+   "date": "2026-12-22",
+   "date_label": "Dec 22, 2026",
+   "since": "2026-12-21",
+   "since_label": "Dec 21, 2026",
+   "summary": {
+    "headline": "Third-quarter GDP growth was revised up to 0.6%, showing continued resilience.",
+    "items": [
+     "<strong>GDP (whole economy), quarterly growth</strong> rose from 0.5% to 0.6% in Q3 2026 (released Dec 22, 2026).",
+     "<strong>Household spending (real)</strong> grew by 0.5% in Q3 2026, up from 0.4% in Q2.",
+     "<strong>Persia International Bank Plc</strong> announced it is entering administration, with the BoE confirming wider UK banking stability remains unaffected."
+    ]
+   },
+   "data": [
+    {
+     "id": "gdp_whole_economy_quarterly_growth",
+     "name": "GDP (whole economy), quarterly growth",
+     "from": "0.5%",
+     "from_period": "Q2 2026",
+     "to": "0.6%",
+     "to_period": "Q3 2026"
+    }
+   ],
+   "market": [],
+   "fed": [
+    {
+     "title": "Bank of England statement: Persia International Bank Plc",
+     "date": "2026-12-22",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-21",
    "date_label": "Dec 21, 2026",
@@ -3175,60 +3209,17 @@
    ],
    "verdict": null,
    "ai_written": true
-  },
-  {
-   "date": "2026-11-05",
-   "date_label": "Nov 5, 2026",
-   "since": "2026-11-04",
-   "since_label": "Nov 4, 2026",
-   "summary": {
-    "headline": "The Bank of England raised Bank Rate by 0.25 percentage points to 4.00% on November 5, 2026.",
-    "items": [
-     "<strong>Bank Rate</strong> was increased from 3.75% to 4.00% by an 8–1 majority vote on November 5, 2026.",
-     "<strong>Monetary Policy Report</strong> published on November 5, 2026, projects inflation to rise to around 5% by the middle of next year.",
-     "<strong>10-year gilt yield</strong> moved to 5.21% (Nov 3)."
-    ]
-   },
-   "data": [],
-   "market": [
-    {
-     "id": "bank_rate",
-     "name": "Bank Rate",
-     "from": "3.75%",
-     "from_period": "Nov 3, 2026",
-     "to": "4.00%",
-     "to_period": "Nov 5, 2026",
-     "move": "+0.25 pts"
-    }
-   ],
-   "fed": [
-    {
-     "title": "Bank rate increased to 4% - November 2026 Monetary Policy Summary and Minutes",
-     "date": "2026-11-05",
-     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026"
-    },
-    {
-     "title": "Bank of England Weekly Report 4 November 2026",
-     "date": "2026-11-05",
-     "url": "https://www.bankofengland.co.uk/weekly-report/2026/4-november-2026"
-    },
-    {
-     "title": "Monetary Policy Report - November 2026",
-     "date": "2026-11-05",
-     "url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026"
-    }
-   ],
-   "verdict": {
-    "from_text": "HOLD (hold 55% / raise 40% / cut 5%)",
-    "to_text": "HOLD (hold 70% / raise 25% / cut 5%)"
-   },
-   "ai_written": true
   }
  ],
  "qa": {
   "data_errors": [],
   "ai_errors": [],
   "sources_read": [
+   {
+    "title": "Bank of England statement: Persia International Bank Plc",
+    "date": "2026-12-22",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc"
+   },
    {
     "title": "Minutes of the Money Market Committee meeting – December 2026",
     "date": "2026-12-21",
@@ -3253,11 +3244,6 @@
     "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
     "date": "2026-12-17",
     "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026"
-   },
-   {
-    "title": "Monetary Policy Committee dates for 2028",
-    "date": "2026-12-17",
-    "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028"
    },
    {
     "title": "Five reasons for 50 − speech by Catherine L. Mann",

@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "japan",
- "asof_date": "2026-12-21",
- "asof_label": "Dec 21, 2026",
- "generated_at": "2026-12-22T00:43:19.781Z",
- "data_updated_at": "2026-12-22T00:43:19.781Z",
- "narrative_updated_at": "2026-12-22T00:43:19.781Z",
+ "asof_date": "2026-12-22",
+ "asof_label": "Dec 22, 2026",
+ "generated_at": "2026-12-22T23:11:14.966Z",
+ "data_updated_at": "2026-12-22T23:11:14.966Z",
+ "narrative_updated_at": "2026-12-22T23:11:14.966Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
   "calendar_label": "Official BoJ meeting schedule",
   "who": "The Bank of Japan (“the BoJ”), Japan's central bank. Its 9-person voting group is called the Policy Board: Governor Ueda Kazuo, two Deputy Governors (Himino Ryozo and Uchida Shinichi) and six other members.",
-  "days_to_decision": 32
+  "days_to_decision": 31
  },
  "kpis": [
   {
@@ -894,8 +894,11 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "No important new policy changes since the December meeting, as the BoJ maintains its rate at 1.25%.",
-   "items": []
+   "headline": "Here is what is new since the last update.",
+   "items": [
+    "New official item: <a href=\"http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx\" target=\"_blank\" rel=\"noopener noreferrer\">Japanese Government Bonds Held by the Bank of Japan</a> (2026-12-22).",
+    "New official item: <a href=\"http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Bank of Japan Accounts (December 20)</a> (2026-12-22)."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
@@ -1446,6 +1449,23 @@
   },
   "said": [
    {
+    "n": "Japanese Government Bonds Held by the Bank of Japan",
+    "v": "JGB Holdings report published",
+    "p": "December data",
+    "r": "2026-12-22",
+    "pv": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
+    "s": "BoJ",
+    "u": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+    "now": [
+     "now-info",
+     "JGB holdings data released"
+    ],
+    "w": [
+     "What it said: official statistics detailing Japanese government bonds held by the Bank of Japan.",
+     "Why it matters: provides transparency on central bank asset holdings and market operations."
+    ]
+   },
+   {
     "n": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
     "v": "IMES Research Paper released",
     "p": "December research",
@@ -1834,6 +1854,35 @@
   "It does not seem to be accelerating at a speed that could lead the Bank to fall behind the curve"
  ],
  "changelog": [
+  {
+   "date": "2026-12-22",
+   "date_label": "Dec 22, 2026",
+   "since": "2026-12-21",
+   "since_label": "Dec 21, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "New official item: <a href=\"http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx\" target=\"_blank\" rel=\"noopener noreferrer\">Japanese Government Bonds Held by the Bank of Japan</a> (2026-12-22).",
+     "New official item: <a href=\"http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Bank of Japan Accounts (December 20)</a> (2026-12-22)."
+    ]
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "Japanese Government Bonds Held by the Bank of Japan",
+     "date": "2026-12-22",
+     "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx"
+    },
+    {
+     "title": "Bank of Japan Accounts (December 20)",
+     "date": "2026-12-22",
+     "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm"
+    }
+   ],
+   "verdict": null,
+   "ai_written": false
+  },
   {
    "date": "2026-12-21",
    "date_label": "Dec 21, 2026",
@@ -3258,87 +3307,27 @@
    "fed": [],
    "verdict": null,
    "ai_written": true
-  },
-  {
-   "date": "2026-10-23",
-   "date_label": "Oct 23, 2026",
-   "since": "2026-10-22",
-   "since_label": "Oct 22, 2026",
-   "summary": {
-    "headline": "National consumer prices rose in September, and the BoJ published its Financial System Report.",
-    "items": [
-     "<strong>Consumer Price Index (CPI), all items</strong> rose from 1.9% in August to 2.1% in September.",
-     "<strong>Core CPI (without fresh food)</strong> rose from 1.7% in August to 2.1% in September.",
-     "<strong>CPI without fresh food and energy</strong> rose from 1.9% in August to 2.4% in September.",
-     "New official item: Financial System Report (October 2026) (2026-10-23)."
-    ]
-   },
-   "data": [
-    {
-     "id": "consumer_price_index_cpi_all_items",
-     "name": "Consumer Price Index (CPI), all items",
-     "from": "1.9%",
-     "from_period": "Aug 2026",
-     "to": "2.1%",
-     "to_period": "Sep 2026"
-    },
-    {
-     "id": "core_cpi_without_fresh_food",
-     "name": "Core CPI (without fresh food)",
-     "from": "1.7%",
-     "from_period": "Aug 2026",
-     "to": "2.1%",
-     "to_period": "Sep 2026"
-    },
-    {
-     "id": "cpi_without_fresh_food_and_energy",
-     "name": "CPI without fresh food and energy",
-     "from": "1.9%",
-     "from_period": "Aug 2026",
-     "to": "2.4%",
-     "to_period": "Sep 2026"
-    },
-    {
-     "id": "cpi_energy",
-     "name": "CPI energy",
-     "from": "-0.7%",
-     "from_period": "Aug 2026",
-     "to": "-0.6%",
-     "to_period": "Sep 2026"
-    },
-    {
-     "id": "cpi_food_without_fresh_food",
-     "name": "CPI food (without fresh food)",
-     "from": "2.7%",
-     "from_period": "Aug 2026",
-     "to": "2.9%",
-     "to_period": "Sep 2026"
-    },
-    {
-     "id": "tokyo_cpi_without_fresh_food_and_energ",
-     "name": "Tokyo CPI without fresh food and energy",
-     "from": "3.0%",
-     "from_period": "Sep 2026",
-     "to": "2.9%",
-     "to_period": "Sep 2026"
-    }
-   ],
-   "market": [],
-   "fed": [
-    {
-     "title": "Financial System Report (October 2026)",
-     "date": "2026-10-23",
-     "url": "http://www.boj.or.jp/en/research/brp/fsr/fsr261023.htm"
-    }
-   ],
-   "verdict": null,
-   "ai_written": true
   }
  ],
  "qa": {
   "data_errors": [],
   "ai_errors": [],
   "sources_read": [
+   {
+    "title": "Japanese Government Bonds Held by the Bank of Japan",
+    "date": "2026-12-22",
+    "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx"
+   },
+   {
+    "title": "Indicators for Core CPI",
+    "date": "2026-12-22",
+    "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm"
+   },
+   {
+    "title": "Bank of Japan Accounts (December 20)",
+    "date": "2026-12-22",
+    "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm"
+   },
    {
     "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
     "date": "2026-12-21",
@@ -3353,21 +3342,6 @@
     "title": "Statistics on Securities Financing Transactions in Japan",
     "date": "2026-12-20",
     "url": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm"
-   },
-   {
-    "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-    "date": "2026-12-18",
-    "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf"
-   },
-   {
-    "title": "Developments in Real Exports and Real Imports",
-    "date": "2026-12-17",
-    "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm"
-   },
-   {
-    "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-    "date": "2026-12-16",
-    "url": "http://www.boj.or.jp/en/statistics/sj/sj.htm"
    }
   ],
   "coverage": {
