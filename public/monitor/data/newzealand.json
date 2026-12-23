@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "newzealand",
- "asof_date": "2026-12-22",
- "asof_label": "Dec 22, 2026",
- "generated_at": "2026-12-22T23:14:37.887Z",
- "data_updated_at": "2026-12-22T23:14:37.887Z",
- "narrative_updated_at": "2026-12-22T23:14:37.886Z",
+ "asof_date": "2026-12-23",
+ "asof_label": "Dec 23, 2026",
+ "generated_at": "2026-12-23T23:03:31.744Z",
+ "data_updated_at": "2026-12-23T23:03:31.744Z",
+ "narrative_updated_at": "2026-12-23T23:03:31.744Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -62,9 +62,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "4.72%",
+   "value": "4.71%",
    "note": "",
-   "period": "Dec 22, 2026",
+   "period": "Dec 23, 2026",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield"
   }
@@ -556,15 +556,15 @@
    "name": "90-day bank bill rate",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/3-month-bill-yield",
-   "value": "3.35%",
-   "period": "Dec 22, 2026",
-   "released": "Detected Dec 22, 2026",
-   "previous": "3.35% (Dec 21, 2026)",
+   "value": "3.34%",
+   "period": "Dec 23, 2026",
+   "released": "Detected Dec 23, 2026",
+   "previous": "3.35% (Dec 22, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-22",
+   "latest_date": "2026-12-23",
    "raw": {
-    "v": 3.35
+    "v": 3.34
    },
    "estimate": false
   },
@@ -574,15 +574,15 @@
    "name": "2-year government bond yield",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/2-year-note-yield",
-   "value": "3.93%",
-   "period": "Dec 22, 2026",
-   "released": "Detected Dec 22, 2026",
-   "previous": "3.91% (Dec 21, 2026)",
+   "value": "3.92%",
+   "period": "Dec 23, 2026",
+   "released": "Detected Dec 23, 2026",
+   "previous": "3.94% (Dec 22, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-22",
+   "latest_date": "2026-12-23",
    "raw": {
-    "v": 3.933
+    "v": 3.925
    },
    "estimate": false
   },
@@ -592,15 +592,15 @@
    "name": "10-year government bond yield",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield",
-   "value": "4.72%",
-   "period": "Dec 22, 2026",
-   "released": "Detected Dec 21, 2026",
-   "previous": "4.70% (Dec 21, 2026)",
+   "value": "4.71%",
+   "period": "Dec 23, 2026",
+   "released": "Detected Dec 23, 2026",
+   "previous": "4.71% (Dec 22, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-22",
+   "latest_date": "2026-12-23",
    "raw": {
-    "v": 4.723
+    "v": 4.713
    },
    "estimate": false
   },
@@ -662,15 +662,15 @@
    "name": "Brent crude oil",
    "source": "U.S. EIA via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "value": "$83.33 a barrel",
-   "period": "Dec 15, 2026",
-   "released": "Dec 16, 2026",
-   "previous": "$84.28 (Dec 14, 2026)",
+   "value": "$93.05 a barrel",
+   "period": "Dec 22, 2026",
+   "released": "Dec 23, 2026",
+   "previous": "$92.01 (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-15",
+   "latest_date": "2026-12-22",
    "raw": {
-    "v": 83.33
+    "v": 93.05
    },
    "estimate": false
   },
@@ -680,15 +680,15 @@
    "name": "WTI crude oil",
    "source": "U.S. EIA via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-   "value": "$77.73 a barrel",
-   "period": "Dec 15, 2026",
-   "released": "Dec 16, 2026",
-   "previous": "$79.19 (Dec 14, 2026)",
+   "value": "$86.64 a barrel",
+   "period": "Dec 22, 2026",
+   "released": "Dec 23, 2026",
+   "previous": "$84.47 (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-15",
+   "latest_date": "2026-12-22",
    "raw": {
-    "v": 77.73
+    "v": 86.64
    },
    "estimate": false
   },
@@ -712,12 +712,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.25%",
-   "period": "Dec 22, 2026",
-   "released": "Dec 22, 2026",
-   "previous": "4.25% (Dec 21, 2026)",
+   "period": "Dec 23, 2026",
+   "released": "Dec 23, 2026",
+   "previous": "4.25% (Dec 22, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-22",
+   "latest_date": "2026-12-23",
    "raw": {
     "v": 4.25
    },
@@ -729,15 +729,15 @@
    "name": "ECB deposit rate",
    "source": "ECB via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
-   "value": "2.50%",
-   "period": "Dec 22, 2026",
-   "released": "Detected Dec 22, 2026",
-   "previous": "2.50% (Dec 21, 2026)",
+   "value": "2.75%",
+   "period": "Dec 23, 2026",
+   "released": "Detected Dec 23, 2026",
+   "previous": "2.50% (Dec 22, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-22",
+   "latest_date": "2026-12-23",
    "raw": {
-    "v": 2.5
+    "v": 2.75
    },
    "estimate": false
   },
@@ -771,8 +771,11 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
-   "items": []
+   "headline": "Crude oil benchmarks rose further, while global interest rates ticked up slightly.",
+   "items": [
+    "<strong>Brent crude oil</strong> rose from $83.33 to $93.05 a barrel, while <strong>WTI crude oil</strong> moved from $77.73 to $86.64 a barrel. Higher energy costs add to import pressures.",
+    "The <strong>ECB deposit rate</strong> increased from 2.50% to 2.75%, keeping global monetary policy restrictive."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
@@ -813,7 +816,7 @@
    },
    {
     "title": "Reasons the RBNZ might hold or pause next",
-    "html": "<ul><li><strong>Growth is sluggish.</strong> GDP grew only <strong>0.3%</strong> in the September quarter and household spending was flat (<a href=\"https://www.stats.govt.nz/information-releases/gross-domestic-product-september-2026-quarter\" target=\"_blank\" rel=\"noopener noreferrer\">Stats NZ</a>).</li><li><strong>Unemployment has risen.</strong> Unemployment is at <strong>5.7%</strong>, showing spare capacity in the labor market.</li><li><strong>Bond markets are already tight.</strong> The 10-year government bond rate is 4.72%, which raises fixed mortgage and lending costs independently.</li><li><strong>The RBNZ has already tightened.</strong> Bringing the OCR to 3.00% provides a stronger brake against price pressures.</li></ul>"
+    "html": "<ul><li><strong>Growth is sluggish.</strong> GDP grew only <strong>0.3%</strong> in the September quarter and household spending was flat (<a href=\"https://www.stats.govt.nz/information-releases/gross-domestic-product-september-2026-quarter\" target=\"_blank\" rel=\"noopener noreferrer\">Stats NZ</a>).</li><li><strong>Unemployment has risen.</strong> Unemployment is at <strong>5.7%</strong>, showing spare capacity in the labor market.</li><li><strong>Bond markets are already tight.</strong> The 10-year government bond rate is 4.71%, which raises fixed mortgage and lending costs independently.</li><li><strong>The RBNZ has already tightened.</strong> Bringing the OCR to 3.00% provides a stronger brake against price pressures.</li></ul>"
    },
    {
     "title": "Weighing both sides",
@@ -988,12 +991,12 @@
     "for": [
      "<strong>Recent tightening.</strong> The OCR was just raised to 3.00% in December.",
      "<strong>Weak growth and high unemployment.</strong> GDP grew only 0.3% and unemployment is 5.7%.",
-     "<strong>Bond markets did some of the work.</strong> The 10-year rate is 4.72%.",
+     "<strong>Bond markets did some of the work.</strong> The 10-year rate is 4.71%.",
      "<strong>Inflation is cooling from earlier peaks.</strong> Q3 CPI fell to 3.7%."
     ],
     "against": [
      "<strong>Inflation is still above target.</strong> 3.7% remains above the 1%–3% band.",
-     "<strong>Oil and the currency remain challenging.</strong> Brent is at $83.33 and the trade-weighted index is 63.94."
+     "<strong>Oil and the currency remain challenging.</strong> Brent is at $93.05 and the trade-weighted index is 63.94."
     ],
     "everyday": "floating loan and savings rates would stay about where they are for now.",
     "prob": 65
@@ -1042,7 +1045,7 @@
    },
    "other_title": "Other things that could move our view",
    "other": [
-    "<strong>Oil and the Middle East.</strong> Brent is at $83.33 a barrel. A sustained move back below US$85 would ease inflation fears.",
+    "<strong>Oil and the Middle East.</strong> Brent is at $93.05 a barrel. A sustained move back below US$85 would ease inflation fears.",
     "<strong>The Kiwi dollar.</strong> A further slide below US$0.55 would add to imported inflation.",
     "<strong>Final words from the RBNZ.</strong> Any speech or interview is a direct hint.",
     "<strong>Bond markets.</strong> If long rates fall back sharply, the argument for holding strengthens."
@@ -1084,7 +1087,7 @@
     "grade": "amber",
     "one": "Borrowing costs have jumped, and the Kiwi dollar is weak.",
     "look": "Wholesale interest rates and the NZ dollar.",
-    "why": "The 10-year government bond rate is 4.72%. The NZ dollar sits at US$0.5621, and the trade-weighted index is 63.94.",
+    "why": "The 10-year government bond rate is 4.71%. The NZ dollar sits at US$0.5621, and the trade-weighted index is 63.94.",
     "change": "A calmer currency and lower long rates → green.",
     "matters": "Higher market rates cool borrowing, supporting the RBNZ's tightening stance.",
     "change_label": "What would change it"
@@ -1245,19 +1248,19 @@
     "now_label": "Priced for stability",
     "now_tone": "mixed",
     "what": "three-month bank borrowing rate.",
-    "why": "at 3.35%."
+    "why": "at 3.34%."
    },
    "2_year_government_bond_yield": {
     "now_label": "Above OCR",
     "now_tone": "bad",
     "what": "government two-year borrowing cost.",
-    "why": "at 3.93%."
+    "why": "at 3.92%."
    },
    "10_year_government_bond_yield": {
     "now_label": "Near 5%",
     "now_tone": "bad",
     "what": "government ten-year borrowing cost.",
-    "why": "at 4.72%."
+    "why": "at 4.71%."
    },
    "market_odds_of_an_october_rise": {
     "now_label": "Balanced",
@@ -1287,13 +1290,13 @@
     "now_label": "High",
     "now_tone": "bad",
     "what": "world crude benchmark.",
-    "why": "at $83.33 a barrel."
+    "why": "at $93.05 a barrel."
    },
    "wti_crude_oil": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "US crude benchmark.",
-    "why": "at $77.73 a barrel."
+    "why": "at $86.64 a barrel."
    },
    "rbnz_oil_assumption": {
     "now_label": "Below market",
@@ -1311,7 +1314,7 @@
     "now_label": "Tightening",
     "now_tone": "info",
     "what": "European Central Bank deposit rate.",
-    "why": "at 2.50%."
+    "why": "at 2.75%."
    },
    "nz_dollar_in_australian_dollars": {
     "now_label": "Slipping",
@@ -1467,7 +1470,7 @@
   "gaps": [
    "<strong>Full Stats NZ releases.</strong> For the Q3 CPI and other releases we could read only headline summaries; further details come from RBNZ and Treasury summaries. <em>Why it matters:</em> small details could differ from full official tables.",
    "<strong>Individual core inflation measures and household inflation expectations</strong> were not collected; we have only the RBNZ’s average and description.",
-   "<strong>How we gathered data:</strong> data were gathered via web search and direct page reads on December 22, 2026."
+   "<strong>How we gathered data:</strong> data were gathered via web search and direct page reads on December 23, 2026."
   ],
   "group_intros": {
    "prices": "These numbers tell us how fast things are getting more expensive in New Zealand. The RBNZ’s job is to keep yearly inflation between 1% and 3%, aiming for the 2% midpoint over the medium term. New Zealand measures consumer prices quarterly.",
@@ -1595,8 +1598,8 @@
     "Q3"
    ],
    "10-yr": [
-    "4.72%",
-    "Dec 22"
+    "4.71%",
+    "Dec 23"
    ]
   },
   "rate_label": "Current OCR",
@@ -1705,6 +1708,52 @@
   "New Zealand needs to establish a pathway to deliver the retail payments capabilities required by a modern economy."
  ],
  "changelog": [
+  {
+   "date": "2026-12-23",
+   "date_label": "Dec 23, 2026",
+   "since": "2026-12-22",
+   "since_label": "Dec 22, 2026",
+   "summary": {
+    "headline": "Crude oil benchmarks rose further, while global interest rates ticked up slightly.",
+    "items": [
+     "<strong>Brent crude oil</strong> rose from $83.33 to $93.05 a barrel, while <strong>WTI crude oil</strong> moved from $77.73 to $86.64 a barrel. Higher energy costs add to import pressures.",
+     "The <strong>ECB deposit rate</strong> increased from 2.50% to 2.75%, keeping global monetary policy restrictive."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "brent_crude_oil",
+     "name": "Brent crude oil",
+     "from": "$83.33 a barrel",
+     "from_period": "Dec 15, 2026",
+     "to": "$93.05 a barrel",
+     "to_period": "Dec 22, 2026",
+     "move": "11.7%"
+    },
+    {
+     "id": "wti_crude_oil",
+     "name": "WTI crude oil",
+     "from": "$77.73 a barrel",
+     "from_period": "Dec 15, 2026",
+     "to": "$86.64 a barrel",
+     "to_period": "Dec 22, 2026",
+     "move": "11.5%"
+    },
+    {
+     "id": "ecb_deposit_rate",
+     "name": "ECB deposit rate",
+     "from": "2.50%",
+     "from_period": "Dec 22, 2026",
+     "to": "2.75%",
+     "to_period": "Dec 23, 2026",
+     "move": "+0.25 pts"
+    }
+   ],
+   "fed": [],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-18",
    "date_label": "Dec 18, 2026",
@@ -2755,33 +2804,6 @@
      "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/10/new-framework-supports-access-to-basic-transaction-services"
     }
    ],
-   "verdict": null,
-   "ai_written": true
-  },
-  {
-   "date": "2026-10-16",
-   "date_label": "Oct 16, 2026",
-   "since": "2026-10-16",
-   "since_label": "Oct 16, 2026",
-   "summary": {
-    "headline": "No important new official data since the last update, but oil prices edged higher.",
-    "items": [
-     "<strong>WTI crude oil</strong> rose from $96.24 a barrel (Oct 6) to $101.91 a barrel (Oct 14), keeping fuel cost pressures high ahead of the October 28 review."
-    ]
-   },
-   "data": [],
-   "market": [
-    {
-     "id": "wti_crude_oil",
-     "name": "WTI crude oil",
-     "from": "$96.24 a barrel",
-     "from_period": "Oct 6, 2026",
-     "to": "$101.91 a barrel",
-     "to_period": "Oct 14, 2026",
-     "move": "5.9%"
-    }
-   ],
-   "fed": [],
    "verdict": null,
    "ai_written": true
   }

@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "uk",
- "asof_date": "2026-12-22",
- "asof_label": "Dec 22, 2026",
- "generated_at": "2026-12-22T23:16:12.806Z",
- "data_updated_at": "2026-12-22T23:16:12.806Z",
- "narrative_updated_at": "2026-12-22T23:16:12.806Z",
+ "asof_date": "2026-12-23",
+ "asof_label": "Dec 23, 2026",
+ "generated_at": "2026-12-23T23:06:30.940Z",
+ "data_updated_at": "2026-12-23T23:06:30.940Z",
+ "narrative_updated_at": "2026-12-23T23:06:30.940Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
   "calendar_label": "Official BoE announcement dates",
   "who": "The Bank of England (“the BoE”), the UK’s central bank. Its interest rate is set by the <strong>Monetary Policy Committee (MPC)</strong>: nine people, led by Governor Andrew Bailey. Five work at the Bank and four are “external” experts from outside. Each member votes, and the Bank publishes every vote by name, so we can see exactly who wanted what.",
-  "days_to_decision": 44
+  "days_to_decision": 43
  },
  "kpis": [
   {
    "label": "Bank of England rate",
    "value": "4.00%",
    "note": "",
-   "period": "Dec 21, 2026",
+   "period": "Dec 22, 2026",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
@@ -601,12 +601,12 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
    "value": "4.00%",
-   "period": "Dec 21, 2026",
-   "released": "Detected Dec 22, 2026",
-   "previous": "4.00% (Dec 18, 2026)",
+   "period": "Dec 22, 2026",
+   "released": "Detected Dec 23, 2026",
+   "previous": "4.00% (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "raw": {
     "v": 4
    },
@@ -618,15 +618,15 @@
    "name": "SONIA (overnight rate between banks)",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "3.986%",
-   "period": "Dec 18, 2026",
-   "released": "Detected Dec 22, 2026",
-   "previous": "3.987% (Dec 17, 2026)",
+   "value": "3.984%",
+   "period": "Dec 21, 2026",
+   "released": "Detected Dec 23, 2026",
+   "previous": "3.986% (Dec 18, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-21",
    "raw": {
-    "v": 3.9863
+    "v": 3.9842
    },
    "estimate": false
   },
@@ -685,15 +685,15 @@
    "name": "Pound vs U.S. dollar",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "US$1.2777",
-   "period": "Dec 21, 2026",
-   "released": "Detected Dec 22, 2026",
-   "previous": "US$1.2777 (Dec 18, 2026)",
+   "value": "US$1.2793",
+   "period": "Dec 22, 2026",
+   "released": "Detected Dec 23, 2026",
+   "previous": "US$1.2777 (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "raw": {
-    "v": 1.2777
+    "v": 1.2793
    },
    "estimate": false
   },
@@ -703,15 +703,15 @@
    "name": "Pound vs euro / trade-weighted index",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "€1.1930",
-   "period": "Dec 21, 2026",
-   "released": "Detected Dec 22, 2026",
-   "previous": "€1.1965 (Dec 18, 2026)",
+   "value": "€1.1950",
+   "period": "Dec 22, 2026",
+   "released": "Detected Dec 23, 2026",
+   "previous": "€1.1930 (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "raw": {
-    "v": 1.193
+    "v": 1.195
    },
    "estimate": false
   },
@@ -734,15 +734,15 @@
    "name": "Brent crude oil",
    "source": "U.S. Energy Information Administration via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "value": "$83.33 a barrel",
-   "period": "Dec 15, 2026",
-   "released": "Dec 16, 2026",
-   "previous": "$84.28 (Dec 14, 2026)",
+   "value": "$93.05 a barrel",
+   "period": "Dec 22, 2026",
+   "released": "Dec 23, 2026",
+   "previous": "$92.01 (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-15",
+   "latest_date": "2026-12-22",
    "raw": {
-    "v": 83.33
+    "v": 93.05
    },
    "estimate": false
   },
@@ -752,15 +752,15 @@
    "name": "WTI crude oil",
    "source": "U.S. Energy Information Administration via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-   "value": "$77.73 a barrel",
-   "period": "Dec 15, 2026",
-   "released": "Dec 16, 2026",
-   "previous": "$79.19 (Dec 14, 2026)",
+   "value": "$86.64 a barrel",
+   "period": "Dec 22, 2026",
+   "released": "Dec 23, 2026",
+   "previous": "$84.47 (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-15",
+   "latest_date": "2026-12-22",
    "raw": {
-    "v": 77.73
+    "v": 86.64
    },
    "estimate": false
   },
@@ -796,15 +796,15 @@
    "name": "European Central Bank deposit rate",
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
-   "value": "2.50%",
-   "period": "Dec 22, 2026",
-   "released": "Detected Dec 21, 2026",
-   "previous": "2.50% (Dec 21, 2026)",
+   "value": "2.75%",
+   "period": "Dec 23, 2026",
+   "released": "Detected Dec 23, 2026",
+   "previous": "2.50% (Dec 22, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-22",
+   "latest_date": "2026-12-23",
    "raw": {
-    "v": 2.5
+    "v": 2.75
    },
    "estimate": false
   }
@@ -812,11 +812,11 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Third-quarter GDP growth was revised up to 0.6%, showing continued resilience.",
+   "headline": "Global oil prices rose with Brent crude reaching $93.05 a barrel, while the ECB raised its deposit rate to 2.75%.",
    "items": [
-    "<strong>GDP (whole economy), quarterly growth</strong> rose from 0.5% to 0.6% in Q3 2026 (released Dec 22, 2026).",
-    "<strong>Household spending (real)</strong> grew by 0.5% in Q3 2026, up from 0.4% in Q2.",
-    "<strong>Persia International Bank Plc</strong> announced it is entering administration, with the BoE confirming wider UK banking stability remains unaffected."
+    "<strong>Brent crude oil</strong> rose from $83.33 to $93.05 a barrel (Dec 22, 2026).",
+    "<strong>WTI crude oil</strong> rose from $77.73 to $86.64 a barrel (Dec 22, 2026).",
+    "<strong>European Central Bank deposit rate</strong> was raised from 2.50% to 2.75% (Dec 23, 2026)."
    ]
   },
   "verdict": {
@@ -1106,7 +1106,7 @@
    },
    "other_title": "Other things that could move our view",
    "other": [
-    "<strong>Oil, gas and energy prices.</strong> Brent crude at $83.33 a barrel continues to shape inflation expectations.",
+    "<strong>Oil, gas and energy prices.</strong> Brent crude at $93.05 a barrel continues to shape inflation expectations.",
     "<strong>Gilt rates and the pound.</strong> 10-year gilt yields at 5.00% reflect tight financial conditions.",
     "<strong>Final words from MPC members.</strong> Speeches before February 4 provide policy hints."
    ]
@@ -1320,7 +1320,7 @@
     "now_label": "On target",
     "now_tone": "good",
     "what": "Sterling Overnight Index Average.",
-    "why": "at 3.986%, reflecting rate conditions."
+    "why": "at 3.984%, reflecting rate conditions."
    },
    "10_year_gilt_yield": {
     "now_label": "High",
@@ -1344,13 +1344,13 @@
     "now_label": "Stable",
     "now_tone": "mixed",
     "what": "exchange rate between sterling and the U.S. dollar.",
-    "why": "stands at US$1.2777."
+    "why": "stands at US$1.2793."
    },
    "pound_vs_euro_trade_weighted_index": {
     "now_label": "Stable",
     "now_tone": "mixed",
     "what": "exchange rate between sterling and the euro.",
-    "why": "stands at €1.1930."
+    "why": "stands at €1.1950."
    },
    "boe_government_bond_holdings_qt": {
     "now_label": "Ongoing",
@@ -1362,13 +1362,13 @@
     "now_label": "High",
     "now_tone": "bad",
     "what": "global crude oil benchmark.",
-    "why": "at $83.33 a barrel, maintaining energy price pressures."
+    "why": "at $93.05 a barrel, maintaining energy price pressures."
    },
    "wti_crude_oil": {
     "now_label": "High",
     "now_tone": "mixed",
     "what": "U.S. benchmark crude oil price.",
-    "why": "at $77.73 a barrel."
+    "why": "at $86.64 a barrel."
    },
    "uk_wholesale_gas": {
     "now_label": "Up sharply",
@@ -1386,10 +1386,27 @@
     "now_label": "Steady",
     "now_tone": "info",
     "what": "ECB deposit facility rate.",
-    "why": "holding at 2.50%."
+    "why": "holding at 2.75%."
    }
   },
   "said": [
+   {
+    "n": "Court of Directors minutes",
+    "v": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+    "p": "Meeting, Oct 22, 2026",
+    "r": "Dec 23, 2026",
+    "pv": "December hold decision",
+    "s": "Bank of England",
+    "u": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+    "now": [
+     "now-info",
+     "Court minutes"
+    ],
+    "w": [
+     "What it said: The Governor emphasised the importance of recognising that central banks needed to retain specialist staff trained in the broad range of skills distinctive to central banking – as compared with important but narrower skillsets that might develop in individual professions.",
+     "Why it matters: highlights internal governance and workforce planning priorities at the Bank."
+    ]
+   },
    {
     "n": "Persia International Bank statement",
     "v": "Bank of England statement: Persia International Bank Plc",
@@ -1493,23 +1510,6 @@
     ]
    },
    {
-    "n": "Andrew Bailey speech at Institute of Economic Development",
-    "v": "The UK's regional growth and policy update",
-    "p": "Speech, Nov 18, 2026",
-    "r": "Nov 18, 2026",
-    "pv": "Speech in Zurich",
-    "s": "Bank of England",
-    "u": "https://www.bankofengland.co.uk/speech/2026/november/andrew-bailey-speech-at-the-annual-institute-of-economic-development-conference-london",
-    "now": [
-     "now-info",
-     "Speech"
-    ],
-    "w": [
-     "What it said: The MPC raised Bank Rate by a quarter of a percent to 4% due to pipeline pressures from energy, but monetary policy is not on a pre-set path.",
-     "Why it matters: reinforces the data-dependent pause following the November rate rise."
-    ]
-   },
-   {
     "n": "November decision and vote",
     "v": "Increased Bank Rate to 4.00%, 8 votes to 1",
     "p": "Meeting ended Nov 4, 2026",
@@ -1530,7 +1530,7 @@
   "gaps": [
    "<strong>Market odds for February.</strong> Official live figures for market-implied rate chances from overnight index swaps were not collected.",
    "<strong>The 2-year gilt rate.</strong> We used the BoE’s 5-year and 10-year yields; a 2-year figure was not collected.",
-   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 22, 2026, fetching official pages directly from the BoE and ONS."
+   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 23, 2026, fetching official pages directly from the BoE and ONS."
   ],
   "group_intros": {
    "prices": "These numbers show how fast prices are rising. The BoE’s target is 2% a year for CPI. With November CPI at 3.6% and the BoE projecting inflation around 4% next year, the BoE watches closely for second-round effects.",
@@ -1775,6 +1775,59 @@
   "the case for further rate increases is not compelling to me unless energy prices remain high for an extended period"
  ],
  "changelog": [
+  {
+   "date": "2026-12-23",
+   "date_label": "Dec 23, 2026",
+   "since": "2026-12-22",
+   "since_label": "Dec 22, 2026",
+   "summary": {
+    "headline": "Global oil prices rose with Brent crude reaching $93.05 a barrel, while the ECB raised its deposit rate to 2.75%.",
+    "items": [
+     "<strong>Brent crude oil</strong> rose from $83.33 to $93.05 a barrel (Dec 22, 2026).",
+     "<strong>WTI crude oil</strong> rose from $77.73 to $86.64 a barrel (Dec 22, 2026).",
+     "<strong>European Central Bank deposit rate</strong> was raised from 2.50% to 2.75% (Dec 23, 2026)."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "brent_crude_oil",
+     "name": "Brent crude oil",
+     "from": "$83.33 a barrel",
+     "from_period": "Dec 15, 2026",
+     "to": "$93.05 a barrel",
+     "to_period": "Dec 22, 2026",
+     "move": "11.7%"
+    },
+    {
+     "id": "wti_crude_oil",
+     "name": "WTI crude oil",
+     "from": "$77.73 a barrel",
+     "from_period": "Dec 15, 2026",
+     "to": "$86.64 a barrel",
+     "to_period": "Dec 22, 2026",
+     "move": "11.5%"
+    },
+    {
+     "id": "european_central_bank_deposit_rate",
+     "name": "European Central Bank deposit rate",
+     "from": "2.50%",
+     "from_period": "Dec 22, 2026",
+     "to": "2.75%",
+     "to_period": "Dec 23, 2026",
+     "move": "+0.25 pts"
+    }
+   ],
+   "fed": [
+    {
+     "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+     "date": "2026-12-23",
+     "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-22",
    "date_label": "Dec 22, 2026",
@@ -3156,65 +3209,17 @@
    ],
    "verdict": null,
    "ai_written": true
-  },
-  {
-   "date": "2026-11-06",
-   "date_label": "Nov 6, 2026",
-   "since": "2026-11-05",
-   "since_label": "Nov 5, 2026",
-   "summary": {
-    "headline": "Gilt yields eased slightly after November's quarter-point rate rise to 4.00%.",
-    "items": [
-     "<strong>10-year gilt yield</strong> moved from 5.21% to 5.14% (Nov 4).",
-     "<strong>5-year gilt yield</strong> moved from 4.86% to 4.78% (Nov 4)."
-    ]
-   },
-   "data": [],
-   "market": [
-    {
-     "id": "10_year_gilt_yield",
-     "name": "10-year gilt yield",
-     "from": "5.21%",
-     "from_period": "Nov 3, 2026",
-     "to": "5.14%",
-     "to_period": "Nov 4, 2026",
-     "move": "−0.07 pts"
-    },
-    {
-     "id": "5_year_gilt_yield",
-     "name": "5-year gilt yield",
-     "from": "4.86%",
-     "from_period": "Nov 3, 2026",
-     "to": "4.78%",
-     "to_period": "Nov 4, 2026",
-     "move": "−0.08 pts"
-    }
-   ],
-   "fed": [
-    {
-     "title": "Price efficiency in securities lending",
-     "date": "2026-11-06",
-     "url": "https://www.bankofengland.co.uk/working-paper/2026/price-efficiency-in-securities-lending"
-    },
-    {
-     "title": "The aggregate and distributional implications of credit shocks on housing and rental markets",
-     "date": "2026-11-06",
-     "url": "https://www.bankofengland.co.uk/working-paper/2026/the-aggregate-and-distributional-implications-of-credit-shocks-on-housing-and-rental-markets"
-    },
-    {
-     "title": "Market Participants Survey results - November 2026",
-     "date": "2026-11-06",
-     "url": "https://www.bankofengland.co.uk/markets/market-intelligence/survey-results/2026/market-participants-survey-results-november-2026"
-    }
-   ],
-   "verdict": null,
-   "ai_written": true
   }
  ],
  "qa": {
   "data_errors": [],
   "ai_errors": [],
   "sources_read": [
+   {
+    "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+    "date": "2026-12-23",
+    "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026"
+   },
    {
     "title": "Bank of England statement: Persia International Bank Plc",
     "date": "2026-12-22",
@@ -3239,11 +3244,6 @@
     "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
     "date": "2026-12-17",
     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
-   },
-   {
-    "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
-    "date": "2026-12-17",
-    "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026"
    },
    {
     "title": "Five reasons for 50 − speech by Catherine L. Mann",
