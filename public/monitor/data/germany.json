@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "germany",
- "asof_date": "2026-12-23",
- "asof_label": "Dec 23, 2026",
- "generated_at": "2026-12-23T23:01:55.189Z",
- "data_updated_at": "2026-12-23T23:01:55.189Z",
- "narrative_updated_at": "2026-12-23T23:01:55.189Z",
+ "asof_date": "2026-12-24",
+ "asof_label": "Dec 24, 2026",
+ "generated_at": "2026-12-24T23:03:22.058Z",
+ "data_updated_at": "2026-12-24T23:03:22.058Z",
+ "narrative_updated_at": "2026-12-24T23:03:22.058Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
   "calendar_label": "Official ECB meeting calendar",
   "who": "The European Central Bank (“the ECB”) in Frankfurt, which sets one interest rate for every country that uses the euro, including Germany. Its decision-making group is the Governing Council: the 6 members of the ECB's Executive Board (led by President Christine Lagarde) plus the heads of the 21 national central banks. Germany's voice is Joachim Nagel, President of the Deutsche Bundesbank.",
-  "days_to_decision": 43
+  "days_to_decision": 42
  },
  "kpis": [
   {
    "label": "ECB interest rate",
    "value": "2.75%",
    "note": "Deposit rate",
-   "period": "Dec 23, 2026",
+   "period": "Dec 24, 2026",
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
   },
@@ -557,12 +557,12 @@
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
    "value": "2.75%",
-   "period": "Dec 23, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "2.50% (Dec 22, 2026)",
+   "period": "Dec 24, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "2.75% (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
     "v": 2.75
    },
@@ -575,12 +575,12 @@
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
    "value": "2.90%",
-   "period": "Dec 23, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "2.65% (Dec 22, 2026)",
+   "period": "Dec 24, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "2.90% (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
     "v": 2.9
    },
@@ -672,15 +672,15 @@
    "name": "Euro vs U.S. dollar",
    "source": "ECB reference rate",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
-   "value": "$1.0678 per euro",
-   "period": "Dec 23, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "$1.0690 per euro (Dec 22, 2026)",
+   "value": "$1.0695 per euro",
+   "period": "Dec 24, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "$1.0678 per euro (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
-    "v": 1.0678
+    "v": 1.0695
    },
    "estimate": false
   },
@@ -768,12 +768,11 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "The ECB raised its deposit facility rate to 2.75% and main refinancing rate to 2.90% on December 23, 2026.",
+   "headline": "Isabel Schnabel discussed monetary conditions and price trends in a Frankfurter Allgemeine Zeitung interview on December 24, 2026.",
    "items": [
-    "<strong>ECB deposit facility rate</strong> rose from 2.50% to 2.75% (Dec 23, 2026). This acts as a tighter brake on borrowing and spending.",
-    "<strong>ECB main refinancing rate</strong> rose from 2.65% to 2.90% (Dec 23, 2026).",
-    "<strong>Brent crude oil</strong> rose from $82.01 to $93.05 a barrel, and <strong>WTI crude</strong> rose from $84.47 to $86.64 a barrel, keeping energy cost pressures high.",
-    "<strong>Euro vs U.S. dollar</strong> edged from $1.0690 to $1.0678 per euro, slightly increasing import costs."
+    "<strong>Euro vs U.S. dollar</strong> edged from $1.0678 to $1.0695 per euro (Dec 24, 2026).",
+    "<strong>Brent crude oil</strong> moved from $92.01 to $93.05 a barrel, while <strong>WTI crude</strong> moved from $84.47 to $86.64 a barrel.",
+    "<strong>Isabel Schnabel</strong> gave an interview to Frankfurter Allgemeine Zeitung, providing updated central bank commentary on economic and monetary policy."
    ]
   },
   "verdict": {
@@ -815,7 +814,7 @@
    },
    {
     "title": "Reasons the ECB might raise rates further",
-    "html": "<ul><li><strong>Prices remain above the target.</strong> Euro-area inflation stands at 3.7% in November, above the 2% goal.</li><li><strong>Energy remains elevated.</strong> Brent oil stands at $93.05 a barrel.</li><li><strong>Businesses are passing costs on.</strong> Higher energy costs are increasingly being passed on to sales prices across German industry.</li><li><strong>A weaker euro makes imports dearer.</strong> One euro bought $1.0678. Oil is priced in dollars, so exchange rate movements affect energy costs in Europe.</li><li><strong>Uncertainty persists.</strong> Officials note that geopolitical tensions and energy market risks require continued vigilance.</li></ul>"
+    "html": "<ul><li><strong>Prices remain above the target.</strong> Euro-area inflation stands at 3.7% in November, above the 2% goal.</li><li><strong>Energy remains elevated.</strong> Brent oil stands at $93.05 a barrel.</li><li><strong>Businesses are passing costs on.</strong> Higher energy costs are increasingly being passed on to sales prices across German industry.</li><li><strong>A weaker euro makes imports dearer.</strong> One euro bought $1.0695. Oil is priced in dollars, so exchange rate movements affect energy costs in Europe.</li><li><strong>Uncertainty persists.</strong> Officials note that geopolitical tensions and energy market risks require continued vigilance.</li></ul>"
    },
    {
     "title": "Weighing both sides",
@@ -1104,7 +1103,7 @@
    "other_title": "Other things that could move our view",
    "other": [
     "<strong>Oil, gas and the Middle East.</strong> Energy is the main driver of today's inflation. A new jump in oil or gas would make a rise more likely; a big drop would make waiting easier.",
-    "<strong>The euro.</strong> The euro trades near $1.0678 per euro. A slide makes imported energy dearer and adds to the case for a rise.",
+    "<strong>The euro.</strong> The euro trades near $1.0695 per euro. A slide makes imported energy dearer and adds to the case for a rise.",
     "<strong>Bond market rates.</strong> One reason for Hold is that German long-term rates already rose. If they fall back sharply, that reason weakens.",
     "<strong>Final words from ECB officials.</strong> ECB policymakers normally stop commenting on policy shortly before each meeting (a “quiet period”).",
     "<strong>A financial shock.</strong> Turmoil in euro-area government bond markets or trouble at a big bank would almost certainly push the ECB to hold."
@@ -1344,7 +1343,7 @@
    "euro_vs_u_s_dollar": {
     "now_label": "Weaker euro",
     "now_tone": "bad",
-    "what": "how many U.S. dollars one euro buys ($1.0678 per euro).",
+    "what": "how many U.S. dollars one euro buys ($1.0695 per euro).",
     "why": "oil is priced in dollars; a weaker euro makes energy imports dearer."
    },
    "oil_price_brent_crude_european_benchma": {
@@ -1379,6 +1378,23 @@
    }
   },
   "said": [
+   {
+    "n": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+    "v": "Interview with Frankfurter Allgemeine Zeitung",
+    "p": "ECB interview",
+    "r": "2026-12-24",
+    "pv": "December 24 interview",
+    "s": "ECB",
+    "u": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+    "now": [
+     "now-info",
+     "Monetary policy"
+    ],
+    "w": [
+     "What it said: Interview with Frankfurter Allgemeine Zeitung covering economic and monetary policy topics.",
+     "Why it matters: provides direct insight from Executive Board member Schnabel into the central bank's perspective on policy and economic conditions."
+    ]
+   },
    {
     "n": "ECB updates macroprudential policy strategy for banking sector",
     "v": "Macroprudential policy strategy updated",
@@ -1462,23 +1478,6 @@
     "w": [
      "What it said: discussed bank resilience in the age of AI and emerging risks to cryptography.",
      "Why it matters: highlights Executive Board perspective on technological risks and financial stability."
-    ]
-   },
-   {
-    "n": "Philip R. Lane: Interview with Le Monde",
-    "v": "Interview on monetary policy published",
-    "p": "ECB interview",
-    "r": "2026-12-08",
-    "pv": "December 8 interview release",
-    "s": "ECB",
-    "u": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-    "now": [
-     "now-info",
-     "Monetary policy"
-    ],
-    "w": [
-     "What it said: discussed economic policy developments and the macroeconomic outlook in an interview with Le Monde.",
-     "Why it matters: provides insight from the Chief Economist into the central bank's perspective on euro-area economic conditions."
     ]
    }
   ],
@@ -1762,6 +1761,31 @@
   "Euro liquidity lines and the international monetary system"
  ],
  "changelog": [
+  {
+   "date": "2026-12-24",
+   "date_label": "Dec 24, 2026",
+   "since": "2026-12-23",
+   "since_label": "Dec 23, 2026",
+   "summary": {
+    "headline": "Isabel Schnabel discussed monetary conditions and price trends in a Frankfurter Allgemeine Zeitung interview on December 24, 2026.",
+    "items": [
+     "<strong>Euro vs U.S. dollar</strong> edged from $1.0678 to $1.0695 per euro (Dec 24, 2026).",
+     "<strong>Brent crude oil</strong> moved from $92.01 to $93.05 a barrel, while <strong>WTI crude</strong> moved from $84.47 to $86.64 a barrel.",
+     "<strong>Isabel Schnabel</strong> gave an interview to Frankfurter Allgemeine Zeitung, providing updated central bank commentary on economic and monetary policy."
+    ]
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+     "date": "2026-12-24",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-23",
    "date_label": "Dec 23, 2026",
@@ -2833,36 +2857,17 @@
    ],
    "verdict": null,
    "ai_written": false
-  },
-  {
-   "date": "2026-10-31",
-   "date_label": "Oct 31, 2026",
-   "since": "2026-10-30",
-   "since_label": "Oct 30, 2026",
-   "summary": {
-    "headline": "Here is what is new since the last update.",
-    "items": [
-     "<strong>ECB deposit facility rate (the main policy rate)</strong>: now 2.50%, for Oct 31, 2026. Before: 2.50% (Oct 30, 2026).",
-     "<strong>ECB main refinancing rate</strong>: now 2.65%, for Oct 31, 2026. Before: 2.65% (Oct 30, 2026).",
-     "New official item: <a href=\"https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261030~08d9d540f0.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Philip R. Lane: AI adoption in Europe</a> (2026-10-30).",
-     "New official item: <a href=\"https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261030~e40f864093.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)</a> (2026-10-30).",
-     "New official item: <a href=\"https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261030~e92c3c838c.en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Results of the ECB Survey of Professional Forecasters for the fourth quarter of 2026</a> (2026-10-30)."
-    ]
-   },
-   "data": [],
-   "market": [],
-   "fed": [],
-   "verdict": {
-    "from_text": "HOLD (hold 60% / raise 37% / cut 3%)",
-    "to_text": "HOLD (hold 65% / raise 32% / cut 3%)"
-   },
-   "ai_written": true
   }
  ],
  "qa": {
   "data_errors": [],
   "ai_errors": [],
   "sources_read": [
+   {
+    "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+    "date": "2026-12-24",
+    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+   },
    {
     "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
     "date": "2026-12-21",
@@ -2887,11 +2892,6 @@
     "title": "ECB wage tracker at 2.7% in 2027",
     "date": "2026-12-18",
     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
-   },
-   {
-    "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-    "date": "2026-12-17",
-    "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
    }
   ],
   "coverage": {

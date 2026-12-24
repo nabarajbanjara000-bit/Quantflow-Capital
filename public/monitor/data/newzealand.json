@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "newzealand",
- "asof_date": "2026-12-23",
- "asof_label": "Dec 23, 2026",
- "generated_at": "2026-12-23T23:03:31.744Z",
- "data_updated_at": "2026-12-23T23:03:31.744Z",
- "narrative_updated_at": "2026-12-23T23:03:31.744Z",
+ "asof_date": "2026-12-24",
+ "asof_label": "Dec 24, 2026",
+ "generated_at": "2026-12-24T23:05:00.286Z",
+ "data_updated_at": "2026-12-24T23:05:00.286Z",
+ "narrative_updated_at": "2026-12-24T23:05:00.286Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -64,7 +64,7 @@
    "label": "10-year bond rate",
    "value": "4.71%",
    "note": "",
-   "period": "Dec 23, 2026",
+   "period": "Dec 24, 2026",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield"
   }
@@ -556,15 +556,15 @@
    "name": "90-day bank bill rate",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/3-month-bill-yield",
-   "value": "3.34%",
-   "period": "Dec 23, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "3.35% (Dec 22, 2026)",
+   "value": "3.35%",
+   "period": "Dec 24, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "3.34% (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
-    "v": 3.34
+    "v": 3.35
    },
    "estimate": false
   },
@@ -575,12 +575,12 @@
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/2-year-note-yield",
    "value": "3.92%",
-   "period": "Dec 23, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "3.94% (Dec 22, 2026)",
+   "period": "Dec 24, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "3.94% (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
     "v": 3.925
    },
@@ -593,12 +593,12 @@
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield",
    "value": "4.71%",
-   "period": "Dec 23, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "4.71% (Dec 22, 2026)",
+   "period": "Dec 24, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "4.73% (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
     "v": 4.713
    },
@@ -712,12 +712,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.25%",
-   "period": "Dec 23, 2026",
-   "released": "Dec 23, 2026",
-   "previous": "4.25% (Dec 22, 2026)",
+   "period": "Dec 24, 2026",
+   "released": "Dec 24, 2026",
+   "previous": "4.25% (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
     "v": 4.25
    },
@@ -730,12 +730,12 @@
    "source": "ECB via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.75%",
-   "period": "Dec 23, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "2.50% (Dec 22, 2026)",
+   "period": "Dec 24, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "2.75% (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
     "v": 2.75
    },
@@ -771,11 +771,8 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Crude oil benchmarks rose further, while global interest rates ticked up slightly.",
-   "items": [
-    "<strong>Brent crude oil</strong> rose from $83.33 to $93.05 a barrel, while <strong>WTI crude oil</strong> moved from $77.73 to $86.64 a barrel. Higher energy costs add to import pressures.",
-    "The <strong>ECB deposit rate</strong> increased from 2.50% to 2.75%, keeping global monetary policy restrictive."
-   ]
+   "headline": "No major domestic policy announcements since our last update, while global commodities and bond yields held steady.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -1599,7 +1596,7 @@
    ],
    "10-yr": [
     "4.71%",
-    "Dec 23"
+    "Dec 24"
    ]
   },
   "rate_label": "Current OCR",

@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "switzerland",
- "asof_date": "2026-12-23",
- "asof_label": "Dec 23, 2026",
- "generated_at": "2026-12-23T23:06:05.388Z",
- "data_updated_at": "2026-12-23T23:06:05.388Z",
+ "asof_date": "2026-12-24",
+ "asof_label": "Dec 24, 2026",
+ "generated_at": "2026-12-24T23:07:09.243Z",
+ "data_updated_at": "2026-12-24T23:07:09.243Z",
  "narrative_updated_at": "2026-12-23T23:06:05.388Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
   "calendar_label": "Official SNB time schedule",
   "who": "The Swiss National Bank (“the SNB”), Switzerland’s central bank. Decisions are taken by its <strong>Governing Board</strong>, just three people: Chairman Martin Schlegel, Vice Chairman Antoine Martin and Petra Tschudin. They decide together and publish no vote count.",
-  "days_to_decision": 85
+  "days_to_decision": 84
  },
  "kpis": [
   {
    "label": "SNB policy rate",
    "value": "0.00%",
    "note": "",
-   "period": "Dec 23, 2026",
+   "period": "Dec 24, 2026",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924"
   },
@@ -491,12 +491,12 @@
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
    "value": "0.00%",
-   "period": "Dec 23, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "0.00% (Dec 22, 2026)",
+   "period": "Dec 24, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "0.00% (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
     "v": 0
    },
@@ -527,12 +527,12 @@
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
    "value": "-0.04%",
-   "period": "Dec 22, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "-0.04% (Dec 21, 2026)",
+   "period": "Dec 23, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "-0.04% (Dec 22, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-22",
+   "latest_date": "2026-12-23",
    "raw": {
     "v": -0.04
    },
@@ -580,15 +580,15 @@
    "name": "Euro in francs",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "CHF 0.9256",
-   "period": "Dec 23, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "CHF 0.9267 (Dec 22, 2026)",
+   "value": "CHF 0.9243",
+   "period": "Dec 24, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "CHF 0.9256 (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
-    "v": 0.9256
+    "v": 0.9243
    },
    "estimate": false
   },
@@ -598,15 +598,15 @@
    "name": "U.S. dollar in francs",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "CHF 0.8664",
-   "period": "Dec 23, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "CHF 0.8650 (Dec 22, 2026)",
+   "value": "CHF 0.8653",
+   "period": "Dec 24, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "CHF 0.8664 (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
-    "v": 0.8664
+    "v": 0.8653
    },
    "estimate": false
   },
@@ -682,12 +682,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.75%",
-   "period": "Dec 23, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "2.50% (Dec 22, 2026)",
+   "period": "Dec 24, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "2.75% (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
     "v": 2.75
    },
@@ -723,10 +723,8 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "ECB deposit rate rose from 2.50% to 2.75% on December 23, 2026.",
-   "items": [
-    "<strong>ECB deposit rate</strong> increased from 2.50% to 2.75% (December 23, 2026), shifting interest rate differentials between the euro area and Switzerland."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -2239,6 +2237,6 @@
    "automatic": 10,
    "manual": 28
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }

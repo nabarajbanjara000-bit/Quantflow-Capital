@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "uk",
- "asof_date": "2026-12-23",
- "asof_label": "Dec 23, 2026",
- "generated_at": "2026-12-23T23:06:30.940Z",
- "data_updated_at": "2026-12-23T23:06:30.940Z",
+ "asof_date": "2026-12-24",
+ "asof_label": "Dec 24, 2026",
+ "generated_at": "2026-12-24T23:07:18.359Z",
+ "data_updated_at": "2026-12-24T23:07:18.359Z",
  "narrative_updated_at": "2026-12-23T23:06:30.940Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
   "calendar_label": "Official BoE announcement dates",
   "who": "The Bank of England (“the BoE”), the UK’s central bank. Its interest rate is set by the <strong>Monetary Policy Committee (MPC)</strong>: nine people, led by Governor Andrew Bailey. Five work at the Bank and four are “external” experts from outside. Each member votes, and the Bank publishes every vote by name, so we can see exactly who wanted what.",
-  "days_to_decision": 43
+  "days_to_decision": 42
  },
  "kpis": [
   {
    "label": "Bank of England rate",
    "value": "4.00%",
    "note": "",
-   "period": "Dec 22, 2026",
+   "period": "Dec 23, 2026",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
@@ -601,12 +601,12 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
    "value": "4.00%",
-   "period": "Dec 22, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "4.00% (Dec 21, 2026)",
+   "period": "Dec 23, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "4.00% (Dec 22, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-22",
+   "latest_date": "2026-12-23",
    "raw": {
     "v": 4
    },
@@ -618,15 +618,15 @@
    "name": "SONIA (overnight rate between banks)",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "3.984%",
-   "period": "Dec 21, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "3.986% (Dec 18, 2026)",
+   "value": "3.985%",
+   "period": "Dec 22, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "3.984% (Dec 21, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "raw": {
-    "v": 3.9842
+    "v": 3.9848
    },
    "estimate": false
   },
@@ -685,15 +685,15 @@
    "name": "Pound vs U.S. dollar",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "US$1.2793",
-   "period": "Dec 22, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "US$1.2777 (Dec 21, 2026)",
+   "value": "US$1.2737",
+   "period": "Dec 23, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "US$1.2793 (Dec 22, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-22",
+   "latest_date": "2026-12-23",
    "raw": {
-    "v": 1.2793
+    "v": 1.2737
    },
    "estimate": false
   },
@@ -703,15 +703,15 @@
    "name": "Pound vs euro / trade-weighted index",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "€1.1950",
-   "period": "Dec 22, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "€1.1930 (Dec 21, 2026)",
+   "value": "€1.1938",
+   "period": "Dec 23, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "€1.1950 (Dec 22, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-22",
+   "latest_date": "2026-12-23",
    "raw": {
-    "v": 1.195
+    "v": 1.1938
    },
    "estimate": false
   },
@@ -797,12 +797,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.75%",
-   "period": "Dec 23, 2026",
-   "released": "Detected Dec 23, 2026",
-   "previous": "2.50% (Dec 22, 2026)",
+   "period": "Dec 24, 2026",
+   "released": "Detected Dec 24, 2026",
+   "previous": "2.75% (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
     "v": 2.75
    },
@@ -812,12 +812,8 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Global oil prices rose with Brent crude reaching $93.05 a barrel, while the ECB raised its deposit rate to 2.75%.",
-   "items": [
-    "<strong>Brent crude oil</strong> rose from $83.33 to $93.05 a barrel (Dec 22, 2026).",
-    "<strong>WTI crude oil</strong> rose from $77.73 to $86.64 a barrel (Dec 22, 2026).",
-    "<strong>European Central Bank deposit rate</strong> was raised from 2.50% to 2.75% (Dec 23, 2026)."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -3271,11 +3267,6 @@
     "url": "https://www.bankofengland.co.uk/speech/2026/november/matt-roberts-sklar-speech-at-the-icma-secondary-market-forum"
    },
    {
-    "title": "The UK’s regional growth: unlocking the economy’s full potential - speech by Andrew Bailey",
-    "date": "2026-11-18",
-    "url": "https://www.bankofengland.co.uk/speech/2026/november/andrew-bailey-speech-at-the-annual-institute-of-economic-development-conference-london"
-   },
-   {
     "title": "Sector-specific household inflation uncertainty and monetary policy",
     "date": "2026-12-18",
     "url": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy"
@@ -3310,6 +3301,6 @@
    "automatic": 25,
    "manual": 14
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }
