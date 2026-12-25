@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "germany",
- "asof_date": "2026-12-24",
- "asof_label": "Dec 24, 2026",
- "generated_at": "2026-12-24T23:03:22.058Z",
- "data_updated_at": "2026-12-24T23:03:22.058Z",
+ "asof_date": "2026-12-25",
+ "asof_label": "Dec 25, 2026",
+ "generated_at": "2026-12-25T22:59:35.176Z",
+ "data_updated_at": "2026-12-25T22:59:35.176Z",
  "narrative_updated_at": "2026-12-24T23:03:22.058Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
   "calendar_label": "Official ECB meeting calendar",
   "who": "The European Central Bank (“the ECB”) in Frankfurt, which sets one interest rate for every country that uses the euro, including Germany. Its decision-making group is the Governing Council: the 6 members of the ECB's Executive Board (led by President Christine Lagarde) plus the heads of the 21 national central banks. Germany's voice is Joachim Nagel, President of the Deutsche Bundesbank.",
-  "days_to_decision": 42
+  "days_to_decision": 41
  },
  "kpis": [
   {
    "label": "ECB interest rate",
    "value": "2.75%",
    "note": "Deposit rate",
-   "period": "Dec 24, 2026",
+   "period": "Dec 25, 2026",
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
   },
@@ -557,12 +557,12 @@
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
    "value": "2.75%",
-   "period": "Dec 24, 2026",
-   "released": "Detected Dec 24, 2026",
-   "previous": "2.75% (Dec 23, 2026)",
+   "period": "Dec 25, 2026",
+   "released": "Detected Dec 25, 2026",
+   "previous": "2.75% (Dec 24, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-24",
+   "latest_date": "2026-12-25",
    "raw": {
     "v": 2.75
    },
@@ -575,12 +575,12 @@
    "source": "ECB",
    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
    "value": "2.90%",
-   "period": "Dec 24, 2026",
-   "released": "Detected Dec 24, 2026",
-   "previous": "2.90% (Dec 23, 2026)",
+   "period": "Dec 25, 2026",
+   "released": "Detected Dec 25, 2026",
+   "previous": "2.90% (Dec 24, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-24",
+   "latest_date": "2026-12-25",
    "raw": {
     "v": 2.9
    },
@@ -728,7 +728,7 @@
    "url": "https://fred.stlouisfed.org/series/PNGASEUUSDM",
    "value": "$28.43 per million BTU",
    "period": "Nov 2026",
-   "released": "Dec 17, 2026",
+   "released": "Dec 25, 2026",
    "previous": "$28.63 (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -768,12 +768,8 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Isabel Schnabel discussed monetary conditions and price trends in a Frankfurter Allgemeine Zeitung interview on December 24, 2026.",
-   "items": [
-    "<strong>Euro vs U.S. dollar</strong> edged from $1.0678 to $1.0695 per euro (Dec 24, 2026).",
-    "<strong>Brent crude oil</strong> moved from $92.01 to $93.05 a barrel, while <strong>WTI crude</strong> moved from $84.47 to $86.64 a barrel.",
-    "<strong>Isabel Schnabel</strong> gave an interview to Frankfurter Allgemeine Zeitung, providing updated central bank commentary on economic and monetary policy."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -2898,6 +2894,6 @@
    "automatic": 19,
    "manual": 19
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }
