@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "newzealand",
- "asof_date": "2026-12-25",
- "asof_label": "Dec 25, 2026",
- "generated_at": "2026-12-25T23:02:50.773Z",
- "data_updated_at": "2026-12-25T23:02:50.773Z",
- "narrative_updated_at": "2026-12-25T23:02:50.773Z",
+ "asof_date": "2026-12-26",
+ "asof_label": "Dec 26, 2026",
+ "generated_at": "2026-12-26T21:54:45.961Z",
+ "data_updated_at": "2026-12-26T21:54:45.961Z",
+ "narrative_updated_at": "2026-12-26T21:54:45.961Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -712,12 +712,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.25%",
-   "period": "Dec 25, 2026",
-   "released": "Dec 25, 2026",
-   "previous": "4.25% (Dec 24, 2026)",
+   "period": "Dec 26, 2026",
+   "released": "Dec 26, 2026",
+   "previous": "4.25% (Dec 25, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-25",
+   "latest_date": "2026-12-26",
    "raw": {
     "v": 4.25
    },
@@ -730,17 +730,16 @@
    "source": "ECB via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.75%",
-   "period": "Dec 24, 2026",
-   "released": "Detected Dec 24, 2026",
-   "previous": "2.75% (Dec 23, 2026)",
-   "tag": "old",
+   "period": "Dec 26, 2026",
+   "released": "Detected Dec 26, 2026",
+   "previous": "2.75% (Dec 25, 2026)",
+   "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-24",
+   "latest_date": "2026-12-26",
    "raw": {
     "v": 2.75
    },
-   "estimate": false,
-   "note": "Could not refresh today; showing last collected value."
+   "estimate": false
   },
   "nz_dollar_in_australian_dollars": {
    "id": "nz_dollar_in_australian_dollars",
@@ -772,7 +771,7 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "No new major economic reports or policy decisions since our last update over the holiday period.",
+   "headline": "No important new data since the last update.",
    "items": []
   },
   "verdict": {
@@ -2809,7 +2808,6 @@
  "qa": {
   "data_errors": [
    "nz_dollar_in_us_dollars: HTTP 400 for https://api.stlouisfed.org/fred/series/observations?series_id=DEXNZUS&api_key=***&file_type=json&sort_order=desc&limit=40",
-   "ecb_deposit_rate: fetch timed out after 90s",
    "page https://www.rbnz.govt.nz/news-and-events/news/2026/12/first-deposit-takers-act-enforcement-action: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/12/first-deposit-takers-act-enforcement-action",
    "page https://www.rbnz.govt.nz/news-and-events/news/2026/12/rbnz-encourages-new-zealanders-to-consider-second-banking-relationship-to-strengthen-resilience: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/12/rbnz-encourages-new-zealanders-to-consider-second-banking-relationship-to-strengthen-resilience",
    "page https://www.rbnz.govt.nz/news-and-events/news/2026/12/reserve-bank-confirms-acting-assistant-governor-appointments: HTTP 403 for https://www.rbnz.govt.nz/news-and-events/news/2026/12/reserve-bank-confirms-acting-assistant-governor-appointments",

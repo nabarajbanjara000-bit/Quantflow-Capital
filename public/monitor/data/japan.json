@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "japan",
- "asof_date": "2026-12-25",
- "asof_label": "Dec 25, 2026",
- "generated_at": "2026-12-25T22:59:08.264Z",
- "data_updated_at": "2026-12-25T22:59:08.264Z",
+ "asof_date": "2026-12-26",
+ "asof_label": "Dec 26, 2026",
+ "generated_at": "2026-12-26T21:53:20.793Z",
+ "data_updated_at": "2026-12-26T21:53:20.793Z",
  "narrative_updated_at": "2026-12-25T22:59:08.264Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
   "calendar_label": "Official BoJ meeting schedule",
   "who": "The Bank of Japan (“the BoJ”), Japan's central bank. Its 9-person voting group is called the Policy Board: Governor Ueda Kazuo, two Deputy Governors (Himino Ryozo and Uchida Shinichi) and six other members.",
-  "days_to_decision": 28
+  "days_to_decision": 27
  },
  "kpis": [
   {
@@ -844,30 +844,6 @@
  },
  "releases": [
   {
-   "id": "tokyo_cpi_3",
-   "name": "Tokyo CPI, December",
-   "publisher": "Statistics Bureau",
-   "date": "2026-12-25",
-   "date_label": "Fri Dec 25",
-   "time": "8:30 a.m. JST",
-   "url": "https://www.stat.go.jp/english/data/cpi/1582.html",
-   "what": "Prices in Tokyo's 23 wards, published early as a preview of the nation.",
-   "weekly": false,
-   "timing": "before"
-  },
-  {
-   "id": "labour_force_survey_3",
-   "name": "Labour Force Survey, November",
-   "publisher": "MHLW",
-   "date": "2026-12-25",
-   "date_label": "Fri Dec 25",
-   "time": "8:30 a.m. JST",
-   "url": "https://www.stat.go.jp/english/data/roudou/1543.html",
-   "what": "The unemployment rate and how many jobs are on offer per job seeker.",
-   "weekly": false,
-   "timing": "before"
-  },
-  {
    "id": "summary_of_opinions_2",
    "name": "Summary of Opinions, December meeting",
    "publisher": "BoJ",
@@ -882,13 +858,8 @@
  ],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
-   "items": [
-    "Tokyo core CPI (without fresh food) rose from 2.8% (November) to 3.1% (December).",
-    "Tokyo CPI without fresh food and energy rose from 2.5% (November) to 2.6% (December).",
-    "New official item: Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027) (2026-12-25).",
-    "New official item: Liquidity Indicators in the JGB Markets (November) (2026-12-25)."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -3318,6 +3289,6 @@
    "automatic": 27,
    "manual": 13
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }
