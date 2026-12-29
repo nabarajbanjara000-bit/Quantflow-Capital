@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "uk",
- "asof_date": "2026-12-28",
- "asof_label": "Dec 28, 2026",
- "generated_at": "2026-12-29T02:01:33.973Z",
- "data_updated_at": "2026-12-29T02:01:33.973Z",
- "narrative_updated_at": "2026-12-23T23:06:30.940Z",
+ "asof_date": "2026-12-29",
+ "asof_label": "Dec 29, 2026",
+ "generated_at": "2026-12-29T23:47:13.661Z",
+ "data_updated_at": "2026-12-29T23:47:13.661Z",
+ "narrative_updated_at": "2026-12-29T23:47:13.661Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
   "calendar_label": "Official BoE announcement dates",
   "who": "The Bank of England (“the BoE”), the UK’s central bank. Its interest rate is set by the <strong>Monetary Policy Committee (MPC)</strong>: nine people, led by Governor Andrew Bailey. Five work at the Bank and four are “external” experts from outside. Each member votes, and the Bank publishes every vote by name, so we can see exactly who wanted what.",
-  "days_to_decision": 38
+  "days_to_decision": 37
  },
  "kpis": [
   {
    "label": "Bank of England rate",
    "value": "4.00%",
    "note": "",
-   "period": "Dec 23, 2026",
+   "period": "Dec 24, 2026",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
@@ -601,12 +601,12 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
    "value": "4.00%",
-   "period": "Dec 23, 2026",
-   "released": "Detected Dec 24, 2026",
-   "previous": "4.00% (Dec 22, 2026)",
+   "period": "Dec 24, 2026",
+   "released": "Detected Dec 29, 2026",
+   "previous": "4.00% (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
     "v": 4
    },
@@ -618,15 +618,15 @@
    "name": "SONIA (overnight rate between banks)",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "3.985%",
-   "period": "Dec 22, 2026",
-   "released": "Detected Dec 24, 2026",
-   "previous": "3.984% (Dec 21, 2026)",
+   "value": "3.986%",
+   "period": "Dec 23, 2026",
+   "released": "Detected Dec 29, 2026",
+   "previous": "3.985% (Dec 22, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-22",
+   "latest_date": "2026-12-23",
    "raw": {
-    "v": 3.9848
+    "v": 3.9855
    },
    "estimate": false
   },
@@ -685,15 +685,15 @@
    "name": "Pound vs U.S. dollar",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "US$1.2737",
-   "period": "Dec 23, 2026",
-   "released": "Detected Dec 24, 2026",
-   "previous": "US$1.2793 (Dec 22, 2026)",
+   "value": "US$1.2794",
+   "period": "Dec 24, 2026",
+   "released": "Detected Dec 29, 2026",
+   "previous": "US$1.2737 (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
-    "v": 1.2737
+    "v": 1.2794
    },
    "estimate": false
   },
@@ -703,15 +703,15 @@
    "name": "Pound vs euro / trade-weighted index",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "€1.1938",
-   "period": "Dec 23, 2026",
-   "released": "Detected Dec 24, 2026",
-   "previous": "€1.1950 (Dec 22, 2026)",
+   "value": "€1.1954",
+   "period": "Dec 24, 2026",
+   "released": "Detected Dec 29, 2026",
+   "previous": "€1.1938 (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
-    "v": 1.1938
+    "v": 1.1954
    },
    "estimate": false
   },
@@ -812,8 +812,10 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
-   "items": []
+   "headline": "Published minutes of the Standards Advisory Panel highlight ongoing payment standards work.",
+   "items": [
+    "<strong>Standards Advisory Panel</strong> published minutes from its November meeting on December 29, reviewing retail payment standards and API messaging formats."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
@@ -1387,8 +1389,25 @@
   },
   "said": [
    {
+    "n": "Standards Advisory Panel minutes",
+    "v": "Minutes of the Standards Advisory Panel - November 2026",
+    "p": "Meeting, Nov 4, 2025",
+    "r": "Dec 29, 2026",
+    "pv": "December hold decision",
+    "s": "Bank of England",
+    "u": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+    "now": [
+     "now-info",
+     "Panel minutes"
+    ],
+    "w": [
+     "What it said: The Panel discussed the vision for future retail standards, including an update from Pay.UK, on the current thinking around the ISO 20022 standard and FPS.",
+     "Why it matters: highlights ongoing development and technical improvements in the UK payments ecosystem."
+    ]
+   },
+   {
     "n": "Court of Directors minutes",
-    "v": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+    "v": "Minutes of consoles and Court of Directors held on 22 October 2026",
     "p": "Meeting, Oct 22, 2026",
     "r": "Dec 23, 2026",
     "pv": "December hold decision",
@@ -1489,23 +1508,6 @@
     ]
    },
    {
-    "n": "Andrew Bailey speech at joint FCA and BoE event",
-    "v": "Modernising UK financial markets: from experimentation to adoption",
-    "p": "Speech, Dec 7, 2026",
-    "r": "Dec 7, 2026",
-    "pv": "Speech in London",
-    "s": "Bank of England",
-    "u": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
-    "now": [
-     "now-info",
-     "Speech"
-    ],
-    "w": [
-     "What it said: The appropriate measure of success is not the number of experiments undertaken, but whether innovation produces better functioning financial markets that are more efficient, resilient, and competitive.",
-     "Why it matters: highlights the shift towards practical adoption of tokenisation under the joint regulatory roadmap."
-    ]
-   },
-   {
     "n": "November decision and vote",
     "v": "Increased Bank Rate to 4.00%, 8 votes to 1",
     "p": "Meeting ended Nov 4, 2026",
@@ -1526,7 +1528,7 @@
   "gaps": [
    "<strong>Market odds for February.</strong> Official live figures for market-implied rate chances from overnight index swaps were not collected.",
    "<strong>The 2-year gilt rate.</strong> We used the BoE’s 5-year and 10-year yields; a 2-year figure was not collected.",
-   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 23, 2026, fetching official pages directly from the BoE and ONS."
+   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 29, 2026, fetching official pages directly from the BoE and ONS."
   ],
   "group_intros": {
    "prices": "These numbers show how fast prices are rising. The BoE’s target is 2% a year for CPI. With November CPI at 3.6% and the BoE projecting inflation around 4% next year, the BoE watches closely for second-round effects.",
@@ -1771,6 +1773,29 @@
   "the case for further rate increases is not compelling to me unless energy prices remain high for an extended period"
  ],
  "changelog": [
+  {
+   "date": "2026-12-29",
+   "date_label": "Dec 29, 2026",
+   "since": "2026-12-28",
+   "since_label": "Dec 28, 2026",
+   "summary": {
+    "headline": "Published minutes of the Standards Advisory Panel highlight ongoing payment standards work.",
+    "items": [
+     "<strong>Standards Advisory Panel</strong> published minutes from its November meeting on December 29, reviewing retail payment standards and API messaging formats."
+    ]
+   },
+   "data": [],
+   "market": [],
+   "fed": [
+    {
+     "title": "Minutes of the Standards Advisory Panel - November 2026",
+     "date": "2026-12-29",
+     "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026"
+    }
+   ],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-23",
    "date_label": "Dec 23, 2026",
@@ -3171,46 +3196,17 @@
    ],
    "verdict": null,
    "ai_written": false
-  },
-  {
-   "date": "2026-11-09",
-   "date_label": "Nov 9, 2026",
-   "since": "2026-11-08",
-   "since_label": "Nov 8, 2026",
-   "summary": {
-    "headline": "Governor Andrew Bailey spoke on central bank independence and AI-driven productivity shocks.",
-    "items": [
-     "<strong>Governor Andrew Bailey</strong> delivered a speech in Zurich on central bank independence on November 9, 2026, noting that while supply shocks challenge monetary policy, technology and AI are showing signs of positive supply effects supporting UK activity (<a href=\"https://www.bankofengland.co.uk/speech/2026/november/andrew-bailey-speech-at-swiss-institute-international-studies-lecture-series\" target=\"_blank\" rel=\"noopener noreferrer\">BoE</a>).",
-     "<strong>SONIA overnight rate</strong> moved from 3.733% to 3.982% following November's rate rise."
-    ]
-   },
-   "data": [],
-   "market": [
-    {
-     "id": "sonia_overnight_rate_between_banks",
-     "name": "SONIA (overnight rate between banks)",
-     "from": "3.733%",
-     "from_period": "Nov 4, 2026",
-     "to": "3.982%",
-     "to_period": "Nov 5, 2026",
-     "move": "+0.25 pts"
-    }
-   ],
-   "fed": [
-    {
-     "title": "Central Bank independence in today’s world - Speech by Andrew Bailey",
-     "date": "2026-11-09",
-     "url": "https://www.bankofengland.co.uk/speech/2026/november/andrew-bailey-speech-at-swiss-institute-international-studies-lecture-series"
-    }
-   ],
-   "verdict": null,
-   "ai_written": true
   }
  ],
  "qa": {
   "data_errors": [],
   "ai_errors": [],
   "sources_read": [
+   {
+    "title": "Minutes of the Standards Advisory Panel - November 2026",
+    "date": "2026-12-29",
+    "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026"
+   },
    {
     "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
     "date": "2026-12-23",
@@ -3235,11 +3231,6 @@
     "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
     "date": "2026-12-17",
     "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026"
-   },
-   {
-    "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-    "date": "2026-12-17",
-    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
    },
    {
     "title": "Five reasons for 50 − speech by Catherine L. Mann",
@@ -3301,6 +3292,6 @@
    "automatic": 25,
    "manual": 14
   },
-  "ai_ran": false
+  "ai_ran": true
  }
 }

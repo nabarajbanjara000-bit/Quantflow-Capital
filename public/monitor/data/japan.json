@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "japan",
- "asof_date": "2026-12-28",
- "asof_label": "Dec 28, 2026",
- "generated_at": "2026-12-29T01:57:05.681Z",
- "data_updated_at": "2026-12-29T01:57:05.681Z",
+ "asof_date": "2026-12-29",
+ "asof_label": "Dec 29, 2026",
+ "generated_at": "2026-12-29T23:42:45.274Z",
+ "data_updated_at": "2026-12-29T23:42:45.274Z",
  "narrative_updated_at": "2026-12-29T01:57:05.680Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
   "calendar_label": "Official BoJ meeting schedule",
   "who": "The Bank of Japan (“the BoJ”), Japan's central bank. Its 9-person voting group is called the Policy Board: Governor Ueda Kazuo, two Deputy Governors (Himino Ryozo and Uchida Shinichi) and six other members.",
-  "days_to_decision": 25
+  "days_to_decision": 24
  },
  "kpis": [
   {
@@ -842,27 +842,11 @@
    "manual": true
   }
  },
- "releases": [
-  {
-   "id": "summary_of_opinions_2",
-   "name": "Summary of Opinions, December meeting",
-   "publisher": "BoJ",
-   "date": "2026-12-28",
-   "date_label": "Mon Dec 28",
-   "time": "8:50 a.m. JST",
-   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
-   "what": "Unnamed comments from each Board member at the December meeting.",
-   "weekly": false,
-   "timing": "before"
-  }
- ],
+ "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Summary of Opinions from the December meeting published, showing ongoing debate on policy normalization.",
-   "items": [
-    "<strong>Summary of Opinions</strong> published on December 27, detailing board discussions from the December 17–18 meeting.",
-    "<strong>Yen exchange rate</strong> stands at ¥161.90 per US dollar (Dec. 25), while 10-year government bond yields remain at 2.77%."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -3278,6 +3262,6 @@
    "automatic": 27,
    "manual": 13
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }
