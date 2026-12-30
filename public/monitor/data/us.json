@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "us",
- "asof_date": "2026-12-29",
- "asof_label": "Dec 29, 2026",
- "generated_at": "2026-12-29T23:42:17.350Z",
- "data_updated_at": "2026-12-29T23:42:17.350Z",
+ "asof_date": "2026-12-30",
+ "asof_label": "Dec 30, 2026",
+ "generated_at": "2026-12-30T23:49:46.525Z",
+ "data_updated_at": "2026-12-30T23:49:46.525Z",
  "narrative_updated_at": "2026-12-29T23:42:17.350Z",
- "narrative_stale": false,
+ "narrative_stale": true,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
   "code": "us",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "calendar_label": "Official Fed meeting calendar",
   "who": "The Federal Reserve (“the Fed”), America's central bank. Its 12-person voting group is called the FOMC (Federal Open Market Committee).",
-  "days_to_decision": 29
+  "days_to_decision": 28
  },
  "kpis": [
   {
    "label": "Fed interest rate",
    "value": "4.00% – 4.25%",
    "note": "",
-   "period": "In effect Dec 29, 2026",
+   "period": "In effect Dec 30, 2026",
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "5.07%",
+   "value": "5.06%",
    "note": "",
-   "period": "Dec 29, 2026",
+   "period": "Dec 30, 2026",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610"
   }
@@ -309,15 +309,15 @@
    "name": "10-year inflation expectation (from bond markets)",
    "source": "FRED (St. Louis Fed)",
    "url": "https://fred.stlouisfed.org/series/T10YIE",
-   "value": "2.18%",
-   "period": "Dec 29, 2026",
-   "released": "Dec 29, 2026",
-   "previous": "2.17% (Dec 28, 2026)",
+   "value": "2.16%",
+   "period": "Dec 30, 2026",
+   "released": "Dec 30, 2026",
+   "previous": "2.18% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
-    "v": 2.18
+    "v": 2.16
    },
    "estimate": false
   },
@@ -457,7 +457,7 @@
    "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
    "value": "2.1%",
    "period": "Oct 2026",
-   "released": "Dec 2, 2026",
+   "released": "Dec 1, 2026",
    "previous": "2.2% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -530,7 +530,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "+0.3% in the month",
    "period": "Nov 2026",
-   "released": "Dec 23, 2026",
+   "released": "Dec 24, 2026",
    "previous": "−0.1% (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -583,12 +583,12 @@
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
    "value": "4.00% – 4.25%",
-   "period": "In effect Dec 29, 2026",
+   "period": "In effect Dec 30, 2026",
    "released": "Changed Dec 10, 2026",
    "previous": "3.75% – 4.00% (before Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
     "lo": 4,
     "hi": 4.25,
@@ -605,12 +605,12 @@
    "source": "Federal Reserve Bank of New York",
    "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "value": "4.14%",
-   "period": "Dec 28, 2026",
-   "released": "Dec 29, 2026",
-   "previous": "4.14% (Dec 24, 2026)",
+   "period": "Dec 29, 2026",
+   "released": "Dec 30, 2026",
+   "previous": "4.14% (Dec 28, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-28",
+   "latest_date": "2026-12-29",
    "raw": {
     "v": 4.14
    },
@@ -622,15 +622,15 @@
    "name": "3-month Treasury bill",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "4.47%",
-   "period": "Dec 29, 2026",
-   "released": "Detected Dec 29, 2026",
-   "previous": "4.50% (Dec 28, 2026)",
+   "value": "4.46%",
+   "period": "Dec 30, 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "4.47% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
-    "v": 4.47
+    "v": 4.46
    },
    "estimate": false
   },
@@ -640,15 +640,15 @@
    "name": "2-year Treasury yield",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "4.85%",
-   "period": "Dec 29, 2026",
-   "released": "Detected Dec 29, 2026",
-   "previous": "4.85% (Dec 28, 2026)",
+   "value": "4.83%",
+   "period": "Dec 30, 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "4.85% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
-    "v": 4.85
+    "v": 4.83
    },
    "estimate": false
   },
@@ -658,15 +658,15 @@
    "name": "10-year Treasury yield",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "5.07%",
-   "period": "Dec 29, 2026",
-   "released": "Detected Dec 29, 2026",
-   "previous": "5.04% (Dec 28, 2026)",
+   "value": "5.06%",
+   "period": "Dec 30, 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "5.07% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
-    "v": 5.07
+    "v": 5.06
    },
    "estimate": false
   },
@@ -676,15 +676,15 @@
    "name": "30-year Treasury yield",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "5.46%",
-   "period": "Dec 29, 2026",
-   "released": "Detected Dec 29, 2026",
-   "previous": "5.44% (Dec 28, 2026)",
+   "value": "5.47%",
+   "period": "Dec 30, 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "5.46% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
-    "v": 5.46
+    "v": 5.47
    },
    "estimate": false
   },
@@ -694,15 +694,15 @@
    "name": "High-yield credit spread",
    "source": "FRED / ICE BofA",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "value": "3.52%",
-   "period": "Dec 28, 2026",
-   "released": "Dec 29, 2026",
-   "previous": "3.53% (Dec 24, 2026)",
+   "value": "3.51%",
+   "period": "Dec 29, 2026",
+   "released": "Dec 30, 2026",
+   "previous": "3.52% (Dec 28, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-28",
+   "latest_date": "2026-12-29",
    "raw": {
-    "v": 3.52
+    "v": 3.51
    },
    "estimate": false
   },
@@ -714,7 +714,7 @@
    "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
    "value": "Median 3.6%",
    "period": "End of 2029",
-   "released": "Dec 16, 2026",
+   "released": "Dec 9, 2026",
    "previous": "—",
    "tag": "official",
    "manual": false,
@@ -743,15 +743,15 @@
    "name": "Oil price (WTI crude)",
    "source": "EIA via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-   "value": "$86.64 a barrel",
-   "period": "Dec 22, 2026",
-   "released": "Dec 23, 2026",
-   "previous": "$84.47 (Dec 21, 2026)",
+   "value": "$80.90 a barrel",
+   "period": "Dec 29, 2026",
+   "released": "Dec 30, 2026",
+   "previous": "$82.42 (Dec 28, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-22",
+   "latest_date": "2026-12-29",
    "raw": {
-    "v": 86.64
+    "v": 80.9
    },
    "estimate": false
   },
@@ -780,12 +780,12 @@
    "source": "ECB via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.75%",
-   "period": "Dec 29, 2026",
-   "released": "Dec 29, 2026",
-   "previous": "2.75% (Dec 28, 2026)",
+   "period": "Dec 30, 2026",
+   "released": "Dec 30, 2026",
+   "previous": "2.75% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
     "v": 2.75
    },
@@ -823,7 +823,8 @@
   "what_changed": {
    "headline": "Here is what is new since the last update.",
    "items": [
-    "<strong>U.S. gasoline, regular</strong>: now $3.318 a gallon, for Week ending Dec 28, 2026. Before: $3.324 a gallon, for Week ending Dec 21, 2026."
+    "<strong>Oil price (WTI crude)</strong> moved -6.6%: now $80.90 a barrel, was $86.64 a barrel.",
+    "New official item: <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Minutes of the Federal Open Market Committee, December 8-9, 2026</a> (2026-12-30)."
    ]
   },
   "verdict": {
@@ -1659,8 +1660,8 @@
     "Nov"
    ],
    "10-yr": [
-    "5.07%",
-    "Dec 29"
+    "5.06%",
+    "Dec 30"
    ]
   },
   "rate_label": "Current Fed rate",
@@ -1789,6 +1790,40 @@
   "some flexibility about when those hikes will occur."
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "date_label": "Dec 30, 2026",
+   "since": "2026-12-29",
+   "since_label": "Dec 29, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "<strong>Oil price (WTI crude)</strong> moved -6.6%: now $80.90 a barrel, was $86.64 a barrel.",
+     "New official item: <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Minutes of the Federal Open Market Committee, December 8-9, 2026</a> (2026-12-30)."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "oil_price_wti_crude",
+     "name": "Oil price (WTI crude)",
+     "from": "$86.64 a barrel",
+     "from_period": "Dec 22, 2026",
+     "to": "$80.90 a barrel",
+     "to_period": "Dec 29, 2026",
+     "move": "-6.6%"
+    }
+   ],
+   "fed": [
+    {
+     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+     "date": "2026-12-30",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+    }
+   ],
+   "verdict": null,
+   "ai_written": false
+  },
   {
    "date": "2026-12-29",
    "date_label": "Dec 29, 2026",
@@ -3342,132 +3377,19 @@
    ],
    "verdict": null,
    "ai_written": true
-  },
-  {
-   "date": "2026-11-10",
-   "date_label": "Nov 10, 2026",
-   "since": "2026-11-09",
-   "since_label": "Nov 9, 2026",
-   "summary": {
-    "headline": "The October CPI report showed headline consumer prices rising 0.4% in the month and core CPI rising 0.3%, while officials Bowman and Waller signaled that further policy tightening may be needed soon.",
-    "items": [
-     "<strong>Consumer Price Index (CPI)</strong> for October 2026 showed a monthly rise of +0.4% for all items and +0.3% for core CPI.",
-     "<strong>Gasoline prices</strong> dipped from $4.153 to $3.995 a gallon in the week ending November 9, 2026.",
-     "<strong>Treasury yields</strong> moved higher across the board on November 10, with the 10-year yield reaching 4.98%."
-    ]
-   },
-   "data": [
-    {
-     "id": "consumer_price_index_cpi_all_items",
-     "name": "Consumer Price Index (CPI), all items",
-     "from": "+3.7% vs a year ago",
-     "from_period": "Sep 2026 (+0.6% in the month)",
-     "to": "n/a",
-     "to_period": "Oct 2026 (+0.4% in the month)"
-    },
-    {
-     "id": "core_cpi_without_food_and_energy",
-     "name": "Core CPI (without food and energy)",
-     "from": "+2.6% vs a year ago",
-     "from_period": "Sep 2026 (+0.3% in the month)",
-     "to": "n/a",
-     "to_period": "Oct 2026 (+0.3% in the month)"
-    },
-    {
-     "id": "cpi_energy",
-     "name": "CPI energy",
-     "from": "+20.4% vs a year ago",
-     "from_period": "Sep 2026 (+5.2% in the month)",
-     "to": "n/a",
-     "to_period": "Oct 2026 (+0.7% in the month)"
-    },
-    {
-     "id": "cpi_shelter_housing_costs",
-     "name": "CPI shelter (housing costs)",
-     "from": "+3.2% vs a year ago",
-     "from_period": "Sep 2026 (+0.4% in the month)",
-     "to": "n/a",
-     "to_period": "Oct 2026 (+0.3% in the month)"
-    },
-    {
-     "id": "u_s_gasoline_regular",
-     "name": "U.S. gasoline, regular",
-     "from": "$4.153 a gallon",
-     "from_period": "Week ending Nov 2, 2026",
-     "to": "$3.995 a gallon",
-     "to_period": "Week ending Nov 9, 2026"
-    }
-   ],
-   "market": [
-    {
-     "id": "3_month_treasury_bill",
-     "name": "3-month Treasury bill",
-     "from": "4.24%",
-     "from_period": "Nov 9, 2026",
-     "to": "4.30%",
-     "to_period": "Nov 10, 2026",
-     "move": "+0.06 pts"
-    },
-    {
-     "id": "2_year_treasury_yield",
-     "name": "2-year Treasury yield",
-     "from": "4.56%",
-     "from_period": "Nov 9, 2026",
-     "to": "4.73%",
-     "to_period": "Nov 10, 2026",
-     "move": "+0.17 pts"
-    },
-    {
-     "id": "10_year_treasury_yield",
-     "name": "10-year Treasury yield",
-     "from": "4.88%",
-     "from_period": "Nov 9, 2026",
-     "to": "4.98%",
-     "to_period": "Nov 10, 2026",
-     "move": "+0.10 pts"
-    },
-    {
-     "id": "30_year_treasury_yield",
-     "name": "30-year Treasury yield",
-     "from": "5.26%",
-     "from_period": "Nov 9, 2026",
-     "to": "5.35%",
-     "to_period": "Nov 10, 2026",
-     "move": "+0.09 pts"
-    },
-    {
-     "id": "high_yield_credit_spread",
-     "name": "High-yield credit spread",
-     "from": "3.42%",
-     "from_period": "Nov 6, 2026",
-     "to": "3.34%",
-     "to_period": "Nov 9, 2026",
-     "move": "−0.08 pts"
-    }
-   ],
-   "fed": [
-    {
-     "title": "Bowman, The U.S. Economy and Considerations for Monetary Policy",
-     "date": "2026-11-10",
-     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm"
-    },
-    {
-     "title": "Waller, The Economic Outlook and Some Thoughts on Labor Market Dynamism",
-     "date": "2026-11-10",
-     "url": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm"
-    }
-   ],
-   "verdict": {
-    "from_text": "HOLD (hold 70% / raise 28% / cut 2%)",
-    "to_text": "HOLD (hold 65% / raise 33% / cut 2%)"
-   },
-   "ai_written": true
   }
  ],
  "qa": {
   "data_errors": [],
-  "ai_errors": [],
+  "ai_errors": [
+   "Gemini unavailable (gemini-3.5-flash-lite: HTTP 503)"
+  ],
   "sources_read": [
+   {
+    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "date": "2026-12-30",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+   },
    {
     "title": "Federal Reserve issues FOMC statement",
     "date": "2026-12-09",
@@ -3477,11 +3399,6 @@
     "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
     "date": "2026-12-09",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
-   },
-   {
-    "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-    "date": "2026-11-24",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"
    },
    {
     "title": "Bowman, Opening Remarks",

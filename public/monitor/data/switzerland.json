@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "switzerland",
- "asof_date": "2026-12-29",
- "asof_label": "Dec 29, 2026",
- "generated_at": "2026-12-29T23:46:17.132Z",
- "data_updated_at": "2026-12-29T23:46:17.132Z",
- "narrative_updated_at": "2026-12-23T23:06:05.388Z",
+ "asof_date": "2026-12-30",
+ "asof_label": "Dec 30, 2026",
+ "generated_at": "2026-12-30T23:56:16.802Z",
+ "data_updated_at": "2026-12-30T23:56:16.802Z",
+ "narrative_updated_at": "2026-12-30T23:56:16.802Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
   "calendar_label": "Official SNB time schedule",
   "who": "The Swiss National Bank (“the SNB”), Switzerland’s central bank. Decisions are taken by its <strong>Governing Board</strong>, just three people: Chairman Martin Schlegel, Vice Chairman Antoine Martin and Petra Tschudin. They decide together and publish no vote count.",
-  "days_to_decision": 79
+  "days_to_decision": 78
  },
  "kpis": [
   {
    "label": "SNB policy rate",
    "value": "0.00%",
    "note": "",
-   "period": "Dec 29, 2026",
+   "period": "Dec 30, 2026",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "0.643%",
+   "value": "0.622%",
    "note": "",
-   "period": "Dec 29, 2026",
+   "period": "Dec 30, 2026",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates"
   }
@@ -472,15 +472,15 @@
    "name": "KOF Economic Barometer",
    "source": "KOF Swiss Economic Institute (ETH Zurich)",
    "url": "https://kof.ethz.ch/en/news-and-events/media/press-releases/2026/09/kof-economic-barometer-2026-09.html",
-   "value": "106.1",
-   "period": "Nov 2026",
-   "released": "Detected Dec 1, 2026",
-   "previous": "107.6 (Oct 2026)",
+   "value": "103.9",
+   "period": "Dec 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "105.4 (Nov 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-11-01",
+   "latest_date": "2026-12-01",
    "raw": {
-    "v": 106.11031947139574
+    "v": 103.88283692816803
    },
    "estimate": false
   },
@@ -491,12 +491,12 @@
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
    "value": "0.00%",
-   "period": "Dec 29, 2026",
-   "released": "Detected Dec 29, 2026",
-   "previous": "0.00% (Dec 28, 2026)",
+   "period": "Dec 30, 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "0.00% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
     "v": 0
    },
@@ -527,12 +527,12 @@
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
    "value": "-0.04%",
-   "period": "Dec 28, 2026",
-   "released": "Detected Dec 29, 2026",
-   "previous": "-0.04% (Dec 24, 2026)",
+   "period": "Dec 29, 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "-0.04% (Dec 28, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-28",
+   "latest_date": "2026-12-29",
    "raw": {
     "v": -0.04
    },
@@ -544,15 +544,15 @@
    "name": "10-year Confederation bond yield",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "0.643%",
-   "period": "Dec 29, 2026",
-   "released": "Detected Dec 29, 2026",
-   "previous": "0.613% (Dec 28, 2026)",
+   "value": "0.622%",
+   "period": "Dec 30, 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "0.643% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
-    "v": 0.643
+    "v": 0.622
    },
    "estimate": false
   },
@@ -562,15 +562,15 @@
    "name": "2-year Confederation bond yield",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/switzerland/2-year-note-yield",
-   "value": "0.27%",
-   "period": "Dec 29, 2026",
-   "released": "Detected Dec 29, 2026",
-   "previous": "0.31% (Dec 28, 2026)",
+   "value": "0.28%",
+   "period": "Dec 30, 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "0.26% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
-    "v": 0.267
+    "v": 0.282
    },
    "estimate": false
   },
@@ -580,15 +580,15 @@
    "name": "Euro in francs",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "CHF 0.9225",
-   "period": "Dec 29, 2026",
-   "released": "Detected Dec 29, 2026",
-   "previous": "CHF 0.9239 (Dec 28, 2026)",
+   "value": "CHF 0.9206",
+   "period": "Dec 30, 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "CHF 0.9225 (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
-    "v": 0.9225
+    "v": 0.9206
    },
    "estimate": false
   },
@@ -598,15 +598,15 @@
    "name": "U.S. dollar in francs",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "CHF 0.8647",
-   "period": "Dec 29, 2026",
-   "released": "Detected Dec 29, 2026",
-   "previous": "CHF 0.8647 (Dec 28, 2026)",
+   "value": "CHF 0.8677",
+   "period": "Dec 30, 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "CHF 0.8647 (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
-    "v": 0.8647
+    "v": 0.8677
    },
    "estimate": false
   },
@@ -682,12 +682,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.75%",
-   "period": "Dec 29, 2026",
-   "released": "Detected Dec 28, 2026",
-   "previous": "2.75% (Dec 28, 2026)",
+   "period": "Dec 30, 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "2.75% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
     "v": 2.75
    },
@@ -723,8 +723,10 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "No important new data since the last update.",
-   "items": []
+   "headline": "The KOF Economic Barometer ticked down from 105.4 to 103.9 in December.",
+   "items": [
+    "<strong>KOF Economic Barometer</strong> fell from 105.4 (November) to 103.9 (December), signaling a slight easing in leading economic momentum while remaining at a favorable level."
+   ]
   },
   "verdict": {
    "most_likely": "hold",
@@ -1012,7 +1014,7 @@
     "area": "Growth",
     "grade": "green",
     "one": "Growth momentum is solid with expected GDP growth of 1.7% for 2026 and ~1.5% for 2027.",
-    "look": "Sport-adjusted GDP growth, retail sales, and KOF Economic Barometer (106.1).",
+    "look": "Sport-adjusted GDP growth, retail sales, and KOF Economic Barometer (103.9).",
     "why": "Economic activity is solid, supported by company talks and capacity utilisation, despite third-quarter moderation in specific sectors.",
     "change": "A sharp economic slowdown or major trade shocks → amber.",
     "matters": "Solid growth underpins the SNB's current policy stance."
@@ -1021,7 +1023,7 @@
     "area": "Money markets",
     "grade": "green",
     "one": "Money markets function smoothly with SARON aligned near the policy rate.",
-    "look": "SARON (−0.04%), 10-year Confederation bond yield (0.592%), and exchange rates (EUR/CHF 0.9256).",
+    "look": "SARON (−0.04%), 10-year Confederation bond yield (0.622%), and exchange rates (EUR/CHF 0.9206).",
     "why": "The policy rate transmission is working as intended, and the SNB remains ready to intervene in foreign exchange markets if necessary.",
     "change": "Dislocation in money markets or sharp franc appreciation → amber.",
     "matters": "Stable money markets ensure effective implementation of monetary policy."
@@ -1161,16 +1163,16 @@
     "why": "+3.2% vs a year ago in August."
    },
    "kof_economic_barometer": {
-    "now_label": "106.1",
+    "now_label": "103.9",
     "now_tone": "good",
     "what": "leading economic indicator for Switzerland.",
-    "why": "at 106.1 in November, signaling a favorable outlook."
+    "why": "at 103.9 in December, signaling a favorable outlook."
    },
    "snb_policy_rate": {
     "now_label": "0.00%",
     "now_tone": "info",
     "what": "the SNB's policy interest rate.",
-    "why": "maintained at 0.00% on December 23, 2026."
+    "why": "maintained at 0.00% on December 30, 2026."
    },
    "rate_on_banks_deposits_above_the_thres": {
     "now_label": "−0.25%",
@@ -1185,25 +1187,25 @@
     "why": "trades closely around the policy rate."
    },
    "10_year_confederation_bond_yield": {
-    "now_label": "0.592%",
+    "now_label": "0.622%",
     "now_tone": "info",
     "what": "long-term government borrowing cost.",
     "why": "reflects general market conditions."
    },
    "2_year_confederation_bond_yield": {
-    "now_label": "0.27%",
+    "now_label": "0.28%",
     "now_tone": "info",
     "what": "short-term government borrowing cost.",
     "why": "signals market expectations."
    },
    "euro_in_francs": {
-    "now_label": "CHF 0.9256",
+    "now_label": "CHF 0.9206",
     "now_tone": "info",
     "what": "exchange rate for one euro in Swiss francs.",
     "why": "influences import costs and monetary conditions."
    },
    "u_s_dollar_in_francs": {
-    "now_label": "CHF 0.8664",
+    "now_label": "CHF 0.8677",
     "now_tone": "info",
     "what": "exchange rate for one US dollar in Swiss francs.",
     "why": "affects dollar-denominated commodity prices."
@@ -1381,7 +1383,7 @@
   "gaps": [
    "<strong>Market odds for March 2027.</strong> We found no official source for market-implied rate expectations from overnight swaps for the next meeting. <em>Why it matters:</em> we cannot directly compare our probabilities with market pricing.",
    "<strong>Currency interventions.</strong> Precise figures for recent foreign exchange interventions are published with a delay. <em>Why it matters:</em> interventions are the SNB's second policy tool.",
-   "<strong>How we gathered data:</strong> data was gathered on December 23, 2026 with official SNB press releases and web tools."
+   "<strong>How we gathered data:</strong> data was gathered on December 30, 2026 with official SNB press releases and web tools."
   ],
   "group_intros": {
    "prices": "These numbers tell us how fast things are getting more expensive. The SNB counts prices as stable when consumer prices rise by less than 2% a year and do not fall: a comfort zone of 0% to 2%. Unlike most countries on this site, Swiss inflation is low.",
@@ -1512,8 +1514,8 @@
     "Sep"
    ],
    "10-yr": [
-    "0.643%",
-    "Dec 29"
+    "0.622%",
+    "Dec 30"
    ]
   },
   "rate_label": "Current SNB policy rate",
@@ -1610,6 +1612,32 @@
   "Inflation has risen further in recent months. On the one hand, this is attributable to higher energy prices. On the other hand, we are seeing initial signs of broader inflation dynamics."
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "date_label": "Dec 30, 2026",
+   "since": "2026-12-29",
+   "since_label": "Dec 29, 2026",
+   "summary": {
+    "headline": "The KOF Economic Barometer ticked down from 105.4 to 103.9 in December.",
+    "items": [
+     "<strong>KOF Economic Barometer</strong> fell from 105.4 (November) to 103.9 (December), signaling a slight easing in leading economic momentum while remaining at a favorable level."
+    ]
+   },
+   "data": [
+    {
+     "id": "kof_economic_barometer",
+     "name": "KOF Economic Barometer",
+     "from": "106.1",
+     "from_period": "Nov 2026",
+     "to": "103.9",
+     "to_period": "Dec 2026"
+    }
+   ],
+   "market": [],
+   "fed": [],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-23",
    "date_label": "Dec 23, 2026",
@@ -2237,6 +2265,6 @@
    "automatic": 10,
    "manual": 28
   },
-  "ai_ran": false
+  "ai_ran": true
  }
 }

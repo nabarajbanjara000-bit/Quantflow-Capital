@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "uk",
- "asof_date": "2026-12-29",
- "asof_label": "Dec 29, 2026",
- "generated_at": "2026-12-29T23:47:13.661Z",
- "data_updated_at": "2026-12-29T23:47:13.661Z",
- "narrative_updated_at": "2026-12-29T23:47:13.661Z",
+ "asof_date": "2026-12-30",
+ "asof_label": "Dec 30, 2026",
+ "generated_at": "2026-12-30T23:57:02.868Z",
+ "data_updated_at": "2026-12-30T23:57:02.868Z",
+ "narrative_updated_at": "2026-12-30T23:57:02.867Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
   "calendar_label": "Official BoE announcement dates",
   "who": "The Bank of England (“the BoE”), the UK’s central bank. Its interest rate is set by the <strong>Monetary Policy Committee (MPC)</strong>: nine people, led by Governor Andrew Bailey. Five work at the Bank and four are “external” experts from outside. Each member votes, and the Bank publishes every vote by name, so we can see exactly who wanted what.",
-  "days_to_decision": 37
+  "days_to_decision": 36
  },
  "kpis": [
   {
    "label": "Bank of England rate",
    "value": "4.00%",
    "note": "",
-   "period": "Dec 24, 2026",
+   "period": "Dec 29, 2026",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
@@ -601,12 +601,12 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
    "value": "4.00%",
-   "period": "Dec 24, 2026",
-   "released": "Detected Dec 29, 2026",
-   "previous": "4.00% (Dec 23, 2026)",
+   "period": "Dec 29, 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "4.00% (Dec 24, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-24",
+   "latest_date": "2026-12-29",
    "raw": {
     "v": 4
    },
@@ -618,15 +618,15 @@
    "name": "SONIA (overnight rate between banks)",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "3.986%",
-   "period": "Dec 23, 2026",
-   "released": "Detected Dec 29, 2026",
-   "previous": "3.985% (Dec 22, 2026)",
+   "value": "3.984%",
+   "period": "Dec 24, 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "3.986% (Dec 23, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-23",
+   "latest_date": "2026-12-24",
    "raw": {
-    "v": 3.9855
+    "v": 3.9844
    },
    "estimate": false
   },
@@ -685,15 +685,15 @@
    "name": "Pound vs U.S. dollar",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "US$1.2794",
-   "period": "Dec 24, 2026",
-   "released": "Detected Dec 29, 2026",
-   "previous": "US$1.2737 (Dec 23, 2026)",
+   "value": "US$1.2775",
+   "period": "Dec 29, 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "US$1.2794 (Dec 24, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-24",
+   "latest_date": "2026-12-29",
    "raw": {
-    "v": 1.2794
+    "v": 1.2775
    },
    "estimate": false
   },
@@ -703,15 +703,15 @@
    "name": "Pound vs euro / trade-weighted index",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "€1.1954",
-   "period": "Dec 24, 2026",
-   "released": "Detected Dec 29, 2026",
-   "previous": "€1.1938 (Dec 23, 2026)",
+   "value": "€1.1984",
+   "period": "Dec 29, 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "€1.1954 (Dec 24, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-24",
+   "latest_date": "2026-12-29",
    "raw": {
-    "v": 1.1954
+    "v": 1.1984
    },
    "estimate": false
   },
@@ -734,15 +734,15 @@
    "name": "Brent crude oil",
    "source": "U.S. Energy Information Administration via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "value": "$93.05 a barrel",
-   "period": "Dec 22, 2026",
-   "released": "Dec 23, 2026",
-   "previous": "$92.01 (Dec 21, 2026)",
+   "value": "$88.09 a barrel",
+   "period": "Dec 29, 2026",
+   "released": "Dec 30, 2026",
+   "previous": "$90.11 (Dec 24, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-22",
+   "latest_date": "2026-12-29",
    "raw": {
-    "v": 93.05
+    "v": 88.09
    },
    "estimate": false
   },
@@ -752,15 +752,15 @@
    "name": "WTI crude oil",
    "source": "U.S. Energy Information Administration via FRED",
    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-   "value": "$86.64 a barrel",
-   "period": "Dec 22, 2026",
-   "released": "Dec 23, 2026",
-   "previous": "$84.47 (Dec 21, 2026)",
+   "value": "$80.90 a barrel",
+   "period": "Dec 29, 2026",
+   "released": "Dec 30, 2026",
+   "previous": "$82.42 (Dec 28, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-22",
+   "latest_date": "2026-12-29",
    "raw": {
-    "v": 86.64
+    "v": 80.9
    },
    "estimate": false
   },
@@ -797,12 +797,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.75%",
-   "period": "Dec 29, 2026",
-   "released": "Detected Dec 28, 2026",
-   "previous": "2.75% (Dec 28, 2026)",
+   "period": "Dec 30, 2026",
+   "released": "Detected Dec 30, 2026",
+   "previous": "2.75% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
     "v": 2.75
    },
@@ -812,9 +812,10 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Published minutes of the Standards Advisory Panel highlight ongoing payment standards work.",
+   "headline": "Oil prices eased slightly while overall market and economic indicators remain steady.",
    "items": [
-    "<strong>Standards Advisory Panel</strong> published minutes from its November meeting on December 29, reviewing retail payment standards and API messaging formats."
+    "<strong>Brent crude oil</strong> fell from $90.11 to $88.09 a barrel, reducing short-term pipeline energy pressures.",
+    "<strong>WTI crude oil</strong> moved from $82.42 to $80.90 a barrel."
    ]
   },
   "verdict": {
@@ -1104,7 +1105,7 @@
    },
    "other_title": "Other things that could move our view",
    "other": [
-    "<strong>Oil, gas and energy prices.</strong> Brent crude at $93.05 a barrel continues to shape inflation expectations.",
+    "<strong>Oil, gas and energy prices.</strong> Brent crude at $88.09 a barrel continues to shape inflation expectations.",
     "<strong>Gilt rates and the pound.</strong> 10-year gilt yields at 5.00% reflect tight financial conditions.",
     "<strong>Final words from MPC members.</strong> Speeches before February 4 provide policy hints."
    ]
@@ -1342,13 +1343,13 @@
     "now_label": "Stable",
     "now_tone": "mixed",
     "what": "exchange rate between sterling and the U.S. dollar.",
-    "why": "stands at US$1.2793."
+    "why": "stands at US$1.2775."
    },
    "pound_vs_euro_trade_weighted_index": {
     "now_label": "Stable",
     "now_tone": "mixed",
     "what": "exchange rate between sterling and the euro.",
-    "why": "stands at €1.1950."
+    "why": "stands at €1.1984."
    },
    "boe_government_bond_holdings_qt": {
     "now_label": "Ongoing",
@@ -1360,13 +1361,13 @@
     "now_label": "High",
     "now_tone": "bad",
     "what": "global crude oil benchmark.",
-    "why": "at $93.05 a barrel, maintaining energy price pressures."
+    "why": "at $88.09 a barrel, maintaining energy price pressures."
    },
    "wti_crude_oil": {
     "now_label": "High",
     "now_tone": "mixed",
     "what": "U.S. benchmark crude oil price.",
-    "why": "at $86.64 a barrel."
+    "why": "at $80.90 a barrel."
    },
    "uk_wholesale_gas": {
     "now_label": "Up sharply",
@@ -1528,7 +1529,7 @@
   "gaps": [
    "<strong>Market odds for February.</strong> Official live figures for market-implied rate chances from overnight index swaps were not collected.",
    "<strong>The 2-year gilt rate.</strong> We used the BoE’s 5-year and 10-year yields; a 2-year figure was not collected.",
-   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 29, 2026, fetching official pages directly from the BoE and ONS."
+   "<strong>How we gathered data:</strong> data was gathered with web search tools on Dec 30, 2026, fetching official pages directly from the BoE and ONS."
   ],
   "group_intros": {
    "prices": "These numbers show how fast prices are rising. The BoE’s target is 2% a year for CPI. With November CPI at 3.6% and the BoE projecting inflation around 4% next year, the BoE watches closely for second-round effects.",
@@ -1773,6 +1774,43 @@
   "the case for further rate increases is not compelling to me unless energy prices remain high for an extended period"
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "date_label": "Dec 30, 2026",
+   "since": "2026-12-29",
+   "since_label": "Dec 29, 2026",
+   "summary": {
+    "headline": "Oil prices eased slightly while overall market and economic indicators remain steady.",
+    "items": [
+     "<strong>Brent crude oil</strong> fell from $90.11 to $88.09 a barrel, reducing short-term pipeline energy pressures.",
+     "<strong>WTI crude oil</strong> moved from $82.42 to $80.90 a barrel."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "brent_crude_oil",
+     "name": "Brent crude oil",
+     "from": "$93.05 a barrel",
+     "from_period": "Dec 22, 2026",
+     "to": "$88.09 a barrel",
+     "to_period": "Dec 29, 2026",
+     "move": "-5.3%"
+    },
+    {
+     "id": "wti_crude_oil",
+     "name": "WTI crude oil",
+     "from": "$86.64 a barrel",
+     "from_period": "Dec 22, 2026",
+     "to": "$80.90 a barrel",
+     "to_period": "Dec 29, 2026",
+     "move": "-6.6%"
+    }
+   ],
+   "fed": [],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-29",
    "date_label": "Dec 29, 2026",
@@ -3161,41 +3199,6 @@
    ],
    "verdict": null,
    "ai_written": true
-  },
-  {
-   "date": "2026-11-10",
-   "date_label": "Nov 10, 2026",
-   "since": "2026-11-09",
-   "since_label": "Nov 9, 2026",
-   "summary": {
-    "headline": "Here is what is new since the last update.",
-    "items": [
-     "New official item: <a href=\"https://www.bankofengland.co.uk/letter/2026/asset-purchase-facility-november-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Exchange of letters between the Governor and the Chancellor on the Asset Purchase Facility - November 2026</a> (2026-11-10).",
-     "New official item: <a href=\"https://www.bankofengland.co.uk/speech/2026/november/clare-lombardelli-speech-at-the-bank-watchers-conference\" target=\"_blank\" rel=\"noopener noreferrer\">The low-gear labour market − speech by Clare Lombardelli</a> (2026-11-10).",
-     "New official item: <a href=\"https://www.bankofengland.co.uk/asset-purchase-facility/2026/2026-q3\" target=\"_blank\" rel=\"noopener noreferrer\">Asset Purchase Facility Quarterly Report - 2026 Q3</a> (2026-11-10)."
-    ]
-   },
-   "data": [],
-   "market": [],
-   "fed": [
-    {
-     "title": "Exchange of letters between the Governor and the Chancellor on the Asset Purchase Facility - November 2026",
-     "date": "2026-11-10",
-     "url": "https://www.bankofengland.co.uk/letter/2026/asset-purchase-facility-november-2026"
-    },
-    {
-     "title": "The low-gear labour market − speech by Clare Lombardelli",
-     "date": "2026-11-10",
-     "url": "https://www.bankofengland.co.uk/speech/2026/november/clare-lombardelli-speech-at-the-bank-watchers-conference"
-    },
-    {
-     "title": "Asset Purchase Facility Quarterly Report - 2026 Q3",
-     "date": "2026-11-10",
-     "url": "https://www.bankofengland.co.uk/asset-purchase-facility/2026/2026-q3"
-    }
-   ],
-   "verdict": null,
-   "ai_written": false
   }
  ],
  "qa": {
