@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "uk",
- "asof_date": "2026-12-30",
- "asof_label": "Dec 30, 2026",
- "generated_at": "2026-12-30T23:57:02.868Z",
- "data_updated_at": "2026-12-30T23:57:02.868Z",
+ "asof_date": "2026-12-31",
+ "asof_label": "Dec 31, 2026",
+ "generated_at": "2026-12-31T23:43:28.888Z",
+ "data_updated_at": "2026-12-31T23:43:28.888Z",
  "narrative_updated_at": "2026-12-30T23:57:02.867Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
   "calendar_label": "Official BoE announcement dates",
   "who": "The Bank of England (“the BoE”), the UK’s central bank. Its interest rate is set by the <strong>Monetary Policy Committee (MPC)</strong>: nine people, led by Governor Andrew Bailey. Five work at the Bank and four are “external” experts from outside. Each member votes, and the Bank publishes every vote by name, so we can see exactly who wanted what.",
-  "days_to_decision": 36
+  "days_to_decision": 35
  },
  "kpis": [
   {
    "label": "Bank of England rate",
    "value": "4.00%",
    "note": "",
-   "period": "Dec 29, 2026",
+   "period": "Dec 30, 2026",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
@@ -601,12 +601,12 @@
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
    "value": "4.00%",
-   "period": "Dec 29, 2026",
-   "released": "Detected Dec 30, 2026",
-   "previous": "4.00% (Dec 24, 2026)",
+   "period": "Dec 30, 2026",
+   "released": "Detected Dec 31, 2026",
+   "previous": "4.00% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
     "v": 4
    },
@@ -618,15 +618,15 @@
    "name": "SONIA (overnight rate between banks)",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "3.984%",
-   "period": "Dec 24, 2026",
-   "released": "Detected Dec 30, 2026",
-   "previous": "3.986% (Dec 23, 2026)",
+   "value": "3.986%",
+   "period": "Dec 29, 2026",
+   "released": "Detected Dec 31, 2026",
+   "previous": "3.984% (Dec 24, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-24",
+   "latest_date": "2026-12-29",
    "raw": {
-    "v": 3.9844
+    "v": 3.9856
    },
    "estimate": false
   },
@@ -685,15 +685,15 @@
    "name": "Pound vs U.S. dollar",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDMNPY,IUDSNPY,XUDLUSS,XUDLERS&UsingCodes=Y&VPD=Y",
-   "value": "US$1.2775",
-   "period": "Dec 29, 2026",
-   "released": "Detected Dec 30, 2026",
-   "previous": "US$1.2794 (Dec 24, 2026)",
+   "value": "US$1.2733",
+   "period": "Dec 30, 2026",
+   "released": "Detected Dec 31, 2026",
+   "previous": "US$1.2775 (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
-    "v": 1.2775
+    "v": 1.2733
    },
    "estimate": false
   },
@@ -703,15 +703,15 @@
    "name": "Pound vs euro / trade-weighted index",
    "source": "Bank of England",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Sep&FY=2026&TD=14&TM=Oct&TY=2026&html.x=1&SeriesCodes=IUDSOIA,XUDLBK67,IUDBEDR&UsingCodes=Y&VPD=Y",
-   "value": "€1.1984",
-   "period": "Dec 29, 2026",
-   "released": "Detected Dec 30, 2026",
-   "previous": "€1.1954 (Dec 24, 2026)",
+   "value": "€1.1991",
+   "period": "Dec 30, 2026",
+   "released": "Detected Dec 31, 2026",
+   "previous": "€1.1984 (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
-    "v": 1.1984
+    "v": 1.1991
    },
    "estimate": false
   },
@@ -797,12 +797,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.75%",
-   "period": "Dec 30, 2026",
-   "released": "Detected Dec 30, 2026",
-   "previous": "2.75% (Dec 29, 2026)",
+   "period": "Dec 31, 2026",
+   "released": "Detected Dec 31, 2026",
+   "previous": "2.75% (Dec 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-30",
+   "latest_date": "2026-12-31",
    "raw": {
     "v": 2.75
    },
@@ -812,11 +812,8 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Oil prices eased slightly while overall market and economic indicators remain steady.",
-   "items": [
-    "<strong>Brent crude oil</strong> fell from $90.11 to $88.09 a barrel, reducing short-term pipeline energy pressures.",
-    "<strong>WTI crude oil</strong> moved from $82.42 to $80.90 a barrel."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -3295,6 +3292,6 @@
    "automatic": 25,
    "manual": 14
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }

@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "switzerland",
- "asof_date": "2026-12-30",
- "asof_label": "Dec 30, 2026",
- "generated_at": "2026-12-30T23:56:16.802Z",
- "data_updated_at": "2026-12-30T23:56:16.802Z",
+ "asof_date": "2026-12-31",
+ "asof_label": "Dec 31, 2026",
+ "generated_at": "2026-12-31T23:43:18.586Z",
+ "data_updated_at": "2026-12-31T23:43:18.586Z",
  "narrative_updated_at": "2026-12-30T23:56:16.802Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
   "calendar_label": "Official SNB time schedule",
   "who": "The Swiss National Bank (“the SNB”), Switzerland’s central bank. Decisions are taken by its <strong>Governing Board</strong>, just three people: Chairman Martin Schlegel, Vice Chairman Antoine Martin and Petra Tschudin. They decide together and publish no vote count.",
-  "days_to_decision": 78
+  "days_to_decision": 77
  },
  "kpis": [
   {
    "label": "SNB policy rate",
    "value": "0.00%",
    "note": "",
-   "period": "Dec 30, 2026",
+   "period": "Dec 31, 2026",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924"
   },
@@ -491,12 +491,12 @@
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
    "value": "0.00%",
-   "period": "Dec 30, 2026",
-   "released": "Detected Dec 30, 2026",
-   "previous": "0.00% (Dec 29, 2026)",
+   "period": "Dec 31, 2026",
+   "released": "Detected Dec 31, 2026",
+   "previous": "0.00% (Dec 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-30",
+   "latest_date": "2026-12-31",
    "raw": {
     "v": 0
    },
@@ -527,12 +527,12 @@
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
    "value": "-0.04%",
-   "period": "Dec 29, 2026",
-   "released": "Detected Dec 30, 2026",
-   "previous": "-0.04% (Dec 28, 2026)",
+   "period": "Dec 30, 2026",
+   "released": "Detected Dec 31, 2026",
+   "previous": "-0.04% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-29",
+   "latest_date": "2026-12-30",
    "raw": {
     "v": -0.04
    },
@@ -570,7 +570,7 @@
    "manual": false,
    "latest_date": "2026-12-30",
    "raw": {
-    "v": 0.282
+    "v": 0.284
    },
    "estimate": false
   },
@@ -580,15 +580,15 @@
    "name": "Euro in francs",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "CHF 0.9206",
-   "period": "Dec 30, 2026",
-   "released": "Detected Dec 30, 2026",
-   "previous": "CHF 0.9225 (Dec 29, 2026)",
+   "value": "CHF 0.9244",
+   "period": "Dec 31, 2026",
+   "released": "Detected Dec 31, 2026",
+   "previous": "CHF 0.9206 (Dec 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-30",
+   "latest_date": "2026-12-31",
    "raw": {
-    "v": 0.9206
+    "v": 0.9244
    },
    "estimate": false
   },
@@ -598,15 +598,15 @@
    "name": "U.S. dollar in francs",
    "source": "Swiss National Bank",
    "url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
-   "value": "CHF 0.8677",
-   "period": "Dec 30, 2026",
-   "released": "Detected Dec 30, 2026",
-   "previous": "CHF 0.8647 (Dec 29, 2026)",
+   "value": "CHF 0.8718",
+   "period": "Dec 31, 2026",
+   "released": "Detected Dec 31, 2026",
+   "previous": "CHF 0.8677 (Dec 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-30",
+   "latest_date": "2026-12-31",
    "raw": {
-    "v": 0.8677
+    "v": 0.8718
    },
    "estimate": false
   },
@@ -682,12 +682,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.75%",
-   "period": "Dec 30, 2026",
-   "released": "Detected Dec 30, 2026",
-   "previous": "2.75% (Dec 29, 2026)",
+   "period": "Dec 31, 2026",
+   "released": "Detected Dec 31, 2026",
+   "previous": "2.75% (Dec 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-30",
+   "latest_date": "2026-12-31",
    "raw": {
     "v": 2.75
    },
@@ -723,10 +723,8 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "The KOF Economic Barometer ticked down from 105.4 to 103.9 in December.",
-   "items": [
-    "<strong>KOF Economic Barometer</strong> fell from 105.4 (November) to 103.9 (December), signaling a slight easing in leading economic momentum while remaining at a favorable level."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -2265,6 +2263,6 @@
    "automatic": 10,
    "manual": 28
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }

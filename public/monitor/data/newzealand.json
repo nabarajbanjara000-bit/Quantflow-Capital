@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "newzealand",
- "asof_date": "2026-12-30",
- "asof_label": "Dec 30, 2026",
- "generated_at": "2026-12-30T23:53:28.022Z",
- "data_updated_at": "2026-12-30T23:53:28.022Z",
- "narrative_updated_at": "2026-12-30T23:53:28.022Z",
+ "asof_date": "2026-12-31",
+ "asof_label": "Dec 31, 2026",
+ "generated_at": "2026-12-31T23:41:02.226Z",
+ "data_updated_at": "2026-12-31T23:41:02.226Z",
+ "narrative_updated_at": "2026-12-31T23:41:02.226Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -64,7 +64,7 @@
    "label": "10-year bond rate",
    "value": "4.72%",
    "note": "",
-   "period": "Dec 30, 2026",
+   "period": "Dec 31, 2026",
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield"
   }
@@ -557,12 +557,12 @@
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/3-month-bill-yield",
    "value": "3.39%",
-   "period": "Dec 30, 2026",
-   "released": "Detected Dec 30, 2026",
-   "previous": "3.37% (Dec 29, 2026)",
+   "period": "Dec 31, 2026",
+   "released": "Detected Dec 31, 2026",
+   "previous": "3.39% (Dec 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-30",
+   "latest_date": "2026-12-31",
    "raw": {
     "v": 3.39
    },
@@ -575,12 +575,12 @@
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/2-year-note-yield",
    "value": "3.91%",
-   "period": "Dec 30, 2026",
-   "released": "Detected Dec 30, 2026",
-   "previous": "3.93% (Dec 29, 2026)",
+   "period": "Dec 31, 2026",
+   "released": "Detected Dec 31, 2026",
+   "previous": "3.93% (Dec 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-30",
+   "latest_date": "2026-12-31",
    "raw": {
     "v": 3.908
    },
@@ -593,12 +593,12 @@
    "source": "Trading Economics (market data)",
    "url": "https://tradingeconomics.com/new-zealand/government-bond-yield",
    "value": "4.72%",
-   "period": "Dec 30, 2026",
-   "released": "Detected Dec 30, 2026",
-   "previous": "4.71% (Dec 29, 2026)",
+   "period": "Dec 31, 2026",
+   "released": "Detected Dec 31, 2026",
+   "previous": "4.73% (Dec 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-30",
+   "latest_date": "2026-12-31",
    "raw": {
     "v": 4.721
    },
@@ -712,12 +712,12 @@
    "source": "Federal Reserve via FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "value": "4.25%",
-   "period": "Dec 30, 2026",
-   "released": "Dec 30, 2026",
-   "previous": "4.25% (Dec 29, 2026)",
+   "period": "Dec 31, 2026",
+   "released": "Dec 31, 2026",
+   "previous": "4.25% (Dec 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-30",
+   "latest_date": "2026-12-31",
    "raw": {
     "v": 4.25
    },
@@ -730,12 +730,12 @@
    "source": "ECB via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.75%",
-   "period": "Dec 30, 2026",
-   "released": "Detected Dec 30, 2026",
-   "previous": "2.75% (Dec 29, 2026)",
+   "period": "Dec 31, 2026",
+   "released": "Detected Dec 31, 2026",
+   "previous": "2.75% (Dec 30, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-30",
+   "latest_date": "2026-12-31",
    "raw": {
     "v": 2.75
    },
@@ -771,10 +771,8 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Brent crude oil fell from $90.11 to $88.09 a barrel.",
-   "items": [
-    "<strong>Brent crude oil</strong> fell from $90.11 to $88.09 a barrel, while WTI crude oil moved from $82.42 to $80.90 a barrel. Lower global energy costs ease import price pressures for New Zealand."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -1598,7 +1596,7 @@
    ],
    "10-yr": [
     "4.72%",
-    "Dec 30"
+    "Dec 31"
    ]
   },
   "rate_label": "Current OCR",

@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "japan",
- "asof_date": "2026-12-30",
- "asof_label": "Dec 30, 2026",
- "generated_at": "2026-12-30T23:50:43.993Z",
- "data_updated_at": "2026-12-30T23:50:43.993Z",
+ "asof_date": "2026-12-31",
+ "asof_label": "Dec 31, 2026",
+ "generated_at": "2026-12-31T23:39:40.554Z",
+ "data_updated_at": "2026-12-31T23:39:40.554Z",
  "narrative_updated_at": "2026-12-30T23:50:43.993Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
   "calendar_label": "Official BoJ meeting schedule",
   "who": "The Bank of Japan (“the BoJ”), Japan's central bank. Its 9-person voting group is called the Policy Board: Governor Ueda Kazuo, two Deputy Governors (Himino Ryozo and Uchida Shinichi) and six other members.",
-  "days_to_decision": 23
+  "days_to_decision": 22
  },
  "kpis": [
   {
@@ -845,10 +845,8 @@
  "releases": [],
  "narrative": {
   "what_changed": {
-   "headline": "Here is what is new since the last update.",
-   "items": [
-    "New official item: <a href=\"http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Payment and Settlement Statistics (Nov.)</a> (2026-12-30)."
-   ]
+   "headline": "No important new data since the last update.",
+   "items": []
   },
   "verdict": {
    "most_likely": "hold",
@@ -3224,6 +3222,6 @@
    "automatic": 27,
    "manual": 13
   },
-  "ai_ran": true
+  "ai_ran": false
  }
 }
