@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "us",
- "asof_date": "2026-12-31",
- "asof_label": "Dec 31, 2026",
- "generated_at": "2026-12-31T23:39:06.411Z",
- "data_updated_at": "2026-12-31T23:39:06.411Z",
- "narrative_updated_at": "2026-12-31T23:39:06.411Z",
+ "asof_date": "2027-01-01",
+ "asof_label": "Jan 1, 2027",
+ "generated_at": "2027-01-01T23:42:09.093Z",
+ "data_updated_at": "2027-01-01T23:42:09.093Z",
+ "narrative_updated_at": "2027-01-01T23:42:09.093Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
  "country": {
@@ -39,14 +39,14 @@
   "calendar_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "calendar_label": "Official Fed meeting calendar",
   "who": "The Federal Reserve (“the Fed”), America's central bank. Its 12-person voting group is called the FOMC (Federal Open Market Committee).",
-  "days_to_decision": 27
+  "days_to_decision": 26
  },
  "kpis": [
   {
    "label": "Fed interest rate",
    "value": "4.00% – 4.25%",
    "note": "",
-   "period": "In effect Dec 31, 2026",
+   "period": "In effect Jan 1, 2027",
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
   },
@@ -68,9 +68,9 @@
   },
   {
    "label": "10-year bond rate",
-   "value": "5.21%",
+   "value": "5.06%",
    "note": "",
-   "period": "Dec 31, 2026",
+   "period": "Dec 30, 2026",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610"
   }
@@ -197,7 +197,7 @@
    "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "value": "+2.9% vs a year ago",
    "period": "Nov 2026 (+0.2% in the month)",
-   "released": "Dec 13, 2026",
+   "released": "Dec 10, 2026",
    "previous": "+0.3% in the month (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -329,7 +329,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "−6,000",
    "period": "Nov 2026",
-   "released": "Dec 10, 2026",
+   "released": "Dec 4, 2026",
    "previous": "+144,000 (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -348,7 +348,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "4.0%",
    "period": "Nov 2026",
-   "released": "Dec 14, 2026",
+   "released": "Dec 4, 2026",
    "previous": "4.1% (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -385,7 +385,7 @@
    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
    "value": "61.8%",
    "period": "Nov 2026",
-   "released": "Dec 7, 2026",
+   "released": "Dec 4, 2026",
    "previous": "61.9% (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -439,7 +439,7 @@
    "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
    "value": "7.7 million",
    "period": "Oct 2026",
-   "released": "Dec 11, 2026",
+   "released": "Dec 1, 2026",
    "previous": "7.5 million (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -457,7 +457,7 @@
    "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
    "value": "2.1%",
    "period": "Oct 2026",
-   "released": "Dec 7, 2026",
+   "released": "Dec 2, 2026",
    "previous": "2.2% (Sep 2026)",
    "tag": "official",
    "manual": false,
@@ -475,7 +475,7 @@
    "url": "https://www.bea.gov/data/gdp/gross-domestic-product",
    "value": "4.3%",
    "period": "Q3 2026",
-   "released": "Dec 14, 2026",
+   "released": "Nov 25, 2026",
    "previous": "2.2% (Q2 2026)",
    "tag": "official",
    "manual": false,
@@ -530,7 +530,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "+0.3% in the month",
    "period": "Nov 2026",
-   "released": "Dec 25, 2026",
+   "released": "Dec 27, 2026",
    "previous": "−0.1% (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -548,7 +548,7 @@
    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
    "value": "+0.3% in the month",
    "period": "Nov 2026",
-   "released": "Dec 25, 2026",
+   "released": "Dec 24, 2026",
    "previous": "+0.5% (Oct 2026)",
    "tag": "official",
    "manual": false,
@@ -583,12 +583,12 @@
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
    "value": "4.00% – 4.25%",
-   "period": "In effect Dec 31, 2026",
+   "period": "In effect Jan 1, 2027",
    "released": "Changed Dec 10, 2026",
    "previous": "3.75% – 4.00% (before Dec 10, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-31",
+   "latest_date": "2027-01-01",
    "raw": {
     "lo": 4,
     "hi": 4.25,
@@ -623,12 +623,12 @@
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
    "value": "4.46%",
-   "period": "Dec 31, 2026",
-   "released": "Detected Dec 31, 2026",
-   "previous": "4.46% (Dec 30, 2026)",
+   "period": "Dec 30, 2026",
+   "released": "Dec 31, 2026",
+   "previous": "4.47% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-31",
+   "latest_date": "2026-12-30",
    "raw": {
     "v": 4.46
    },
@@ -640,15 +640,15 @@
    "name": "2-year Treasury yield",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "4.98%",
-   "period": "Dec 31, 2026",
-   "released": "Detected Dec 31, 2026",
-   "previous": "4.83% (Dec 30, 2026)",
+   "value": "4.83%",
+   "period": "Dec 30, 2026",
+   "released": "Dec 31, 2026",
+   "previous": "4.85% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-31",
+   "latest_date": "2026-12-30",
    "raw": {
-    "v": 4.98
+    "v": 4.83
    },
    "estimate": false
   },
@@ -658,15 +658,15 @@
    "name": "10-year Treasury yield",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "5.21%",
-   "period": "Dec 31, 2026",
-   "released": "Detected Dec 31, 2026",
-   "previous": "5.06% (Dec 30, 2026)",
+   "value": "5.06%",
+   "period": "Dec 30, 2026",
+   "released": "Dec 31, 2026",
+   "previous": "5.07% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-31",
+   "latest_date": "2026-12-30",
    "raw": {
-    "v": 5.21
+    "v": 5.06
    },
    "estimate": false
   },
@@ -676,15 +676,15 @@
    "name": "30-year Treasury yield",
    "source": "U.S. Treasury",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
-   "value": "5.59%",
-   "period": "Dec 31, 2026",
-   "released": "Detected Dec 31, 2026",
-   "previous": "5.47% (Dec 30, 2026)",
+   "value": "5.47%",
+   "period": "Dec 30, 2026",
+   "released": "Dec 31, 2026",
+   "previous": "5.46% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-31",
+   "latest_date": "2026-12-30",
    "raw": {
-    "v": 5.59
+    "v": 5.47
    },
    "estimate": false
   },
@@ -781,7 +781,7 @@
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.75%",
    "period": "Dec 30, 2026",
-   "released": "Dec 30, 2026",
+   "released": "Jan 1, 2027",
    "previous": "2.75% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
@@ -810,8 +810,8 @@
    "id": "weekly_jobless_claims",
    "name": "Weekly jobless claims",
    "publisher": "Labor Dept.",
-   "date": "2026-12-31",
-   "date_label": "Thu Dec 31",
+   "date": "2027-01-07",
+   "date_label": "Thu Jan 7",
    "time": "8:30 a.m.",
    "url": "https://www.dol.gov/ui/data.pdf",
    "what": "How many people newly applied for unemployment benefits.",
@@ -823,10 +823,9 @@
   "what_changed": {
    "headline": "Here is what is new since the last update.",
    "items": [
-    "<strong>Oil price (WTI crude)</strong> moved -1.8%: now $80.90 a barrel, was $82.42 a barrel.",
-    "<strong>2-year Treasury yield</strong> rose from 4.83% to 4.98%.",
-    "<strong>10-year Treasury yield</strong> rose from 5.06% to 5.21%.",
-    "<strong>30-year Treasury yield</strong> rose from 5.47% to 5.59%.",
+    "<strong>2-year Treasury yield</strong> fell from 4.98% to 4.83%.",
+    "<strong>10-year Treasury yield</strong> fell from 5.21% to 5.06%.",
+    "<strong>30-year Treasury yield</strong> fell from 5.59% to 5.47%.",
     "<strong>High-yield credit spread</strong> rose from 3.51% to 3.56%."
    ]
   },
@@ -865,7 +864,7 @@
    },
    {
     "title": "Reasons the Fed might hold in January 2027",
-    "html": "<ul><li><strong>Assessing recent tightening.</strong> Having just raised rates at the December meeting, officials will want time to evaluate how the higher borrowing costs ripple through the economy.</li><li><strong>Job market cooling signals.</strong> November payrolls fell by 6,000, reminding policymakers that hiring can slow rapidly.</li><li><strong>Natural financial brakes.</strong> The interest rate on 10-year U.S. government bonds stands at 5.21%, making mortgages and business loans more expensive without requiring immediate further Fed action.</li><li><strong>Data-dependent approach.</strong> Leadership has stressed that future policy steps will depend strictly on incoming economic reports.</li></ul>"
+    "html": "<ul><li><strong>Assessing recent tightening.</strong> Having just raised rates at the December meeting, officials will want time to evaluate how the higher borrowing costs ripple through the economy.</li><li><strong>Job market cooling signals.</strong> November payrolls fell by 6,000, reminding policymakers that hiring can slow rapidly.</li><li><strong>Natural financial brakes.</strong> The interest rate on 10-year U.S. government bonds stands at 5.06%, making mortgages and business loans more expensive without requiring immediate further Fed action.</li><li><strong>Data-dependent approach.</strong> Leadership has stressed that future policy steps will depend strictly on incoming economic reports.</li></ul>"
    },
    {
     "title": "Why further rate rises remain possible",
@@ -1065,7 +1064,7 @@
     "for": [
      "<strong>Recent rate hike in December.</strong> The Fed already raised the rate to 4.00%–4.25% and needs time to assess its effect.",
      "<strong>Labor market softening.</strong> November payrolls contracted by 6,000 jobs.",
-     "<strong>Market bond yields.</strong> The 10-year Treasury yield at 5.21% already acts as a restrictive brake."
+     "<strong>Market bond yields.</strong> The 10-year Treasury yield at 5.06% already acts as a restrictive brake."
     ],
     "meaning": "the Fed keeps its foot where it is on the brake, choosing to assess incoming economic reports before making its next move.",
     "option": "hold",
@@ -1173,7 +1172,7 @@
     "look": "U.S. government bond rates (Treasury yields), credit spreads, and market inflation expectations.",
     "matters": "Higher market rates act as a natural economic brake.",
     "one": "Borrowing costs remain elevated, but credit markets are calm.",
-    "why": "The 10-year Treasury yield stands at 5.21%, while credit spreads remain stable at 3.56%."
+    "why": "The 10-year Treasury yield stands at 5.06%, while credit spreads remain stable at 3.56%."
    }
   ],
   "indicators": {
@@ -1331,19 +1330,19 @@
     "now_label": "Elevated",
     "now_tone": "mixed",
     "what": "the interest the government pays to borrow for two years.",
-    "why": "at 4.98%, it reflects market expectations for Fed policy over the medium term."
+    "why": "at 4.83%, it reflects market expectations for Fed policy over the medium term."
    },
    "10_year_treasury_yield": {
     "now_label": "High",
     "now_tone": "bad",
     "what": "the interest the government pays to borrow for ten years.",
-    "why": "at 5.21%, it acts as a benchmark for mortgages and business loans."
+    "why": "at 5.06%, it acts as a benchmark for mortgages and business loans."
    },
    "30_year_treasury_yield": {
     "now_label": "High",
     "now_tone": "info",
     "what": "the interest the government pays to borrow for thirty years.",
-    "why": "at 5.59%, it reflects long-term borrowing costs for the government."
+    "why": "at 5.47%, it reflects long-term borrowing costs for the government."
    },
    "high_yield_credit_spread": {
     "now_label": "Lenders calm",
@@ -1663,8 +1662,8 @@
     "Nov"
    ],
    "10-yr": [
-    "5.21%",
-    "Dec 31"
+    "5.06%",
+    "Dec 30"
    ]
   },
   "rate_label": "Current Fed rate",
@@ -1793,6 +1792,54 @@
   "some flexibility about when those hikes will occur."
  ],
  "changelog": [
+  {
+   "date": "2027-01-01",
+   "date_label": "Jan 1, 2027",
+   "since": "2026-12-31",
+   "since_label": "Dec 31, 2026",
+   "summary": {
+    "headline": "Here is what is new since the last update.",
+    "items": [
+     "<strong>2-year Treasury yield</strong> fell from 4.98% to 4.83%.",
+     "<strong>10-year Treasury yield</strong> fell from 5.21% to 5.06%.",
+     "<strong>30-year Treasury yield</strong> fell from 5.59% to 5.47%.",
+     "<strong>High-yield credit spread</strong> rose from 3.51% to 3.56%."
+    ]
+   },
+   "data": [],
+   "market": [
+    {
+     "id": "2_year_treasury_yield",
+     "name": "2-year Treasury yield",
+     "from": "4.98%",
+     "from_period": "Dec 31, 2026",
+     "to": "4.83%",
+     "to_period": "Dec 30, 2026",
+     "move": "−0.15 pts"
+    },
+    {
+     "id": "10_year_treasury_yield",
+     "name": "10-year Treasury yield",
+     "from": "5.21%",
+     "from_period": "Dec 31, 2026",
+     "to": "5.06%",
+     "to_period": "Dec 30, 2026",
+     "move": "−0.15 pts"
+    },
+    {
+     "id": "30_year_treasury_yield",
+     "name": "30-year Treasury yield",
+     "from": "5.59%",
+     "from_period": "Dec 31, 2026",
+     "to": "5.47%",
+     "to_period": "Dec 30, 2026",
+     "move": "−0.12 pts"
+    }
+   ],
+   "fed": [],
+   "verdict": null,
+   "ai_written": true
+  },
   {
    "date": "2026-12-31",
    "date_label": "Dec 31, 2026",
@@ -3323,62 +3370,6 @@
      "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261113a.htm"
     }
    ],
-   "verdict": null,
-   "ai_written": true
-  },
-  {
-   "date": "2026-11-13",
-   "date_label": "Nov 13, 2026",
-   "since": "2026-11-12",
-   "since_label": "Nov 12, 2026",
-   "summary": {
-    "headline": "The Producer Price Index rose 6.5% over the past year, while Treasury yields and oil prices moved.",
-    "items": [
-     "<strong>Producer Price Index (PPI)</strong> rose to +6.5% vs a year ago for October (+0.3% in the month), reflecting continued pipeline cost pressures.",
-     "<strong>10-year Treasury yield</strong> moved up from 5.10% to 5.15%, and oil prices (WTI crude) adjusted to $89.62 a barrel.",
-     "<strong>High-yield credit spread</strong> eased from 3.30% to 3.20%, showing continued calm among lenders."
-    ]
-   },
-   "data": [
-    {
-     "id": "producer_price_index_ppi_final_demand",
-     "name": "Producer Price Index (PPI), final demand",
-     "from": "+6.3% vs a year ago",
-     "from_period": "Sep 2026 (+1.3% in the month)",
-     "to": "+6.5% vs a year ago",
-     "to_period": "Oct 2026 (+0.3% in the month)"
-    }
-   ],
-   "market": [
-    {
-     "id": "10_year_treasury_yield",
-     "name": "10-year Treasury yield",
-     "from": "5.10%",
-     "from_period": "Nov 12, 2026",
-     "to": "5.15%",
-     "to_period": "Nov 13, 2026",
-     "move": "+0.05 pts"
-    },
-    {
-     "id": "high_yield_credit_spread",
-     "name": "High-yield credit spread",
-     "from": "3.30%",
-     "from_period": "Nov 11, 2026",
-     "to": "3.20%",
-     "to_period": "Nov 12, 2026",
-     "move": "−0.10 pts"
-    },
-    {
-     "id": "oil_price_wti_crude",
-     "name": "Oil price (WTI crude)",
-     "from": "$99.64 a barrel",
-     "from_period": "Nov 3, 2026",
-     "to": "$89.62 a barrel",
-     "to_period": "Nov 11, 2026",
-     "move": "-10.1%"
-    }
-   ],
-   "fed": [],
    "verdict": null,
    "ai_written": true
   }

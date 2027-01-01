@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "switzerland",
- "asof_date": "2026-12-31",
- "asof_label": "Dec 31, 2026",
- "generated_at": "2026-12-31T23:43:18.586Z",
- "data_updated_at": "2026-12-31T23:43:18.586Z",
+ "asof_date": "2027-01-01",
+ "asof_label": "Jan 1, 2027",
+ "generated_at": "2027-01-01T23:47:11.879Z",
+ "data_updated_at": "2027-01-01T23:47:11.879Z",
  "narrative_updated_at": "2026-12-30T23:56:16.802Z",
  "narrative_stale": false,
  "narrative_model": "Google Gemini (gemini-3.5-flash-lite)",
@@ -39,7 +39,7 @@
   "calendar_url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
   "calendar_label": "Official SNB time schedule",
   "who": "The Swiss National Bank (“the SNB”), Switzerland’s central bank. Decisions are taken by its <strong>Governing Board</strong>, just three people: Chairman Martin Schlegel, Vice Chairman Antoine Martin and Petra Tschudin. They decide together and publish no vote count.",
-  "days_to_decision": 77
+  "days_to_decision": 76
  },
  "kpis": [
   {
@@ -565,7 +565,7 @@
    "value": "0.28%",
    "period": "Dec 30, 2026",
    "released": "Detected Dec 30, 2026",
-   "previous": "0.26% (Dec 29, 2026)",
+   "previous": "0.28% (Dec 29, 2026)",
    "tag": "official",
    "manual": false,
    "latest_date": "2026-12-30",
@@ -682,12 +682,12 @@
    "source": "European Central Bank via FRED",
    "url": "https://fred.stlouisfed.org/series/ECBDFR",
    "value": "2.75%",
-   "period": "Dec 31, 2026",
-   "released": "Detected Dec 31, 2026",
-   "previous": "2.75% (Dec 30, 2026)",
+   "period": "Jan 1, 2027",
+   "released": "Detected Jan 1, 2027",
+   "previous": "2.75% (Dec 31, 2026)",
    "tag": "official",
    "manual": false,
-   "latest_date": "2026-12-31",
+   "latest_date": "2027-01-01",
    "raw": {
     "v": 2.75
    },
